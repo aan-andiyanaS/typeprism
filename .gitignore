@@ -1,0 +1,45 @@
+# ==========================================
+# 1. Rujukan Lokal Berat / Berhak Cipta (Tetap Ada di Disk, Tidak Masuk Git)
+# ==========================================
+16 personality.pdf
+
+# Ignore seluruh isi references/ kecuali README.md dan dataset terbuka IPIP-NEO (MIT / Public Domain)
+references/*
+!references/README.md
+!references/ipip-neo/
+!references/ipip-neo/**
+
+# Ignore seluruh isi hasil konversi MinerU (~2.22 GB) kecuali INDEX.md
+references-md/*
+!references-md/INDEX.md
+
+# ==========================================
+# 2. Node, Vite, TypeScript, & Testing (Persiapan Modul 2+)
+# ==========================================
+node_modules/
+dist/
+dist-ssr/
+.vite/
+coverage/
+*.tsbuildinfo
+*.local
+
+# Log & Environment
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# 3. OS & Editor Artifacts
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
