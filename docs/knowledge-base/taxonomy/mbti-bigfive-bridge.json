@@ -1,0 +1,1912 @@
+{
+  "schemaVersion": 1,
+  "title": "Jembatan Empiris MBTI dan Big Five (IPIP-NEO-120)",
+  "axisConvention": {
+    "description": "Konvensi tanda sumbu laten (theta) terkunci untuk seluruh modul: nilai negatif berada di kutub kiri (E, S, T, J) dan nilai positif berada di kutub kanan (I, N, F, P). Konvensi ini selaras dengan notasi skor kontinu MBTI pada Tabel 9.4 MBTI Manual Edisi ke-3.",
+    "axes": {
+      "EI": {
+        "leftPole": {
+          "code": "E",
+          "label": "Ekstraversi (Extraversion)",
+          "thetaSign": "negative (theta < 0)"
+        },
+        "rightPole": {
+          "code": "I",
+          "label": "Introversi (Introversion)",
+          "thetaSign": "positive (theta > 0)"
+        }
+      },
+      "SN": {
+        "leftPole": {
+          "code": "S",
+          "label": "Penginderaan (Sensing)",
+          "thetaSign": "negative (theta < 0)"
+        },
+        "rightPole": {
+          "code": "N",
+          "label": "Intuisi (Intuition)",
+          "thetaSign": "positive (theta > 0)"
+        }
+      },
+      "TF": {
+        "leftPole": {
+          "code": "T",
+          "label": "Berpikir (Thinking)",
+          "thetaSign": "negative (theta < 0)"
+        },
+        "rightPole": {
+          "code": "F",
+          "label": "Perasaan (Feeling)",
+          "thetaSign": "positive (theta > 0)"
+        }
+      },
+      "JP": {
+        "leftPole": {
+          "code": "J",
+          "label": "Penilaian (Judging)",
+          "thetaSign": "negative (theta < 0)"
+        },
+        "rightPole": {
+          "code": "P",
+          "label": "Persepsi (Perceiving)",
+          "thetaSign": "positive (theta > 0)"
+        }
+      }
+    }
+  },
+  "empiricalCorrelations": {
+    "primaryStudy": {
+      "studyTitle": "Korelasi Skor Kontinu MBTI Form G dengan NEO-PI (McCrae & Costa, 1989)",
+      "sample": {
+        "totalN": 468,
+        "males": 267,
+        "females": 201
+      },
+      "scoreSignConvention": "Korelasi negatif (-) mengarah ke kutub kiri (E, S, T, J; theta < 0), sedangkan korelasi positif (+) mengarah ke kutub kanan (I, N, F, P; theta > 0).",
+      "matrix": [
+        {
+          "mbtiDichotomy": "EI",
+          "leftPole": "E",
+          "rightPole": "I",
+          "correlations": [
+            {
+              "bigFiveDomain": "E",
+              "bigFiveLabel": "Ekstraversi (Extraversion)",
+              "strength": "STRONG_CONVERGENT",
+              "maleR": -0.74,
+              "maleSig": "p < .01",
+              "femaleR": -0.69,
+              "femaleSig": "p < .001",
+              "directionNote": "Skor Big Five Extraversion tinggi berkorelasi sangat kuat dengan kutub kiri E (theta < 0); skor rendah mengarah ke kutub kanan I (theta > 0).",
+              "meaning": "Konvergensi konseptual langsung pada orientasi energi sosial, kebutuhan stimulasi eksternal, dan ekspresivitas interpersonal. Namun dalam teori Jung/MBTI, E-I berfokus pada arah fokus energi (dunia luar vs dunia batin), sedangkan Big Five Extraversion lebih menekankan responsivitas emosi positif terhadap imbalan sosial (Nettle) serta kehangatan/asertivitas."
+            },
+            {
+              "bigFiveDomain": "O",
+              "bigFiveLabel": "Keterbukaan terhadap Pengalaman (Openness to Experience)",
+              "strength": "NEGLIGIBLE",
+              "maleR": 0.03,
+              "maleSig": "ns",
+              "femaleR": -0.03,
+              "femaleSig": "ns",
+              "directionNote": "Hampir nol (ortogonal pada pria maupun wanita).",
+              "meaning": "Preferensi E-I independen dari keterbukaan imajinatif maupun intelektual."
+            },
+            {
+              "bigFiveDomain": "A",
+              "bigFiveLabel": "Keramahan (Agreeableness)",
+              "strength": "NEGLIGIBLE",
+              "maleR": -0.03,
+              "maleSig": "ns",
+              "femaleR": -0.08,
+              "femaleSig": "ns",
+              "directionNote": "Hampir nol (ortogonal pada pria maupun wanita).",
+              "meaning": "Menegaskan bahwa kuantitas atau gairah interaksi sosial (Extraversion) berbeda secara empiris dari keharmonisan atau altruisme interpersonal (Agreeableness)."
+            },
+            {
+              "bigFiveDomain": "C",
+              "bigFiveLabel": "Ketelitian (Conscientiousness)",
+              "strength": "NEGLIGIBLE",
+              "maleR": 0.08,
+              "maleSig": "ns",
+              "femaleR": 0.08,
+              "femaleSig": "ns",
+              "directionNote": "Hampir nol (tidak signifikan secara praktis).",
+              "meaning": "Orientasi energi E-I tidak menentukan kedisiplinan atau keteraturan eksekutif."
+            },
+            {
+              "bigFiveDomain": "N",
+              "bigFiveLabel": "Neurotisisme (Neuroticism)",
+              "strength": "WEAK_SECONDARY",
+              "maleR": 0.16,
+              "maleSig": "p < .01",
+              "femaleR": 0.17,
+              "femaleSig": "p < .05",
+              "directionNote": "Korelasi positif lemah ke arah kutub kanan I (theta > 0).",
+              "meaning": "Secara statistik kecil (~2.5%-3% varians bersama), tetapi secara psikometrik krusial: item introversi di beberapa inventori lama sering terkontaminasi rasa malu (shyness) atau kecemasan sosial yang sebenarnya milik Neuroticism, bukan preferensi kesendirian yang netral."
+            }
+          ]
+        },
+        {
+          "mbtiDichotomy": "SN",
+          "leftPole": "S",
+          "rightPole": "N",
+          "correlations": [
+            {
+              "bigFiveDomain": "O",
+              "bigFiveLabel": "Keterbukaan terhadap Pengalaman (Openness to Experience)",
+              "strength": "STRONG_CONVERGENT",
+              "maleR": 0.72,
+              "maleSig": "p < .001",
+              "femaleR": 0.69,
+              "femaleSig": "p < .001",
+              "directionNote": "Skor Big Five Openness tinggi berkorelasi sangat kuat dengan kutub kanan N (theta > 0); skor rendah mengarah ke kutub kiri S (theta < 0).",
+              "meaning": "Konvergensi paling erat kedua setelah E-I. Kutub N (theta > 0) mencerminkan keluasan asosiasi mental, pemikiran divergen, abstraksi, imajinasi, dan keterbukaan pada kemungkinan baru; kutub S (theta < 0) mencerminkan fokus konkret berbasis pancaindra, realitas empiris masa kini, dan praktik konvensional."
+            },
+            {
+              "bigFiveDomain": "E",
+              "bigFiveLabel": "Ekstraversi (Extraversion)",
+              "strength": "WEAK_SECONDARY",
+              "maleR": 0.1,
+              "maleSig": "ns",
+              "femaleR": 0.22,
+              "femaleSig": "p < .01",
+              "directionNote": "Pada wanita terdapat korelasi positif lemah antara Extraversion NEO-PI dengan kutub N (theta > 0); mendekati nol pada pria.",
+              "meaning": "Pada sebagian sampel, individu berpreferensi N sedikit lebih terdorong mengekspresikan ide secara sosial atau mencari variasi pengalaman, namun pengaruh utamanya tetap lemah."
+            },
+            {
+              "bigFiveDomain": "C",
+              "bigFiveLabel": "Ketelitian (Conscientiousness)",
+              "strength": "NEGLIGIBLE_TO_WEAK",
+              "maleR": -0.15,
+              "maleSig": "ns",
+              "femaleR": -0.1,
+              "femaleSig": "ns",
+              "directionNote": "Kecenderungan negatif sangat lemah ke arah kutub kiri S (theta < 0).",
+              "meaning": "Sejalan dengan korelasi klasik antara S dan J pada struktur MBTI, namun hubungan langsung S-N dengan Conscientiousness lemah secara mandiri."
+            },
+            {
+              "bigFiveDomain": "A",
+              "bigFiveLabel": "Keramahan (Agreeableness)",
+              "strength": "NEGLIGIBLE",
+              "maleR": 0.04,
+              "maleSig": "ns",
+              "femaleR": 0.03,
+              "femaleSig": "ns",
+              "directionNote": "Hampir nol (ortogonal).",
+              "meaning": "Cara mengumpulkan informasi (konkret vs pola abstrak) tidak menentukan keramahan atau orientasi prososial."
+            },
+            {
+              "bigFiveDomain": "N",
+              "bigFiveLabel": "Neurotisisme (Neuroticism)",
+              "strength": "NEGLIGIBLE",
+              "maleR": -0.06,
+              "maleSig": "ns",
+              "femaleR": 0.01,
+              "maleOrFemaleNote": "Tidak signifikan pada kedua gender.",
+              "directionNote": "Hampir nol (ortogonal).",
+              "meaning": "Preferensi S atau N tidak menentukan kerentanan afek negatif dasar."
+            }
+          ]
+        },
+        {
+          "mbtiDichotomy": "TF",
+          "leftPole": "T",
+          "rightPole": "F",
+          "correlations": [
+            {
+              "bigFiveDomain": "A",
+              "bigFiveLabel": "Keramahan (Agreeableness)",
+              "strength": "MODERATE_CONVERGENT",
+              "maleR": 0.44,
+              "maleSig": "p < .001",
+              "femaleR": 0.46,
+              "femaleSig": "p < .001",
+              "directionNote": "Skor Big Five Agreeableness tinggi berkorelasi moderat-kuat dengan kutub kanan F (theta > 0); skor lebih rendah mengarah ke kutub kiri T (theta < 0).",
+              "meaning": "Menghubungkan penilaian berbasis nilai personal, kehangatan, dan harmoni sosial (F) dengan kecenderungan kooperatif, empatik, dan menjaga keselarasan interpersonal (Agreeableness). Karena r hanya ~0.44-0.46, seseorang yang rendah Agreeableness belum tentu tidak analitis, dan tipe T tetap dapat bersikap kooperatif secara etis sementara tipe F bisa tegas bila nilai intinya terancam."
+            },
+            {
+              "bigFiveDomain": "N",
+              "bigFiveLabel": "Neurotisisme (Neuroticism)",
+              "strength": "WEAK_TO_MODERATE_GENDER_SPECIFIC",
+              "maleR": 0.06,
+              "maleSig": "ns",
+              "femaleR": 0.28,
+              "femaleSig": "p < .05",
+              "directionNote": "Mendekati nol pada pria, namun korelasi positif lemah-moderat pada wanita ke arah kutub kanan F (theta > 0).",
+              "meaning": "Pada sebagian sampel wanita, kepekaan nilai relasional (F) beririsan dengan laporan kerentanan emosional lebih tinggi; namun dalam teori MBTI, Feeling adalah fungsi penilaian rasional berbasis nilai, bukan ketidakstabilan emosi."
+            },
+            {
+              "bigFiveDomain": "C",
+              "bigFiveLabel": "Ketelitian (Conscientiousness)",
+              "strength": "WEAK_SECONDARY",
+              "maleR": -0.15,
+              "maleSig": "p < .05",
+              "femaleR": -0.22,
+              "femaleSig": "p < .01",
+              "directionNote": "Korelasi negatif lemah ke arah kutub kiri T (theta < 0).",
+              "meaning": "Pendekatan analitis, objektif, dan berorientasi tugas pada Thinking (T) sedikit beririsan dengan keteraturan dan ketekunan berbasis standar objektif."
+            },
+            {
+              "bigFiveDomain": "E",
+              "bigFiveLabel": "Ekstraversi (Extraversion)",
+              "strength": "WEAK_SECONDARY",
+              "maleR": 0.19,
+              "maleSig": "p < .01",
+              "femaleR": 0.1,
+              "femaleSig": "ns",
+              "directionNote": "Korelasi positif lemah pada pria antara Extraversion dan kutub kanan F (theta > 0).",
+              "meaning": "Terutama dipicu komponen kehangatan interpersonal pada Extraversion NEO-PI yang sedikit tumpang tindih dengan orientasi manusia pada Feeling."
+            },
+            {
+              "bigFiveDomain": "O",
+              "bigFiveLabel": "Keterbukaan terhadap Pengalaman (Openness to Experience)",
+              "strength": "NEGLIGIBLE",
+              "maleR": 0.02,
+              "maleSig": "ns",
+              "femaleR": -0.02,
+              "femaleSig": "ns",
+              "directionNote": "Hampir nol (ortogonal pada pria maupun wanita).",
+              "meaning": "Secara teori dan empiris pada NEO-PI, skala T-F bersih dari Openness, walau pada penulisan butir soal yang buruk (mis. temuan OEJTS pada item seni/puitis) sering terjadi cross-loading buatan antara O/N dan F."
+            }
+          ]
+        },
+        {
+          "mbtiDichotomy": "JP",
+          "leftPole": "J",
+          "rightPole": "P",
+          "correlations": [
+            {
+              "bigFiveDomain": "C",
+              "bigFiveLabel": "Ketelitian (Conscientiousness)",
+              "strength": "MODERATE_CONVERGENT",
+              "maleR": -0.49,
+              "maleSig": "p < .001",
+              "femaleR": -0.46,
+              "femaleSig": "p < .001",
+              "directionNote": "Skor Big Five Conscientiousness tinggi berkorelasi moderat-kuat dengan kutub kiri J (theta < 0); skor lebih rendah mengarah ke kutub kanan P (theta > 0).",
+              "meaning": "Kutub J (theta < 0) berkonvergensi dengan keteraturan, perencanaan, kendali impuls, dan ketekunan menuntaskan rencana hingga penutupan (closure). Namun r ~ -0.46 hingga -0.49 menunjukkan bahwa tipe P (theta > 0) tidak identik dengan kemalasan atau ketiadaan kompetensi, melainkan preferensi mempertahankan fleksibilitas serta keterbukaan informasi."
+            },
+            {
+              "bigFiveDomain": "O",
+              "bigFiveLabel": "Keterbukaan terhadap Pengalaman (Openness to Experience)",
+              "strength": "WEAK_TO_MODERATE_SECONDARY",
+              "maleR": 0.3,
+              "maleSig": "flagged_r_ge_0.20",
+              "femaleR": 0.26,
+              "femaleSig": "flagged_r_ge_0.20",
+              "directionNote": "Korelasi positif lemah-moderat ke arah kutub kanan P (theta > 0).",
+              "meaning": "Menjelaskan korelasi intrinsik antara S-N dan J-P pada MBTI: orientasi Perceiving (menunda penutupan untuk terus menyerap data/kemungkinan baru) secara alami selaras dengan keingintahuan dan fleksibilitas kognitif Openness."
+            },
+            {
+              "bigFiveDomain": "E",
+              "bigFiveLabel": "Ekstraversi (Extraversion)",
+              "strength": "WEAK_SECONDARY",
+              "maleR": 0.15,
+              "maleSig": "p < .05",
+              "femaleR": 0.2,
+              "femaleSig": "p < .01",
+              "directionNote": "Korelasi positif lemah ke arah kutub kanan P (theta > 0).",
+              "meaning": "Spontanitas dan pencarian pengalaman pada kutub P sedikit beririsan dengan pencarian keseruan (excitement-seeking) pada Extraversion."
+            },
+            {
+              "bigFiveDomain": "N",
+              "bigFiveLabel": "Neurotisisme (Neuroticism)",
+              "strength": "NEGLIGIBLE",
+              "maleR": 0.11,
+              "maleSig": "ns",
+              "femaleR": 0.04,
+              "femaleSig": "ns",
+              "directionNote": "Tidak signifikan pada sampel NEO-PI ini.",
+              "meaning": "Keteraturan J vs spontanitas P tidak sama dengan kecemasan atau stabilitas emosional."
+            },
+            {
+              "bigFiveDomain": "A",
+              "bigFiveLabel": "Keramahan (Agreeableness)",
+              "strength": "NEGLIGIBLE",
+              "maleR": -0.06,
+              "maleSig": "ns",
+              "femaleR": 0.05,
+              "femaleSig": "ns",
+              "directionNote": "Hampir nol (ortogonal).",
+              "meaning": "Gaya pengorganisasian dunia luar (J-P) independen dari sikap prososial."
+            }
+          ]
+        }
+      ],
+      "citations": [
+        "02-mbti-manual-ed3.md#L103",
+        "references-md/02-mbti-manual-ed3/auto/02-mbti-manual-ed3.md#L4939-L4945",
+        "references-md/02-mbti-manual-ed3/auto/02-mbti-manual-ed3.md#L5014-L5018"
+      ]
+    },
+    "supplementaryManualStudies": [
+      {
+        "instrument": "State-Trait Anxiety Inventory (STAI, Spielberger, 1983)",
+        "sampleN": 60,
+        "keyFindings": "Kecemasan Sifat (Trait Anxiety) berkorelasi dengan E-I ke arah I (r = +0.38, p < .01; theta > 0) dan J-P ke arah J (r = -0.24; theta < 0). Kecemasan Keadaan (State Anxiety) berkorelasi dengan E-I ke arah I (r = +0.32, p < .05) dan J-P ke arah J (r = -0.30, p < .05).",
+        "citations": [
+          "02-mbti-manual-ed3.md#L104",
+          "references-md/02-mbti-manual-ed3/auto/02-mbti-manual-ed3.md#L5097-L5101"
+        ]
+      },
+      {
+        "instrument": "Maslach Burnout Inventory (MBI)",
+        "sampleN": 84,
+        "keyFindings": "Skala E-I berkorelasi positif dengan Kelelahan Emosional (Emotional Exhaustion, r = +0.34, p < .01) dan Depersonalisasi (Depersonalization, r = +0.31, p < .05) ke arah I (theta > 0), serta berkorelasi negatif dengan Pencapaian Pribadi (Personal Accomplishment, r = -0.25, p < .05; lebih tinggi ke arah E, theta < 0).",
+        "citations": [
+          "02-mbti-manual-ed3.md#L104",
+          "references-md/02-mbti-manual-ed3/auto/02-mbti-manual-ed3.md#L5097-L5101"
+        ]
+      },
+      {
+        "instrument": "Coping Resources Inventory (CRI)",
+        "sampleN": 167,
+        "keyFindings": "Preferensi E (theta < 0) menunjukkan skor sumber daya koping lebih tinggi secara konsisten pada ranah Kognitif (r = -0.34, p < .01), Emosional (r = -0.41, p < .01), Spiritual/Filosofis (r = -0.28, p < .01), dan Total Sumber Daya Koping (r = -0.48, p < .05), serta orientasi sosial tinggi.",
+        "citations": [
+          "02-mbti-manual-ed3.md#L104",
+          "02-mbti-manual-ed3.md#L147",
+          "references-md/02-mbti-manual-ed3/auto/02-mbti-manual-ed3.md#L5097-L5101"
+        ]
+      },
+      {
+        "instrument": "BarOn Emotional Quotient Inventory (EQ-i)",
+        "sampleN": 139,
+        "keyFindings": "E (theta < 0) berkorelasi signifikan (p < .001) dengan adaptabilitas, suasana hati, interpersonal, dan manajemen stres; S-N ortogonal terhadap EQ-i; T (theta < 0) terkait asertivitas, independensi, dan manajemen stres; F (theta > 0) terkait empati dan tanggung jawab sosial; J (theta < 0) terkait pengendalian impuls, pemecahan masalah, dan pengujian realitas.",
+        "citations": [
+          "02-mbti-manual-ed3.md#L105"
+        ]
+      },
+      {
+        "instrument": "Evaluasi Psikometrik Kontinum vs Dikotomi (Larsen & Buss; Nettle; OpenStax)",
+        "sampleN": null,
+        "keyFindings": "Literatur psikologi sifat modern menegaskan bahwa konstruk kepribadian berdistribusi normal (bell curve) alih-alih bimodal diskrit, sehingga pemotongan biner di median berisiko menurunkan reliabilitas tes-ulang (hingga 50% pergeseran tipe dalam 5 minggu). Integrasi skor kontinu theta dan Big Five menjaga presisi pengukuran di sekitar titik tengah (theta ~ 0).",
+        "citations": [
+          "08-larsen-buss-psychometrics.md#L162",
+          "08-larsen-buss-psychometrics.md#L198",
+          "09-nettle-personality.md#L49",
+          "10-openstax-personality.md#L167"
+        ]
+      }
+    ],
+    "neuroticismExclusionAndStressImpact": {
+      "whyExcludedFromClassicMbti": "MBTI dirancang berlandaskan teori tipe Jung sebagai alat pemilah kategori (type-sorter) untuk memetakan preferensi proses persepsi (S-N), pengambilan keputusan (T-F), serta orientasi energi/dunia luar (E-I, J-P) yang bersifat netral terhadap kesehatan mental, emosi, maupun adaptasi psikologis (emotionally and adaptation-neutral). Oleh karena itu, tidak ada satu pun dari empat huruf MBTI yang dimaksudkan untuk mengukur stabilitas emosional atau neurotisisme.",
+      "empiricalResidualOverlap": "Meski dikecualikan secara teori, korelasi NEO-PI (McCrae & Costa, 1989) menunjukkan residu hubungan lemah antara Neuroticism dan kutub Introversion (r = +0.16 pada pria, +0.17 pada wanita; theta > 0) serta kutub Feeling pada wanita (r = +0.28). Pada STAI dan MBI, skor arah Introversion juga berasosiasi sedang dengan kecemasan sifat (r = +0.38) dan kelelahan emosional (r = +0.34). Hal ini bukan berarti Introvert atau Feeling kurang sehat, melainkan cerminan tingginya kepekaan terhadap beban lingkungan atau bias pemakaian istilah pada laporan mandiri.",
+      "impactOnStressAndPci": [
+        "Penurunan Kejelasan Preferensi (Preference Clarity Index / PCI): Responden yang mengalami stres berat, kecemasan akut, depresi, atau krisis hidup cenderung memberikan jawaban yang tidak konsisten terhadap preferensi alaminya, sehingga menghasilkan skor mendekati titik tengah (theta ~ 0) dan kategori PCI Slight atau ketidakstabilan saat verifikasi Best-Fit.",
+        "Distorsi Dinamika Tipe & Erupsi Fungsi Inferior (In the Grip): Dalam kerangka Manual MBTI, stres sedang memicu eksagerasi fungsi dominan secara kaku, sedangkan stres kronis atau kelelahan menggeser kendali ke fungsi inferior yang tidak terlatih (out-of-character behavior). Dalam kondisi ini, responden sering melaporkan tipe terbalik atau kebingungan membaca hasil laporannya.",
+        "Risiko Salah Tafsir Konstruk (Disambiguasi E-I vs N): Tanpa pengukuran terpisah atas Neuroticism, rasa malu (shyness), ketakutan penolakan sosial, dan hipervigilansi ancaman kerap salah diklasifikasikan sebagai Introversion (I), padahal secara neurobiologis hal tersebut berakar pada sistem emosi negatif (Neuroticism), bukan rendahnya kebutuhan stimulasi sosial (low Extraversion).",
+        "Fungsi Pelengkap pada Mode Hybrid: Menyertakan IPIP-NEO-120 memberikan indikator langsung reaktivitas stres, ruminasi, regulasi amarah, dan kerentanan emosional (N1-N6) tanpa mengotori definisi netral 4 huruf MBTI."
+      ],
+      "citations": [
+        "02-mbti-manual-ed3.md#L13",
+        "02-mbti-manual-ed3.md#L54",
+        "02-mbti-manual-ed3.md#L59",
+        "02-mbti-manual-ed3.md#L144-L147",
+        "02-mbti-manual-ed3.md#L172-L173",
+        "08-larsen-buss-psychometrics.md#L199",
+        "09-nettle-personality.md#L70-L71",
+        "09-nettle-personality.md#L143",
+        "references-md/02-mbti-manual-ed3/auto/02-mbti-manual-ed3.md#L736-L740",
+        "references-md/02-mbti-manual-ed3/auto/02-mbti-manual-ed3.md#L3736-L3741",
+        "references-md/02-mbti-manual-ed3/auto/02-mbti-manual-ed3.md#L5971-L6019",
+        "references-md/02-mbti-manual-ed3/auto/02-mbti-manual-ed3.md#L6395"
+      ]
+    }
+  },
+  "bigFiveDomains": [
+    {
+      "code": "N",
+      "name": "Neurotisisme (Neuroticism)",
+      "oppositePoleLabel": "Stabilitas Emosional (Emotional Stability)",
+      "nettleArchetypeLabel": "Worriers",
+      "operationalDefinition": "Variasi dalam reaktivitas sistem emosi negatif (takut, cemas, marah, sedih, malu, bersalah) terhadap ancaman, kehilangan, atau ketidakpastian, yang bekerja mengikuti prinsip detektor asap (smoke detector principle): lebih memilih menyalakan alarm palsu daripada melewatkan bahaya nyata yang fatal.",
+      "neurobiologicalAndGeneticBasis": "Terkait erat dengan reaktivitas amigdala, korteks singulata anterior (anterior cingulate cortex), sistem Behavioral Inhibition System (BIS), regulasi serotonin, serta interaksi varian pendek gen transporter serotonin (5-HTT: s/s vs l/l) dengan peristiwa hidup penuh stres; heritabilitas sekitar 40%-50%.",
+      "adaptiveTradeOff": {
+        "evolutionaryPrinciple": "Kewaspadaan tinggi menyelamatkan leluhur dari predator, penyakit, dan pengucilan sosial (seleksi berfluktuasi), meski berbiaya stres psikofisiologis berkepanjangan di lingkungan aman.",
+        "benefits": [
+          "Kewaspadaan dini terhadap risiko nyata, ancaman finansial, kesehatan, maupun kesalahan kerja.",
+          "Motivasi berprestasi dan persiapan teliti demi mencegah kegagalan (kehati-hatian antisipatif).",
+          "Realisme depresif (depressive realism): penilaian risiko lebih objektif tanpa optimisme berlebihan."
+        ],
+        "costsAndRisks": [
+          "Ruminasi berkepanjangan, harga diri labil, fobia, insomnia, dan gangguan kecemasan atau depresi klinis (terutama pada paparan peristiwa stres bertumpuk).",
+          "Risiko ketidakstabilan hubungan dan perceraian jangka panjang (temuan studi longitudinal Kelly & Conley).",
+          "Jika ekstrem tinggi disertai disregulasi impuls: kerentanan terhadap gangguan kepribadian ambang (Borderline Personality Disorder)."
+        ],
+        "behavioralStrategies": {
+          "withTheSpin": "Menyalurkan kewaspadaan ke peran yang menuntut kendali mutu, audit risiko, persiapan kontingensi, dan evaluasi metodologi yang cermat.",
+          "againstTheSpin": "Mengelola hiperaktivasi detektor ancaman melalui olahraga rutin, terapi kognitif-perilaku (CBT) atas distorsi kognitif, menulis ekspresif, latihan relaksasi/mindfulness, serta penguatan dukungan sosial."
+        }
+      },
+      "mbtiBridge": {
+        "primaryMbtiDichotomy": null,
+        "secondaryMbtiLinks": [
+          "Korelasi lemah dengan EI ke arah I (r = +0.16 pria, +0.17 wanita; theta > 0).",
+          "Korelasi lemah-moderat dengan TF pada wanita ke arah F (r = +0.28; theta > 0).",
+          "Korelasi STAI Trait Anxiety mengarah ke I (r = +0.38) dan J (r = -0.24)."
+        ],
+        "disambiguationNotes": "Tidak diwakili huruf khusus di MBTI. Dalam aplikasi, skor N dipakai untuk menafsirkan konteks stres, membedakan introversi netral dari kecemasan sosial, serta menjelaskan fluktuasi PCI atau risiko in-the-grip."
+      },
+      "facets": [
+        {
+          "facetNumber": 1,
+          "facetCode": "N1",
+          "key": "anxiety",
+          "name": "Kecemasan (Anxiety)",
+          "operationalDefinition": "Kecenderungan merasa tegang, khawatir, mudah gugup, dan mengantisipasi kemungkinan terburuk di masa depan.",
+          "adaptiveTradeOff": "Manfaat: deteksi dini potensi bahaya dan kesiagaan; Biaya: kelelahan mental akibat kekhawatiran kronis pada situasi ambigu.",
+          "ipipItemCount": 4
+        },
+        {
+          "facetNumber": 2,
+          "facetCode": "N2",
+          "key": "anger",
+          "name": "Amarah (Anger)",
+          "operationalDefinition": "Kemudahan mengalami frustrasi, jengkel, atau kehilangan kendali amarah ketika menghadapi hambatan atau perlakuan tidak adil.",
+          "adaptiveTradeOff": "Manfaat: sinyal cepat untuk membela batas diri dan menuntut keadilan; Biaya: konflik interpersonal dan risiko kardiovaskular akibat hostilitas kronis.",
+          "ipipItemCount": 4
+        },
+        {
+          "facetNumber": 3,
+          "facetCode": "N3",
+          "key": "depression",
+          "name": "Kemurungan / Depresi (Depression)",
+          "operationalDefinition": "Kecenderungan mengalami kesedihan, keputusasaan, ketidakpuasan terhadap diri sendiri, dan hilangnya semangat.",
+          "adaptiveTradeOff": "Manfaat: penarikan energi sementara untuk mengevaluasi ulang tujuan yang gagal dan realisme kognitif; Biaya: risiko episode depresif berat dan penurunan fungsi harian.",
+          "ipipItemCount": 4
+        },
+        {
+          "facetNumber": 4,
+          "facetCode": "N4",
+          "key": "self_consciousness",
+          "name": "Kesadaran Diri Berlebih / Kepekaan Sosial (Self-Consciousness)",
+          "operationalDefinition": "Kepekaan berlebih terhadap penilaian orang lain, rasa canggung dalam situasi sosial, dan ketakutan menarik perhatian negatif.",
+          "adaptiveTradeOff": "Manfaat: kepekaan tinggi terhadap norma kelompok sehingga terhindar dari pengasingan sosial (ostracism); Biaya: penghindaran sosial yang sering disalahartikan sebagai Introversion.",
+          "ipipItemCount": 4
+        },
+        {
+          "facetNumber": 5,
+          "facetCode": "N5",
+          "key": "immoderation",
+          "name": "Ketidakmampuan Menahan Dorongan (Immoderation)",
+          "operationalDefinition": "Kesulitan mengendalikan keinginan atau dorongan sesaat (cravings), seperti makan atau berbelanja berlebihan saat tertekan.",
+          "adaptiveTradeOff": "Manfaat: pemanfaatan cepat sumber daya atau kenikmatan saat tersedia; Biaya: penyesalan jangka panjang, perilaku kompulsif, dan gangguan regulasi diri.",
+          "ipipItemCount": 4
+        },
+        {
+          "facetNumber": 6,
+          "facetCode": "N6",
+          "key": "vulnerability",
+          "name": "Kerentanan terhadap Stres (Vulnerability)",
+          "operationalDefinition": "Kecenderungan merasa kewalahan, panik, atau tidak berdaya ketika menghadapi tekanan berat atau krisis.",
+          "adaptiveTradeOff": "Manfaat: mendorong pencarian bantuan atau perlindungan saat tuntutan melampaui kapasitas; Biaya: kelumpuhan keputusan di situasi darurat.",
+          "ipipItemCount": 4
+        }
+      ],
+      "citations": [
+        "08-larsen-buss-psychometrics.md#L174",
+        "08-larsen-buss-psychometrics.md#L225",
+        "09-nettle-personality.md#L71",
+        "09-nettle-personality.md#L100-L112",
+        "09-nettle-personality.md#L148",
+        "11-open-datasets-notes.md#L133"
+      ]
+    },
+    {
+      "code": "E",
+      "name": "Ekstraversi (Extraversion)",
+      "oppositePoleLabel": "Introversi (Introversion)",
+      "nettleArchetypeLabel": "Wanderers",
+      "operationalDefinition": "Variasi dalam responsivitas emosi positif terhadap insentif tak bersyarat (hubungan sosial, status, perhatian, kesenangan fisik) maupun insentif bersyarat (pencapaian, penghargaan). Berbeda dari rasa malu: skor rendah berarti rendahnya dorongan mencari imbalan eksternal, bukan kecemasan sosial.",
+      "neurobiologicalAndGeneticBasis": "Ditopang oleh sirkuit imbalan dopaminergik mesolimbik (Ventral Tegmental Area / VTA, nucleus accumbens, proyeksi korteks frontal), Behavioral Activation System (BAS), teori reaktivitas gairah (arousal) Eysenck, serta asosiasi poligenik termasuk varian gen reseptor dopamin DRD4; heritabilitas sekitar 40%-50%.",
+      "adaptiveTradeOff": {
+        "evolutionaryPrinciple": "Dorongan mengejar status, aliansi, pasangan, dan wilayah baru memaksimalkan peluang reproduksi dan kepemimpinan, namun mengorbankan stabilitas dan meningkatkan eksposur bahaya fisik.",
+        "benefits": [
+          "Energi sosial tinggi, inisiatif kepemimpinan, persuasi, dan jejaring dukungan sosial luas.",
+          "Keberanian eksplorasi peluang baru, mobilitas tinggi, dan capaian status kompetitif.",
+          "Kadar emosi positif dan daya tahan koping sosial lebih tinggi pada situasi interaktif."
+        ],
+        "costsAndRisks": [
+          "Kecenderungan mengabaikan pemeliharaan aset atau relasi yang sudah mapan demi mengejar stimulasi baru.",
+          "Risiko kecelakaan fisik, perilaku impulsif berisiko, dan ketidakstabilan relasi atau pernikahan.",
+          "Penurunan suasana hati dan rasa tertekan ketika berada dalam isolasi atau kesendirian berkepanjangan."
+        ],
+        "behavioralStrategies": {
+          "withTheSpin": "Menyalurkan kebutuhan stimulasi dan eksplorasi ke proyek inovatif, peran publik, kepemimpinan kolaboratif, atau aktivitas fisik menantang yang aman.",
+          "againstTheSpin": "Membangun jeda refleksi sebelum berkomitmen besar serta melatih kesabaran menjaga rutinitas pemeliharaan hubungan dan pekerjaan jangka panjang."
+        }
+      },
+      "mbtiBridge": {
+        "primaryMbtiDichotomy": "EI (r = -0.74 pria, -0.69 wanita; skor Extraversion tinggi mengarah kuat ke kutub kiri E, theta < 0).",
+        "secondaryMbtiLinks": [
+          "Korelasi lemah pada wanita dengan SN ke arah N (r = +0.22; theta > 0).",
+          "Korelasi lemah dengan JP ke arah P (r = +0.15 pria, +0.20 wanita; theta > 0)."
+        ],
+        "disambiguationNotes": "MBTI memandang E-I sebagai arah aliran energi (dunia luar vs dunia batin) yang netral, sedangkan Big Five E mengukur energi positif, asertivitas, dan pencari sensasi. Di samping itu, kuota E (kuantitas interaksi) harus dipisahkan dari A (keharmonisan interaksi)."
+      },
+      "facets": [
+        {
+          "facetNumber": 1,
+          "facetCode": "E1",
+          "key": "friendliness",
+          "name": "Keramahan Sosial / Kehangatan (Friendliness)",
+          "operationalDefinition": "Kemudahan menjalin keakraban, rasa nyaman di sekitar orang lain, dan keterbukaan dalam menyapa serta berteman.",
+          "adaptiveTradeOff": "Manfaat: cepat membangun jejaring kepercayaan dan koalisi sosial; Biaya: berisiko kelelahan interaksi atau terlalu mengandalkan stimulasi luar.",
+          "ipipItemCount": 4
+        },
+        {
+          "facetNumber": 2,
+          "facetCode": "E2",
+          "key": "gregariousness",
+          "name": "Kegemaran Berkumpul (Gregariousness)",
+          "operationalDefinition": "Preferensi berada di tengah keramaian, acara sosial besar, dan interaksi kelompok yang ramai.",
+          "adaptiveTradeOff": "Manfaat: dukungan kelompok luas dan arus informasi sosial cepat; Biaya: kurang tahan bekerja atau tinggal lama dalam kesendirian.",
+          "ipipItemCount": 4
+        },
+        {
+          "facetNumber": 3,
+          "facetCode": "E3",
+          "key": "assertiveness",
+          "name": "Ketegasan / Asertivitas (Assertiveness)",
+          "operationalDefinition": "Kecenderungan mengambil alih kendali situasi, memimpin orang lain, dan menyatakan pendapat secara langsung tanpa ragu.",
+          "adaptiveTradeOff": "Manfaat: efektivitas kepemimpinan dan negosiasi status; Biaya: potensi mendominasi percakapan atau memicu gesekan otoritas.",
+          "ipipItemCount": 4
+        },
+        {
+          "facetNumber": 4,
+          "facetCode": "E4",
+          "key": "activity_level",
+          "name": "Tingkat Aktivitas (Activity Level)",
+          "operationalDefinition": "Tempo hidup yang cepat, kesibukan tinggi, dan dorongan untuk terus bergerak serta mengisi waktu luang dengan kegiatan.",
+          "adaptiveTradeOff": "Manfaat: produktivitas gerak cepat dan vitalitas tinggi; Biaya: sulit melambat untuk refleksi mendalam atau pemulihan pasif.",
+          "ipipItemCount": 4
+        },
+        {
+          "facetNumber": 5,
+          "facetCode": "E5",
+          "key": "excitement_seeking",
+          "name": "Pencarian Sensasi / Kegembiraan (Excitement-Seeking)",
+          "operationalDefinition": "Kebutuhan akan rangsangan kuat, petualangan, risiko, dan suasana penuh adrenalin agar tidak bosan.",
+          "adaptiveTradeOff": "Manfaat: keberanian mengambil peluang baru dan ketahanan di medan dinamis; Biaya: kerentanan terhadap tindakan sembrono dan kecelakaan.",
+          "ipipItemCount": 4
+        },
+        {
+          "facetNumber": 6,
+          "facetCode": "E6",
+          "key": "cheerfulness",
+          "name": "Keceriaan (Cheerfulness)",
+          "operationalDefinition": "Kecenderungan merasakan antusiasme, kegembiraan, optimisme, dan memancarkan afek positif dalam keseharian.",
+          "adaptiveTradeOff": "Manfaat: daya tarik sosial tinggi dan ketahanan emosional; Biaya: potensi meremehkan risiko nyata akibat bias optimisme.",
+          "ipipItemCount": 4
+        }
+      ],
+      "citations": [
+        "08-larsen-buss-psychometrics.md#L84-L86",
+        "08-larsen-buss-psychometrics.md#L222",
+        "09-nettle-personality.md#L70",
+        "09-nettle-personality.md#L100-L102",
+        "09-nettle-personality.md#L147",
+        "11-open-datasets-notes.md#L134"
+      ]
+    },
+    {
+      "code": "O",
+      "name": "Keterbukaan terhadap Pengalaman (Openness to Experience)",
+      "oppositePoleLabel": "Konvensionalitas / Ketertutupan Pengalaman (Closedness to Experience)",
+      "nettleArchetypeLabel": "Poets",
+      "operationalDefinition": "Keluasan jaringan asosiasi mental (broadened associations), pemikiran divergen, rasa ingin tahu intelektual, kepekaan estetika, penghayatan emosi mendalam, serta keterbukaan terhadap gagasan dan nilai yang tidak konvensional.",
+      "neurobiologicalAndGeneticBasis": "Berkaitan dengan fungsi integratif lobus frontal, melemahnya inhibisi laten (latent inhibition) terhadap rangsangan periferal, serta irisan mekanistik tertentu dengan spektrum pemikiran divergen dan asosiasi tidak biasa; berkorelasi moderat dengan kecerdasan verbal/umum (r ~ 0.3) dan keterbukaan kultural.",
+      "adaptiveTradeOff": {
+        "evolutionaryPrinciple": "Kreativitas artistik, inovasi simbolik, dan daya imajinasi berfungsi sebagai indikator kecakapan mental dan penarik seleksi pasangan (mate selection), namun melemahnya penyaringan asosiasi dapat menimbulkan distorsi persepsi realitas.",
+        "benefits": [
+          "Kreativitas tinggi dalam seni, sains konseptual, penulisan, dan pemecahan masalah non-linear.",
+          "Toleransi terhadap ambiguitas, keluwesan lintas budaya, dan kemampuan melihat pola tersembunyi.",
+          "Daya tarik intelektual dan kultural dalam kolaborasi maupun seleksi pasangan."
+        ],
+        "costsAndRisks": [
+          "Disorganisasi perhatian atau kesulitan mempertahankan rutinitas administratif yang berulang.",
+          "Kerentanan terhadap keyakinan esoterik/paranormal yang tidak berdasar serta pengalaman ganjil (Unusual Experiences / schizotypy, r ~ 0.4-0.47).",
+          "Pada bentuk ekstrem tanpa pengujian realitas: pemikiran eksentrik yang mengasingkan diri dari lingkungan praktis."
+        ],
+        "behavioralStrategies": {
+          "withTheSpin": "Memilih peran riset eksploratif, desain, strategi konseptual, atau karya kreatif yang menghargai pemikiran divergen.",
+          "againstTheSpin": "Mengimbangi asosiasi bebas dengan mekanisme pengujian realitas, tenggat konkret, dan validasi data empiris."
+        }
+      },
+      "mbtiBridge": {
+        "primaryMbtiDichotomy": "SN (r = +0.72 pria, +0.69 wanita; skor Openness tinggi mengarah kuat ke kutub kanan N, theta > 0).",
+        "secondaryMbtiLinks": [
+          "Korelasi lemah-moderat dengan JP ke arah P (r = +0.30 pria, +0.26 wanita; theta > 0)."
+        ],
+        "disambiguationNotes": "Meski O berkonvergensi kuat dengan N (theta > 0), faset O3 (Emotionality) dan O2 (Artistic Interests) kerap beririsan secara semantik dengan persepsi publik atas Feeling (F), dan faset O4 (Adventurousness) dengan Perceiving (P). Penilaian faset memisahkan aspek kognitif-konseptual (O5 Intellect, O1 Imagination) dari aspek emosional atau politik (O6)."
+      },
+      "facets": [
+        {
+          "facetNumber": 1,
+          "facetCode": "O1",
+          "key": "imagination",
+          "name": "Imajinasi (Imagination)",
+          "operationalDefinition": "Kebiasaan berfantasi, mengolah dunia batin yang kaya, dan membayangkan kemungkinan di luar realitas langsung.",
+          "adaptiveTradeOff": "Manfaat: sumber gagasan orisinal dan simulasi skenario masa depan; Biaya: mudah melamun dan terlepas dari tugas praktis saat ini.",
+          "ipipItemCount": 4
+        },
+        {
+          "facetNumber": 2,
+          "facetCode": "O2",
+          "key": "artistic_interests",
+          "name": "Minat Estetika / Artistik (Artistic Interests)",
+          "operationalDefinition": "Apresiasi mendalam terhadap keindahan visual, seni, puisi, musik, maupun pola alam yang sering luput dari perhatian umum.",
+          "adaptiveTradeOff": "Manfaat: pengayaan pengalaman batin dan kreativitas ekspresif; Biaya: potensi bias penilaian jika diukur lewat akses fasilitas budaya tertentu (mis. museum).",
+          "ipipItemCount": 4
+        },
+        {
+          "facetNumber": 3,
+          "facetCode": "O3",
+          "key": "emotionality",
+          "name": "Penghayatan Emosi (Emotionality)",
+          "operationalDefinition": "Kesadaran, kedalaman, dan ketajaman dalam menghayati respons emosional diri sendiri maupun orang lain (berbeda dari kestabilan emosi N).",
+          "adaptiveTradeOff": "Manfaat: empati estetika dan kepekaan makna batin; Biaya: intensitas perasaan dapat memicu kewalahan bila tidak diimbangi regulasi.",
+          "ipipItemCount": 4
+        },
+        {
+          "facetNumber": 4,
+          "facetCode": "O4",
+          "key": "adventurousness",
+          "name": "Kesukaan akan Variasi / Petualangan (Adventurousness)",
+          "operationalDefinition": "Kesediaan mencoba aktivitas baru, variasi cara kerja, dan perubahan rutinitas dibanding bertahan pada kebiasaan lama.",
+          "adaptiveTradeOff": "Manfaat: keluwesan adaptif terhadap perubahan; Biaya: cepat jenuh pada prosedur standar yang menuntut pengulangan.",
+          "ipipItemCount": 4
+        },
+        {
+          "facetNumber": 5,
+          "facetCode": "O5",
+          "key": "intellect",
+          "name": "Intelektualitas / Rasa Ingin Tahu Abstrak (Intellect)",
+          "operationalDefinition": "Minat pada gagasan abstrak, diskusi filosofis-teoretis, dan bacaan yang menantang secara intelektual (berbeda dari skor IQ murni).",
+          "adaptiveTradeOff": "Manfaat: kedalaman analisis konseptual; Biaya: bisa terlihat terlalu teoretis atau kurang membumi bagi rekan berorientasi praktis.",
+          "ipipItemCount": 4
+        },
+        {
+          "facetNumber": 6,
+          "facetCode": "O6",
+          "key": "liberalism",
+          "name": "Keterbukaan Nilai / Progresivitas (Liberalism)",
+          "operationalDefinition": "Kesiapan meninjau ulang otoritas, tradisi, dan aturan moral yang mapan demi mempertimbangkan perspektif sosial yang lebih luas.",
+          "adaptiveTradeOff": "Manfaat: pembaruan norma yang inklusif; Biaya: berpotensi memicu ketegangan dengan lingkungan tradisional serta rentan bias politik Barat bila item tidak diadaptasi.",
+          "ipipItemCount": 4
+        }
+      ],
+      "citations": [
+        "08-larsen-buss-psychometrics.md#L226",
+        "09-nettle-personality.md#L74",
+        "09-nettle-personality.md#L119-L120",
+        "09-nettle-personality.md#L151",
+        "09-nettle-personality.md#L198",
+        "11-open-datasets-notes.md#L135"
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Keramahan (Agreeableness)",
+      "oppositePoleLabel": "Antagonisme / Ketegasan Kompetitif (Antagonism)",
+      "nettleArchetypeLabel": "Empathizers",
+      "operationalDefinition": "Kecenderungan prososial, empatik, penuh kepercayaan, dan preferensi memperhatikan kepentingan orang lain (other-regarding preferences) yang ditopang kapasitas Theory of Mind (ToM) dalam dimensi mentalizing dan empathizing.",
+      "neurobiologicalAndGeneticBasis": "Melibatkan jaringan saraf empati kognitif (mentalizing) dan resonansi afektif (empathizing), serta regulasi hormonal (mis. pengaruh testosteron pada penurunan empati kognitif). Wanita rata-rata mencatat skor >0.5 SD lebih tinggi daripada pria lintas studi meta-analisis.",
+      "adaptiveTradeOff": {
+        "evolutionaryPrinciple": "Kooperasi menjaga kohesi kelompok dan menjadi salah satu dari tiga penahan perilaku antisosial (tripartite restraints) bersama ketelitian dan kewaspadaan sanksi; namun sikap terlalu mengalah merugikan kompetisi sumber daya individual.",
+        "benefits": [
+          "Harmoni relasi jangka panjang, kepercayaan sosial tinggi, dan dukungan koalisi tim yang kokoh.",
+          "Kepuasan moral dari membantu sesama serta efektivitas tinggi di peran konseling, pendidikan, dan pendampingan.",
+          "Melindungi individu dari perilaku eksploitatif atau agresivitas destruktif."
+        ],
+        "costsAndRisks": [
+          "Paradoks karier eksekutif (nice guys finish last): individu sangat ramah cenderung memperoleh kompensasi negosiasi lebih rendah dan lebih sulit mengambil keputusan pemangkasan yang tidak populer.",
+          "Risiko dimanfaatkan orang lain atau terjebak submisivitas ekstrem (dependent personality pattern).",
+          "Sebaliknya, skor ekstrem rendah berisiko memicu permusuhan rekan kerja, psikopati, dan sanksi sosial."
+        ],
+        "behavioralStrategies": {
+          "withTheSpin": "Memanfaatkan kepekaan interpersonal pada peran mediasi, pembinaan talenta, layanan manusia, dan pemeliharaan budaya kolaboratif.",
+          "againstTheSpin": "Melatih asertivitas serta menetapkan batas interpersonal yang tegas agar empati tidak berubah menjadi pengorbanan diri berlebih."
+        }
+      },
+      "mbtiBridge": {
+        "primaryMbtiDichotomy": "TF (r = +0.44 pria, +0.46 wanita; skor Agreeableness tinggi mengarah ke kutub kanan F, theta > 0).",
+        "secondaryMbtiLinks": [
+          "Korelasi hampir nol dengan EI, SN, dan JP pada studi NEO-PI."
+        ],
+        "disambiguationNotes": "Penting memisahkan Agreeableness dari Feeling secara ketat: Feeling (F) adalah cara menilai berdasarkan nilai personal/kemanusiaan (bukan sekadar sikap mengalah), sedangkan Thinking (T) adalah logika objektif (bukan niat jahat atau antagonisme)."
+      },
+      "facets": [
+        {
+          "facetNumber": 1,
+          "facetCode": "A1",
+          "key": "trust",
+          "name": "Kepercayaan kepada Orang Lain (Trust)",
+          "operationalDefinition": "Keyakinan dasar bahwa orang lain pada umumnya jujur, dapat diandalkan, dan memiliki niat baik.",
+          "adaptiveTradeOff": "Manfaat: mengurangi biaya transaksi sosial dan mempercepat kolaborasi; Biaya: rentan tertipu bila mengabaikan verifikasi objektif.",
+          "ipipItemCount": 4
+        },
+        {
+          "facetNumber": 2,
+          "facetCode": "A2",
+          "key": "morality",
+          "name": "Ketulusan Moral (Morality)",
+          "operationalDefinition": "Penolakan terhadap kecurangan, manipulasi, dan pemanfaatan orang lain demi keuntungan pribadi.",
+          "adaptiveTradeOff": "Manfaat: reputasi integritas tinggi dan kepercayaan jangka panjang; Biaya: dirugikan dalam lingkungan kompetitif yang permisif terhadap taktik manipulatif.",
+          "ipipItemCount": 4
+        },
+        {
+          "facetNumber": 3,
+          "facetCode": "A3",
+          "key": "altruism",
+          "name": "Altruisme / Kepedulian (Altruism)",
+          "operationalDefinition": "Kesediaan aktif membantu, meluangkan waktu, dan memperhatikan kesejahteraan orang lain.",
+          "adaptiveTradeOff": "Manfaat: memperkuat timbal balik sosial dan kesejahteraan psikologis; Biaya: risiko kelelahan emosional atau terabaikannya prioritas diri sendiri.",
+          "ipipItemCount": 4
+        },
+        {
+          "facetNumber": 4,
+          "facetCode": "A4",
+          "key": "cooperation",
+          "name": "Sikap Kooperatif (Cooperation)",
+          "operationalDefinition": "Preferensi meredam konflik, menghindari konfrontasi agresif atau balas dendam, dan mencari titik temu.",
+          "adaptiveTradeOff": "Manfaat: menjaga perdamaian kelompok; Biaya: kecenderungan menghindari konflik penting yang sebenarnya perlu diselesaikan secara terbuka.",
+          "ipipItemCount": 4
+        },
+        {
+          "facetNumber": 5,
+          "facetCode": "A5",
+          "key": "modesty",
+          "name": "Kerendahan Hati (Modesty)",
+          "operationalDefinition": "Sikap tidak menyombongkan kelebihan diri dan tidak merasa lebih unggul daripada orang lain.",
+          "adaptiveTradeOff": "Manfaat: diterima luas oleh kelompok dan meredam kecemburuan sosial; Biaya: sering meremehkan pencapaian sendiri dalam promosi atau wawancara kerja.",
+          "ipipItemCount": 4
+        },
+        {
+          "facetNumber": 6,
+          "facetCode": "A6",
+          "key": "sympathy",
+          "name": "Simpati / Kepekaan Kasih (Sympathy)",
+          "operationalDefinition": "Resonansi emosional dan rasa iba terhadap penderitaan atau kesulitan orang yang kurang beruntung.",
+          "adaptiveTradeOff": "Manfaat: mendorong tindakan solidaritas dan keadilan sosial; Biaya: berpotensi memengaruhi objektivitas saat harus mengambil keputusan rasional yang sulit.",
+          "ipipItemCount": 4
+        }
+      ],
+      "citations": [
+        "08-larsen-buss-psychometrics.md#L181",
+        "08-larsen-buss-psychometrics.md#L223",
+        "09-nettle-personality.md#L73",
+        "09-nettle-personality.md#L117-L118",
+        "09-nettle-personality.md#L150",
+        "11-open-datasets-notes.md#L136"
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Ketelitian (Conscientiousness)",
+      "oppositePoleLabel": "Spontanitas / Impulsivitas (Unconscientiousness / Impulsivity)",
+      "nettleArchetypeLabel": "Controllers",
+      "operationalDefinition": "Kapasitas pengendalian impuls, inhibisi respons jangka pendek, keteraturan, rasa tanggung jawab, dan ketekunan terarah demi mencapai tujuan jangka panjang.",
+      "neurobiologicalAndGeneticBasis": "Bertumpu pada fungsi eksekutif korteks prefrontal dorsolateral (dorsolateral prefrontal cortex) dan korteks orbitofrontal (orbitofrontal cortex) dalam evaluasi konsekuensi masa depan dan inhibisi impuls (teruji pada Iowa Gambling Task dan Go/No-Go); berkembang meningkat seiring kedewasaan (maturity principle).",
+      "adaptiveTradeOff": {
+        "evolutionaryPrinciple": "Menunda kepuasan demi rencana jangka panjang meningkatkan kesehatan, stabilitas sosial, dan akumulasi sumber daya, tetapi kekakuan kontrol dapat menghambat keluwesan oportunistik saat lingkungan berubah cepat.",
+        "benefits": [
+          "Prediktor terkuat keberhasilan akademik, kinerja kerja konsisten (terutama di pekerjaan berotonomi tinggi, r ~ 0.2), serta stabilitas finansial dan keluarga.",
+          "Berkorelasi kuat dengan umur panjang dan penurunan risiko mortalitas (penurunan ~13% pada studi >6.000 dewasa; ketiadaannya meningkatkan risiko kematian tahunan ~30% pada kohort Terman).",
+          "Menahan perilaku berisiko, adiksi, dan pelanggaran aturan."
+        ],
+        "costsAndRisks": [
+          "Skor sangat rendah meningkatkan risiko adiksi, judi patologis, penundaan kronis, dan kecelakaan akibat kecerobohan.",
+          "Skor ekstrem tinggi berisiko berkembang menjadi perfeksionisme kaku, kecanduan kerja (workaholism), kesulitan berkolaborasi pada situasi tak terstruktur, hingga gangguan kepribadian obsesif-kompulsif (OCPD).",
+          "Terdapat korelasi negatif lemah dengan kecerdasan kognitif (IQ) pada sebagian sampel karena individu ber-IQ tinggi kadang lebih mengandalkan kecepatan berpikir instan daripada disiplin prosedural."
+        ],
+        "behavioralStrategies": {
+          "withTheSpin": "Menempatkan diri pada lingkungan kerja yang menghargai keandalan, perencanaan jangka panjang, dan otonomi eksekusi terstruktur.",
+          "againstTheSpin": "Bagi skor rendah: membangun sistem pengingat eksternal, rutinitas wajib, dan pemecahan tugas kecil; bagi skor ekstrem tinggi: menjadwalkan jeda pemulihan sadar serta menoleransi ketidaksempurnaan non-kritis."
+        }
+      },
+      "mbtiBridge": {
+        "primaryMbtiDichotomy": "JP (r = -0.49 pria, -0.46 wanita; skor Conscientiousness tinggi mengarah kuat ke kutub kiri J, theta < 0).",
+        "secondaryMbtiLinks": [
+          "Korelasi lemah dengan TF ke arah T (r = -0.15 pria p < .05, -0.22 wanita p < .01; theta < 0)."
+        ],
+        "disambiguationNotes": "Conscientiousness menjelaskan aspek keteraturan (C2), kewajiban (C3), dan kehati-hatian (C6) dari Judging (J), tetapi J-P pada MBTI juga mencakup fungsi kognitif mana yang diekstraverkan. Orang dengan preferensi Perceiving (P) tetap dapat memiliki C1 (Self-Efficacy) dan C4 (Achievement-Striving) yang tinggi saat mengerjakan bidang minatnya."
+      },
+      "facets": [
+        {
+          "facetNumber": 1,
+          "facetCode": "C1",
+          "key": "self_efficacy",
+          "name": "Efikasi Diri / Kecakapan (Self-Efficacy)",
+          "operationalDefinition": "Keyakinan atas kompetensi diri untuk menyelesaikan tugas dengan baik, unggul dalam pekerjaan, dan menangani tantangan secara efektif.",
+          "adaptiveTradeOff": "Manfaat: ketangguhan eksekusi dan rasa mampu; Biaya: bisa berisiko kecewa berat jika mengabaikan batas kendali eksternal.",
+          "ipipItemCount": 4
+        },
+        {
+          "facetNumber": 2,
+          "facetCode": "C2",
+          "key": "orderliness",
+          "name": "Keteraturan (Orderliness)",
+          "operationalDefinition": "Kebiasaan menata ruang, barang, jadwal, dan alur kerja secara rapi dan sistematis.",
+          "adaptiveTradeOff": "Manfaat: efisiensi pencarian dan kejelasan struktur; Biaya: mudah terganggu atau frustrasi dalam lingkungan kerja yang dinamis dan berantakan.",
+          "ipipItemCount": 4
+        },
+        {
+          "facetNumber": 3,
+          "facetCode": "C3",
+          "key": "dutifulness",
+          "name": "Kepatuhan Tugas / Rasa Tanggung Jawab (Dutifulness)",
+          "operationalDefinition": "Komitmen kuat untuk menepati janji, mematuhi aturan moral/sosial, dan menunaikan kewajiban secara tepercaya.",
+          "adaptiveTradeOff": "Manfaat: keandalan sosial dan kepercayaan institusional; Biaya: rentan kepatuhan kaku terhadap aturan yang sudah usang.",
+          "ipipItemCount": 4
+        },
+        {
+          "facetNumber": 4,
+          "facetCode": "C4",
+          "key": "achievement_striving",
+          "name": "Dorongan Berprestasi (Achievement-Striving)",
+          "operationalDefinition": "Etos kerja keras, standar aspirasi tinggi, dan kesediaan mencurahkan usaha melampaui batas minimal.",
+          "adaptiveTradeOff": "Manfaat: capaian karier dan keunggulan performa; Biaya: kerentanan kelelahan kerja (burnout) bila tuntutan tinggi tak diimbangi otonomi dan istirahat.",
+          "ipipItemCount": 4
+        },
+        {
+          "facetNumber": 5,
+          "facetCode": "C5",
+          "key": "self_discipline",
+          "name": "Disiplin Diri (Self-Discipline)",
+          "operationalDefinition": "Kemampuan memulai tugas tanpa menunda, mempertahankan fokus hingga selesai, dan tidak membuang waktu.",
+          "adaptiveTradeOff": "Manfaat: konsistensi menuntaskan rencana jangka panjang; Biaya: berisiko kaku apabila terus memaksakan eksekusi saat rencana awal perlu diubah.",
+          "ipipItemCount": 4
+        },
+        {
+          "facetNumber": 6,
+          "facetCode": "C6",
+          "key": "cautiousness",
+          "name": "Kehati-hatian (Cautiousness)",
+          "operationalDefinition": "Kebiasaan berpikir matang, menimbang konsekuensi, dan menghindari tindakan tergesa-gesa sebelum memutuskan.",
+          "adaptiveTradeOff": "Manfaat: meminimalkan kesalahan fatal dan impulsivitas; Biaya: kelambanan mengambil peluang yang menuntut keputusan cepat.",
+          "ipipItemCount": 4
+        }
+      ],
+      "citations": [
+        "08-larsen-buss-psychometrics.md#L182",
+        "08-larsen-buss-psychometrics.md#L224",
+        "09-nettle-personality.md#L72",
+        "09-nettle-personality.md#L110",
+        "09-nettle-personality.md#L115-L116",
+        "09-nettle-personality.md#L149",
+        "10-openstax-personality.md#L134",
+        "11-open-datasets-notes.md#L137"
+      ]
+    }
+  ],
+  "ipipTranslationAudit": {
+    "sourceFiles": [
+      "references/ipip-neo/ipip-neo-120-id-questions.json",
+      "references/ipip-neo/ipip-neo-120-en-questions.json",
+      "references/ipip-neo/ipip-neo-120-id-choices.js",
+      "docs/knowledge-base/sources/11-open-datasets-notes.md"
+    ],
+    "licenseNote": "Butir IPIP-NEO berstatus Public Domain dan berkas struktur JSON/skoring dari Alheimsins/b5-johnson-120-ipip-neo-pi-r berlisensi MIT, sehingga aman dimodifikasi dan digunakan secara komersial dengan menyertakan atribusi lisensi MIT.",
+    "datasetOverview": {
+      "totalItems": 120,
+      "structure": "5 domain x 6 faset x 4 item (total 65 item keyed 'plus', 55 item keyed 'minus').",
+      "readyWithoutRevisionCount": 59,
+      "totalItemsRequiringRevision": 61,
+      "scaleOptionsRequiringRevision": 1
+    },
+    "scaleChoiceAudit": {
+      "file": "references/ipip-neo/ipip-neo-120-id-choices.js",
+      "point": 3,
+      "currentLabel": "Antara Akurat Ataupun Tidak Akurat",
+      "issue": "Melanggar kaidah pasangan korelatif Bahasa Indonesia baku ('antara ... dan ...' atau 'baik ... maupun ...').",
+      "recommendedLabel": "Netral (atau: Tidak Akurat Maupun Akurat)",
+      "citation": "11-open-datasets-notes.md#L142"
+    },
+    "summaryByCategory": {
+      "A_CRITICAL_CONSTRUCT_ERROR": {
+        "description": "Salah arti kritis atau pergeseran konstruk antar-domain/faset. WAJIB diperbaiki sebelum rilis modul question-bank.",
+        "count": 10,
+        "itemNumbers": [
+          "012",
+          "013",
+          "019",
+          "021",
+          "044",
+          "047",
+          "103",
+          "109",
+          "114",
+          "118"
+        ],
+        "ids": [
+          "8af754f2-68e9-48f3-8c5d-2e6633d4472c",
+          "0727def6-3d18-4221-bf38-86b58f9f3eed",
+          "e2028ad3-b128-4f76-be57-398bfe2aff22",
+          "481efd08-c810-43b1-a952-f8ac9052f96b",
+          "ada867af-4db1-4e3d-a604-2b695c1806e5",
+          "d07b6c67-0d02-4948-a997-bb84ac234cd8",
+          "4fd25155-9cc2-4cd6-8852-3e0ca2d5e95d",
+          "17910a55-a64a-4ed0-8b46-293e2fa2fe03",
+          "80c1d149-7050-481a-9953-aefb441642e7",
+          "580b08d1-3c94-46e9-9d07-d6d80c698127"
+        ]
+      },
+      "B_CULTURAL_BIAS": {
+        "description": "Bias konteks budaya atau spektrum sosio-politik AS (4 item total: #021 bertumpuk dengan Kategori A, ditambah 3 item tambahan).",
+        "totalCount": 4,
+        "uniqueBeyondACount": 3,
+        "itemNumbers": [
+          "021",
+          "028",
+          "088",
+          "098"
+        ],
+        "ids": [
+          "481efd08-c810-43b1-a952-f8ac9052f96b",
+          "79186f48-e7fa-4df4-b74b-b0627ee244e1",
+          "96ba77b2-1a44-4dfd-95f9-ae4d1f714460",
+          "87c5b27e-59a8-4c48-8ba8-f5413d735693"
+        ]
+      },
+      "C_GRAMMAR_AND_TYPO": {
+        "description": "Salah ketik (typo), preposisi tidak baku, atau kesalahan tata bahasa (9 item termasuk #047 & #114 yang bertumpuk dengan A, ditambah opsi skala tengah choices.js).",
+        "itemCount": 9,
+        "itemNumbers": [
+          "020",
+          "035",
+          "041",
+          "047",
+          "050",
+          "064",
+          "097",
+          "114",
+          "119"
+        ],
+        "ids": [
+          "b7fc949b-02b6-4cb9-a3e2-dbb3d824b55f",
+          "f110fc66-2e9e-413c-920b-19f05e63d7ac",
+          "f0a14e16-d726-47e9-a2c1-647fd3d7d52e",
+          "d07b6c67-0d02-4948-a997-bb84ac234cd8",
+          "f12c3d9d-1d12-4aa6-ad2e-009cd0651cbb",
+          "c63e6121-c3ed-40cc-abc2-c1e6ea1e0858",
+          "9a47184f-6046-4e68-a61b-3d9b357b86ea",
+          "80c1d149-7050-481a-9953-aefb441642e7",
+          "48bee420-60c0-45cd-be43-3893dbc1969a"
+        ]
+      },
+      "D_PRONOUN_INCONSISTENCY": {
+        "description": "Inkonsistensi pronomina orang pertama ('-ku' di tengah dominasi 'saya').",
+        "count": 3,
+        "itemNumbers": [
+          "085",
+          "100",
+          "114"
+        ],
+        "ids": [
+          "c7db0ed8-df7d-49bf-942f-59e46ef743c4",
+          "50418d86-712c-45d9-adc4-ea0231c93cf5",
+          "80c1d149-7050-481a-9953-aefb441642e7"
+        ]
+      },
+      "E_AWKWARD_LITERAL_NUANCE": {
+        "description": "Terjemahan janggal, terlalu harfiah, atau pergeseran nuansa ringan-sedang (39 item unik selain Kategori A-D, ditambah #100 yang bertumpuk dengan D).",
+        "uniqueBeyondADCount": 39,
+        "itemNumbers": [
+          "001",
+          "003",
+          "015",
+          "022",
+          "025",
+          "030",
+          "036",
+          "037",
+          "038",
+          "039",
+          "043",
+          "048",
+          "049",
+          "051",
+          "054",
+          "056",
+          "057",
+          "058",
+          "066",
+          "070",
+          "072",
+          "073",
+          "080",
+          "082",
+          "083",
+          "084",
+          "086",
+          "087",
+          "091",
+          "094",
+          "100",
+          "102",
+          "104",
+          "106",
+          "108",
+          "110",
+          "111",
+          "112",
+          "115",
+          "117"
+        ]
+      }
+    },
+    "itemsRequiringRevision": [
+      {
+        "itemNumber": "012",
+        "id": "8af754f2-68e9-48f3-8c5d-2e6633d4472c",
+        "facetCode": "E3",
+        "keyed": "plus",
+        "priority": "CRITICAL",
+        "categoryCodes": [
+          "A"
+        ],
+        "textEn": "Take charge",
+        "currentTextId": "Bertanggung jawab",
+        "issue": "Salah konstruk antar-domain: 'take charge' berarti mengambil alih kendali/inisiatif memimpin (Extraversion), bukan bertanggung jawab (Conscientiousness).",
+        "recommendedTextId": "Mengambil alih kendali (memimpin situasi)"
+      },
+      {
+        "itemNumber": "013",
+        "id": "0727def6-3d18-4221-bf38-86b58f9f3eed",
+        "facetCode": "O3",
+        "keyed": "plus",
+        "priority": "CRITICAL",
+        "categoryCodes": [
+          "A"
+        ],
+        "textEn": "Experience my emotions intensely",
+        "currentTextId": "Melampiaskan perasaan secara intens",
+        "issue": "Pergeseran konstruk: 'experience' berarti menghayati secara internal (O3), sedangkan 'melampiaskan' bermakna meledakkan ke luar (N2/N5).",
+        "recommendedTextId": "Menghayati emosi saya secara mendalam"
+      },
+      {
+        "itemNumber": "019",
+        "id": "e2028ad3-b128-4f76-be57-398bfe2aff22",
+        "facetCode": "A4",
+        "keyed": "minus",
+        "priority": "CRITICAL",
+        "categoryCodes": [
+          "A"
+        ],
+        "textEn": "Love a good fight",
+        "currentTextId": "Suka perkelahian yang seru",
+        "issue": "Salah idiom: 'a good fight' berarti adu argumen atau konfrontasi sengit, bukan perkelahian fisik yang seru.",
+        "recommendedTextId": "Menyukai perdebatan atau konfrontasi yang sengit"
+      },
+      {
+        "itemNumber": "021",
+        "id": "481efd08-c810-43b1-a952-f8ac9052f96b",
+        "facetCode": "N5",
+        "keyed": "plus",
+        "priority": "CRITICAL",
+        "categoryCodes": [
+          "A",
+          "B"
+        ],
+        "textEn": "Go on binges",
+        "currentTextId": "Pergi minum-minum",
+        "issue": "Salah arti dan bias budaya/agama: 'go on binges' merujuk perilaku kalap/berlebihan tanpa kendali (makan, belanja, dll.), bukan khusus alkohol.",
+        "recommendedTextId": "Sering melakukan sesuatu secara berlebihan/kalap (mis. makan atau belanja berlebihan)"
+      },
+      {
+        "itemNumber": "044",
+        "id": "ada867af-4db1-4e3d-a604-2b695c1806e5",
+        "facetCode": "A3",
+        "keyed": "plus",
+        "priority": "CRITICAL",
+        "categoryCodes": [
+          "A"
+        ],
+        "textEn": "Am concerned about others",
+        "currentTextId": "Mengkhawatirkan orang lain",
+        "issue": "Pergeseran konstruk ke N1: 'concerned about' pada faset Altruism (A3) bermakna peduli terhadap kesejahteraan orang lain, bukan cemas.",
+        "recommendedTextId": "Peduli terhadap keadaan orang lain"
+      },
+      {
+        "itemNumber": "047",
+        "id": "d07b6c67-0d02-4948-a997-bb84ac234cd8",
+        "facetCode": "E4",
+        "keyed": "plus",
+        "priority": "CRITICAL",
+        "categoryCodes": [
+          "A",
+          "C"
+        ],
+        "textEn": "Am always on the go",
+        "currentTextId": "Selalu berpergian",
+        "issue": "Salah idiom dan typo: 'on the go' berarti selalu aktif bergerak/beraktivitas, bukan bepergian/traveling; ejaan 'berpergian' juga tidak baku.",
+        "recommendedTextId": "Selalu aktif bergerak dan beraktivitas"
+      },
+      {
+        "itemNumber": "103",
+        "id": "4fd25155-9cc2-4cd6-8852-3e0ca2d5e95d",
+        "facetCode": "O3",
+        "keyed": "minus",
+        "priority": "CRITICAL",
+        "categoryCodes": [
+          "A"
+        ],
+        "textEn": "Don't understand people who get emotional",
+        "currentTextId": "Tidak mengerti orang yang berperasaan",
+        "issue": "Salah arti total: 'berperasaan' bermakna berhati nurani, sedangkan 'get emotional' berarti terbawa emosi/mudah emosional.",
+        "recommendedTextId": "Tidak memahami orang-orang yang mudah terbawa emosi"
+      },
+      {
+        "itemNumber": "109",
+        "id": "17910a55-a64a-4ed0-8b46-293e2fa2fe03",
+        "facetCode": "A4",
+        "keyed": "minus",
+        "priority": "CRITICAL",
+        "categoryCodes": [
+          "A"
+        ],
+        "textEn": "Get back at others",
+        "currentTextId": "Kembali ke orang lain",
+        "issue": "Salah arti fatal: tertukar dengan 'get back to'; 'get back at' berarti membalas dendam (agresivitas/konflik pada A4).",
+        "recommendedTextId": "Membalas dendam kepada orang lain"
+      },
+      {
+        "itemNumber": "114",
+        "id": "80c1d149-7050-481a-9953-aefb441642e7",
+        "facetCode": "A5",
+        "keyed": "minus",
+        "priority": "CRITICAL",
+        "categoryCodes": [
+          "A",
+          "C",
+          "D"
+        ],
+        "textEn": "Boast about my virtues",
+        "currentTextId": "Membanggakan tentang kebijaksanaanku",
+        "issue": "Salah arti ('virtues' bukan semata kebijaksanaan), kesalahan tata bahasa ('membanggakan tentang'), serta inkonsistensi pronomina ('-ku').",
+        "recommendedTextId": "Menyombongkan kebaikan atau kelebihan diri saya"
+      },
+      {
+        "itemNumber": "118",
+        "id": "580b08d1-3c94-46e9-9d07-d6d80c698127",
+        "facetCode": "O6",
+        "keyed": "minus",
+        "priority": "CRITICAL",
+        "categoryCodes": [
+          "A"
+        ],
+        "textEn": "Believe that we should be tough on crime",
+        "currentTextId": "Percaya bahwa kita harus tangguh menghadapi kejahatan",
+        "issue": "Salah konotasi idiom politik: 'tough on crime' bermakna hukum/negara harus bertindak tegas menghukum pelaku kejahatan, bukan warga bersikap tabah.",
+        "recommendedTextId": "Percaya bahwa hukum harus bertindak tegas terhadap pelaku kejahatan"
+      },
+      {
+        "itemNumber": "028",
+        "id": "79186f48-e7fa-4df4-b74b-b0627ee244e1",
+        "facetCode": "O6",
+        "keyed": "plus",
+        "priority": "HIGH_CULTURAL",
+        "categoryCodes": [
+          "B"
+        ],
+        "textEn": "Tend to vote for liberal political candidates",
+        "currentTextId": "Cenderung memilih kandidat politik liberal",
+        "issue": "Bias konteks politik AS: dikotomi liberal vs konservatif tidak ekuivalen di Indonesia dan istilah 'liberal' kerap berkonotasi peyoratif.",
+        "recommendedTextId": "Cenderung mendukung kandidat politik yang berpandangan progresif dan terbuka pada perubahan"
+      },
+      {
+        "itemNumber": "088",
+        "id": "96ba77b2-1a44-4dfd-95f9-ae4d1f714460",
+        "facetCode": "O6",
+        "keyed": "minus",
+        "priority": "HIGH_CULTURAL",
+        "categoryCodes": [
+          "B"
+        ],
+        "textEn": "Tend to vote for conservative political candidates",
+        "currentTextId": "Cenderung memilih kandidat politik konservatif",
+        "issue": "Bias konteks politik AS (pasangan terbalik #028): label politik 'konservatif' tidak memetakan spektrum yang sama di Indonesia.",
+        "recommendedTextId": "Cenderung mendukung kandidat politik yang mempertahankan nilai-nilai tradisional"
+      },
+      {
+        "itemNumber": "098",
+        "id": "87c5b27e-59a8-4c48-8ba8-f5413d735693",
+        "facetCode": "O2",
+        "keyed": "minus",
+        "priority": "HIGH_CULTURAL",
+        "categoryCodes": [
+          "B"
+        ],
+        "textEn": "Do not enjoy going to art museums",
+        "currentTextId": "Tidak menikmati pergi ke museum seni",
+        "issue": "Bias akses geografis/ekonomi: terjemahan akurat secara bahasa, namun keterbatasan museum seni di banyak daerah Indonesia dapat mengaburkan minat estetika.",
+        "recommendedTextId": "Tidak menikmati pergi ke museum atau pameran seni"
+      },
+      {
+        "itemNumber": "020",
+        "id": "b7fc949b-02b6-4cb9-a3e2-dbb3d824b55f",
+        "facetCode": "C4",
+        "keyed": "plus",
+        "priority": "MEDIUM_GRAMMAR_TYPO_PRONOUN",
+        "categoryCodes": [
+          "C"
+        ],
+        "textEn": "Work hard",
+        "currentTextId": "Berkerja keras",
+        "issue": "Typo ejaan (peluruhan awalan ber- + kerja tidak baku).",
+        "recommendedTextId": "Bekerja keras"
+      },
+      {
+        "itemNumber": "035",
+        "id": "f110fc66-2e9e-413c-920b-19f05e63d7ac",
+        "facetCode": "C1",
+        "keyed": "plus",
+        "priority": "MEDIUM_GRAMMAR_TYPO_PRONOUN",
+        "categoryCodes": [
+          "C"
+        ],
+        "textEn": "Excel in what I do",
+        "currentTextId": "Unggul untuk apa yang saya kerjakan",
+        "issue": "Preposisi tidak baku ('unggul untuk' seharusnya 'unggul dalam').",
+        "recommendedTextId": "Unggul dalam apa yang saya kerjakan"
+      },
+      {
+        "itemNumber": "041",
+        "id": "f0a14e16-d726-47e9-a2c1-647fd3d7d52e",
+        "facetCode": "N3",
+        "keyed": "plus",
+        "priority": "MEDIUM_GRAMMAR_TYPO_PRONOUN",
+        "categoryCodes": [
+          "C"
+        ],
+        "textEn": "Dislike myself",
+        "currentTextId": "Tidak suka diri sendiri",
+        "issue": "Verba tidak lengkap secara tata bahasa.",
+        "recommendedTextId": "Tidak menyukai diri sendiri"
+      },
+      {
+        "itemNumber": "050",
+        "id": "f12c3d9d-1d12-4aa6-ad2e-009cd0651cbb",
+        "facetCode": "C4",
+        "keyed": "plus",
+        "priority": "MEDIUM_GRAMMAR_TYPO_PRONOUN",
+        "categoryCodes": [
+          "C"
+        ],
+        "textEn": "Do more than what's expected of me",
+        "currentTextId": "Melakukan lebih dari apa yang diharapkan kepada saya",
+        "issue": "Preposisi kurang tepat ('diharapkan kepada' seharusnya 'diharapkan dari').",
+        "recommendedTextId": "Melakukan lebih dari yang diharapkan dari saya"
+      },
+      {
+        "itemNumber": "064",
+        "id": "c63e6121-c3ed-40cc-abc2-c1e6ea1e0858",
+        "facetCode": "A1",
+        "keyed": "plus",
+        "priority": "MEDIUM_GRAMMAR_TYPO_PRONOUN",
+        "categoryCodes": [
+          "C"
+        ],
+        "textEn": "Trust what people say",
+        "currentTextId": "Percaya apa yang orang katakan",
+        "issue": "Redaksi kurang baku (memerlukan imbuhan transitif meN-i).",
+        "recommendedTextId": "Memercayai apa yang dikatakan orang lain"
+      },
+      {
+        "itemNumber": "085",
+        "id": "c7db0ed8-df7d-49bf-942f-59e46ef743c4",
+        "facetCode": "C5",
+        "keyed": "minus",
+        "priority": "MEDIUM_GRAMMAR_TYPO_PRONOUN",
+        "categoryCodes": [
+          "D"
+        ],
+        "textEn": "Waste my time",
+        "currentTextId": "Menyia-nyiakan waktuku",
+        "issue": "Inkonsistensi pronomina ('-ku' di tengah item lain yang memakai 'saya').",
+        "recommendedTextId": "Menyia-nyiakan waktu saya"
+      },
+      {
+        "itemNumber": "097",
+        "id": "9a47184f-6046-4e68-a61b-3d9b357b86ea",
+        "facetCode": "E2",
+        "keyed": "minus",
+        "priority": "MEDIUM_GRAMMAR_TYPO_PRONOUN",
+        "categoryCodes": [
+          "C"
+        ],
+        "textEn": "Avoid crowds",
+        "currentTextId": "Mengindari keramaian",
+        "issue": "Typo ejaan (hilang huruf 'h' pada 'menghindari').",
+        "recommendedTextId": "Menghindari keramaian"
+      },
+      {
+        "itemNumber": "100",
+        "id": "50418d86-712c-45d9-adc4-ea0231c93cf5",
+        "facetCode": "C2",
+        "keyed": "minus",
+        "priority": "MEDIUM_GRAMMAR_TYPO_PRONOUN",
+        "categoryCodes": [
+          "D",
+          "E"
+        ],
+        "textEn": "Leave my belongings around",
+        "currentTextId": "Meninggalkan barang-barangku di sekitar",
+        "issue": "Inkonsistensi pronomina ('-ku') dan terjemahan harfiah ('around' -> 'di sekitar' terpotong).",
+        "recommendedTextId": "Membiarkan barang-barang saya berserakan"
+      },
+      {
+        "itemNumber": "119",
+        "id": "48bee420-60c0-45cd-be43-3893dbc1969a",
+        "facetCode": "A6",
+        "keyed": "minus",
+        "priority": "MEDIUM_GRAMMAR_TYPO_PRONOUN",
+        "categoryCodes": [
+          "C"
+        ],
+        "textEn": "Try not to think about the needy",
+        "currentTextId": "Mencoba tidak memikirkan tentang orang yang membutuhkan",
+        "issue": "Kesalahan tata bahasa (verba transitif 'memikirkan' tidak diikuti 'tentang').",
+        "recommendedTextId": "Berusaha tidak memikirkan orang-orang yang membutuhkan"
+      },
+      {
+        "itemNumber": "001",
+        "id": "43c98ce8-a07a-4dc2-80f6-c1b2a2485f06",
+        "facetCode": "N1",
+        "keyed": "plus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Worry about things",
+        "currentTextId": "Khawatir tentang suatu hal",
+        "issue": "Bentuk jamak 'things' disempitkan menjadi 'suatu hal' (tunggal).",
+        "recommendedTextId": "Mengkhawatirkan berbagai hal"
+      },
+      {
+        "itemNumber": "003",
+        "id": "888dd864-7449-4e96-8d5c-7a439603ea91",
+        "facetCode": "O1",
+        "keyed": "plus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Have a vivid imagination",
+        "currentTextId": "Memiliki khayalan yang menyala jelas",
+        "issue": "Terjemahan harfiah 'vivid' menjadi 'menyala jelas' tidak idiomatis.",
+        "recommendedTextId": "Memiliki imajinasi yang hidup dan kaya"
+      },
+      {
+        "itemNumber": "015",
+        "id": "73d84e5d-cbf5-47f0-b8cb-4d2159a52e32",
+        "facetCode": "C3",
+        "keyed": "plus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Keep my promises",
+        "currentTextId": "Menepati janji-janji",
+        "issue": "Pengulangan jamak kaku dan menghilangkan pronomina 'my'.",
+        "recommendedTextId": "Menepati janji saya"
+      },
+      {
+        "itemNumber": "022",
+        "id": "987efee2-899f-4a65-b9b5-1589ef0460d7",
+        "facetCode": "E5",
+        "keyed": "plus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Love excitement",
+        "currentTextId": "Suka rasa bersemangat",
+        "issue": "Frasa janggal; 'excitement' pada E5 merujuk sensasi seru/pacuan adrenalin.",
+        "recommendedTextId": "Menyukai hal-hal yang seru dan menggairahkan"
+      },
+      {
+        "itemNumber": "025",
+        "id": "f6076eea-56ae-4b46-97f1-5f94a7676c96",
+        "facetCode": "C5",
+        "keyed": "plus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Am always prepared",
+        "currentTextId": "Selalu merasa siap",
+        "issue": "Menggeser kesiapan perilaku nyata menjadi sekadar perasaan subjektif ('merasa').",
+        "recommendedTextId": "Selalu siap sedia (mempersiapkan diri dengan baik)"
+      },
+      {
+        "itemNumber": "030",
+        "id": "bd9eec0a-b68b-472c-8803-7db29c308cdb",
+        "facetCode": "C6",
+        "keyed": "minus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Jump into things without thinking",
+        "currentTextId": "Mencoba suatu hal tanpa berpikir",
+        "issue": "Melunakkan makna impulsif 'jump into' (langsung terjun/bertindak gegabah).",
+        "recommendedTextId": "Langsung bertindak dalam berbagai hal tanpa berpikir panjang"
+      },
+      {
+        "itemNumber": "036",
+        "id": "7dab2a37-8635-4fc7-86b7-0abf13c183c9",
+        "facetCode": "N2",
+        "keyed": "plus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Get irritated easily",
+        "currentTextId": "Mudah tersinggung",
+        "issue": "'Irritated' pada N2 (Anger) bermakna mudah jengkel/kesal, bukan hanya tersinggung harga diri.",
+        "recommendedTextId": "Mudah merasa kesal atau jengkel"
+      },
+      {
+        "itemNumber": "037",
+        "id": "28ab59a0-e7cd-4fce-94e3-bba2ecc023b6",
+        "facetCode": "E2",
+        "keyed": "plus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Talk to a lot of different people at parties",
+        "currentTextId": "Bicara dengan banyak orang saat di pesta",
+        "issue": "Menghilangkan makna 'different' (keragaman orang yang diajak bicara).",
+        "recommendedTextId": "Berbicara dengan banyak orang yang berbeda saat di pesta"
+      },
+      {
+        "itemNumber": "038",
+        "id": "b5919f2f-cded-4745-a9ce-c02703cee807",
+        "facetCode": "O2",
+        "keyed": "plus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "See beauty in things that others might not notice",
+        "currentTextId": "Melihat keindahan di suatu hal yang mungkin orang lain tidak lihat",
+        "issue": "Bentuk tunggal 'suatu hal' dan struktur kalimat pasif-kaku.",
+        "recommendedTextId": "Melihat keindahan pada hal-hal yang mungkin tidak disadari orang lain"
+      },
+      {
+        "itemNumber": "039",
+        "id": "5a5fa975-d024-4ac8-8845-2823f957c21b",
+        "facetCode": "A2",
+        "keyed": "minus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Cheat to get ahead",
+        "currentTextId": "Curang untuk menuju kemajuan",
+        "issue": "Frasa kaku ('menuju kemajuan'); 'get ahead' bermakna lebih unggul secara pribadi.",
+        "recommendedTextId": "Berbuat curang agar bisa lebih unggul"
+      },
+      {
+        "itemNumber": "043",
+        "id": "5631b856-ff34-4f76-a0cd-edc7104c3bfa",
+        "facetCode": "O3",
+        "keyed": "plus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Feel others' emotions",
+        "currentTextId": "Merasakan perasaan/emosi orang lain",
+        "issue": "Redundansi kata ('Merasakan perasaan/emosi').",
+        "recommendedTextId": "Merasakan emosi orang lain"
+      },
+      {
+        "itemNumber": "048",
+        "id": "33b81fd0-7e32-4cd8-a13a-d5f5f754f998",
+        "facetCode": "O4",
+        "keyed": "minus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Prefer to stick with things that I know",
+        "currentTextId": "Lebih memilih tetap dengan hal yang sudah saya ketahui",
+        "issue": "Terjemahan harfiah ('tetap dengan hal').",
+        "recommendedTextId": "Lebih memilih bertahan pada hal-hal yang sudah saya ketahui"
+      },
+      {
+        "itemNumber": "049",
+        "id": "d9a9a180-29c9-4ec5-8621-2256d411def7",
+        "facetCode": "A4",
+        "keyed": "minus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Yell at people",
+        "currentTextId": "Berteriak pada orang",
+        "issue": "Ambigu antara memanggil keras atau memarahi/membentak.",
+        "recommendedTextId": "Membentak atau meneriaki orang lain"
+      },
+      {
+        "itemNumber": "051",
+        "id": "9891b7ba-a494-4307-aafe-301d8db506c6",
+        "facetCode": "N5",
+        "keyed": "minus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Rarely overindulge",
+        "currentTextId": "Jarang terlalu berlebihan",
+        "issue": "Terlalu abstrak tanpa objek perilaku memanjakan diri.",
+        "recommendedTextId": "Jarang memanjakan diri secara berlebihan"
+      },
+      {
+        "itemNumber": "054",
+        "id": "7df44711-4cd4-4b05-8830-73fcc3ebdab5",
+        "facetCode": "A5",
+        "keyed": "minus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Think highly of myself",
+        "currentTextId": "Berpikiran tinggi tentang diri sendiri",
+        "issue": "Terjemahan harfiah 'think highly'; bermakna menilai diri sangat tinggi/hebat.",
+        "recommendedTextId": "Menilai diri sendiri sangat tinggi"
+      },
+      {
+        "itemNumber": "056",
+        "id": "13c58810-3864-42ba-aa87-d4166f858756",
+        "facetCode": "N6",
+        "keyed": "plus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Become overwhelmed by events",
+        "currentTextId": "Menjadi kewalahan karena banyak peristiwa",
+        "issue": "Struktur frasa kaku ('Menjadi kewalahan').",
+        "recommendedTextId": "Merasa kewalahan menghadapi berbagai kejadian"
+      },
+      {
+        "itemNumber": "057",
+        "id": "961376e0-16a1-4c14-b059-789e63d11b63",
+        "facetCode": "E6",
+        "keyed": "plus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Have a lot of fun",
+        "currentTextId": "Memiliki banyak rasa senang",
+        "issue": "Terjemahan kata per kata yang tidak alami.",
+        "recommendedTextId": "Sangat menikmati hidup dan sering bersenang-senang"
+      },
+      {
+        "itemNumber": "058",
+        "id": "f08e1b27-3673-4898-9cae-896482d0d9f9",
+        "facetCode": "O6",
+        "keyed": "plus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Believe that there is no absolute right and wrong",
+        "currentTextId": "Percaya bahwa tidak ada kebenaran dan kesalahan yang absolut",
+        "issue": "'Right and wrong' di sini merujuk nilai moral ('benar dan salah'), bukan kebenaran faktual.",
+        "recommendedTextId": "Percaya bahwa tidak ada benar dan salah yang mutlak"
+      },
+      {
+        "itemNumber": "066",
+        "id": "da8e6ed1-2296-4c58-8fdb-66f2f591989b",
+        "facetCode": "N2",
+        "keyed": "plus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Lose my temper",
+        "currentTextId": "Kehilangan kesabaran",
+        "issue": "Nuansa sedikit melunak dibanding 'lose my temper' (hilang kendali amarah).",
+        "recommendedTextId": "Mudah kehilangan kendali amarah"
+      },
+      {
+        "itemNumber": "070",
+        "id": "f4891687-0ff0-47af-a4f6-d1202c8f6676",
+        "facetCode": "C2",
+        "keyed": "minus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Leave a mess in my room",
+        "currentTextId": "Meninggalkan kamar berantakan",
+        "issue": "Terdengar seperti pergi meninggalkan kamar, bukan kebiasaan membiarkannya berantakan.",
+        "recommendedTextId": "Membiarkan kamar saya berantakan"
+      },
+      {
+        "itemNumber": "072",
+        "id": "2452f034-8273-4f71-9122-a40f5ead31ba",
+        "facetCode": "E3",
+        "keyed": "plus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Take control of things",
+        "currentTextId": "Mengendalikan hal-hal",
+        "issue": "Terlalu literal ('hal-hal' tanpa konteks situasi).",
+        "recommendedTextId": "Mengambil kendali atas berbagai situasi"
+      },
+      {
+        "itemNumber": "073",
+        "id": "2a300001-6e05-4c79-b8b5-2ccae4c3d463",
+        "facetCode": "O3",
+        "keyed": "minus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Rarely notice my emotional reactions",
+        "currentTextId": "Jarang memperhatikan perasaan saya sendiri",
+        "issue": "Kata 'reactions' hilang padahal fokusnya pada kesadaran atas respons emosional.",
+        "recommendedTextId": "Jarang menyadari reaksi emosional saya sendiri"
+      },
+      {
+        "itemNumber": "080",
+        "id": "a9c97d6b-6721-4150-8d84-64ef3082f164",
+        "facetCode": "C4",
+        "keyed": "minus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Do just enough work to get by",
+        "currentTextId": "Melakukan pekerjaan yang cukup hanya agar selesai",
+        "issue": "'To get by' bermakna bekerja minimal/seadanya asal lolos, bukan sekadar selesai.",
+        "recommendedTextId": "Mengerjakan tugas seadanya, sekadar cukup untuk lolos"
+      },
+      {
+        "itemNumber": "082",
+        "id": "7dd6cf2d-5c14-48c2-8ae5-633a7a596c71",
+        "facetCode": "E5",
+        "keyed": "plus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Enjoy being reckless",
+        "currentTextId": "Suka ugal-ugalan/sembrono",
+        "issue": "Kata 'ugal-ugalan' di Indonesia terikat kuat pada konteks berkendara.",
+        "recommendedTextId": "Menikmati bersikap nekat dan sembrono"
+      },
+      {
+        "itemNumber": "083",
+        "id": "fecc35f7-681e-4889-a404-4a973a3dfef0",
+        "facetCode": "O5",
+        "keyed": "minus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Have difficulty understanding abstract ideas",
+        "currentTextId": "Memiliki kesulitan memahami ide-ide abstrak",
+        "issue": "Terjemahan harfiah 'have difficulty' ('Memiliki kesulitan').",
+        "recommendedTextId": "Kesulitan memahami gagasan-gagasan abstrak"
+      },
+      {
+        "itemNumber": "084",
+        "id": "1d686958-6fe7-432f-85e6-186b99e4e232",
+        "facetCode": "A5",
+        "keyed": "minus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Have a high opinion of myself",
+        "currentTextId": "Punya pandangan yang tinggi tentang diri sendiri",
+        "issue": "Kaku/harfiah (serupa dengan item #054).",
+        "recommendedTextId": "Menganggap diri saya sangat hebat/unggul"
+      },
+      {
+        "itemNumber": "086",
+        "id": "b7e0e393-9b21-4e0d-adf3-8f28fb5b9d87",
+        "facetCode": "N6",
+        "keyed": "plus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Feel that I'm unable to deal with things",
+        "currentTextId": "Merasa bahwa saya tidak bisa menangani hal-hal",
+        "issue": "Frasa kaku ('menangani hal-hal').",
+        "recommendedTextId": "Merasa tidak mampu menghadapi berbagai persoalan"
+      },
+      {
+        "itemNumber": "087",
+        "id": "79d956e8-1118-402a-a0e2-9380af18243e",
+        "facetCode": "E6",
+        "keyed": "plus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Love life",
+        "currentTextId": "Mencintai hidup",
+        "issue": "Terasa puitis/harfiah; maksudnya sangat menikmati kehidupan.",
+        "recommendedTextId": "Sangat menikmati hidup"
+      },
+      {
+        "itemNumber": "091",
+        "id": "43b03992-3f32-4ed1-a6f8-5d6d3e7ed246",
+        "facetCode": "N1",
+        "keyed": "plus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Get stressed out easily",
+        "currentTextId": "Dapat stres dengan mudah",
+        "issue": "Terjemahan harfiah 'get' menjadi 'Dapat'.",
+        "recommendedTextId": "Mudah mengalami stres"
+      },
+      {
+        "itemNumber": "094",
+        "id": "432dbde8-8756-4ff0-80d5-f47018235139",
+        "facetCode": "A1",
+        "keyed": "minus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Distrust people",
+        "currentTextId": "Tidak percaya orang lain",
+        "issue": "'Distrust' lebih aktif daripada sekadar kurang percaya (menaruh curiga).",
+        "recommendedTextId": "Tidak memercayai / menaruh curiga terhadap orang lain"
+      },
+      {
+        "itemNumber": "102",
+        "id": "8791f37b-686f-47c3-9db7-74c009951321",
+        "facetCode": "E3",
+        "keyed": "minus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Wait for others to lead the way",
+        "currentTextId": "Menunggu orang lain memimpin jalan",
+        "issue": "Terjemahan harfiah idiom 'lead the way' ('memimpin jalan').",
+        "recommendedTextId": "Menunggu orang lain mengambil inisiatif/memimpin lebih dulu"
+      },
+      {
+        "itemNumber": "104",
+        "id": "b68af20d-24f9-4c27-85cc-fe0858994888",
+        "facetCode": "A3",
+        "keyed": "minus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Take no time for others",
+        "currentTextId": "Tidak ada waktu untuk orang lain",
+        "issue": "Menggeser sikap sengaja tidak meluangkan waktu menjadi sekadar sibuk.",
+        "recommendedTextId": "Tidak mau meluangkan waktu untuk orang lain"
+      },
+      {
+        "itemNumber": "106",
+        "id": "7317848c-3e1b-422f-bb16-02efc504f677",
+        "facetCode": "N4",
+        "keyed": "minus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Am not bothered by difficult social situations",
+        "currentTextId": "Tidak terganggu oleh situasi sosial yang menyusahkan",
+        "issue": "Kata 'menyusahkan' kurang tepat untuk 'difficult social situations' (situasi canggung/sulit).",
+        "recommendedTextId": "Tidak merasa terganggu oleh situasi sosial yang canggung atau sulit"
+      },
+      {
+        "itemNumber": "108",
+        "id": "a7f43928-8982-4ed5-8656-7a80346fe979",
+        "facetCode": "O4",
+        "keyed": "minus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Am attached to conventional ways",
+        "currentTextId": "Terikat dengan cara pandang konvensional",
+        "issue": "Menyempitkan 'conventional ways' (cara/kebiasaan bertindak) menjadi sekadar 'cara pandang'.",
+        "recommendedTextId": "Terikat pada cara-cara yang konvensional"
+      },
+      {
+        "itemNumber": "110",
+        "id": "3890bb43-2695-4b8d-b289-ee10d11cc884",
+        "facetCode": "C4",
+        "keyed": "minus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Put little time and effort into my work",
+        "currentTextId": "Meluangkan sedikit waktu dan usaha dalam pekerjaan",
+        "issue": "'Meluangkan sedikit waktu' dapat terbaca positif ('menyempatkan'), padahal maksudnya bekerja minimal/setengah hati.",
+        "recommendedTextId": "Hanya mencurahkan sedikit waktu dan usaha dalam pekerjaan saya"
+      },
+      {
+        "itemNumber": "111",
+        "id": "49a85680-53aa-4208-86b5-dccc7a6f8e37",
+        "facetCode": "N5",
+        "keyed": "minus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Am able to control my cravings",
+        "currentTextId": "Mampu mengendalikan hasrat",
+        "issue": "Kata 'hasrat' kerap berkonotasi seksual/ambisi, sedangkan 'cravings' di N5 adalah dorongan/keinginan sesaat.",
+        "recommendedTextId": "Mampu mengendalikan keinginan/dorongan sesaat saya"
+      },
+      {
+        "itemNumber": "112",
+        "id": "10f90fa9-649c-4631-ac4c-3dd3f751597d",
+        "facetCode": "E5",
+        "keyed": "plus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Act wild and crazy",
+        "currentTextId": "Bertingkah liar dan gila",
+        "issue": "Kata 'gila' secara harfiah dapat disalahartikan sebagai gangguan jiwa; maksudnya bebas/gila-gilaan demi kesenangan.",
+        "recommendedTextId": "Bertingkah liar dan gila-gilaan demi kesenangan"
+      },
+      {
+        "itemNumber": "115",
+        "id": "51403620-968c-42fa-a772-65ba5ad8396f",
+        "facetCode": "C5",
+        "keyed": "minus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Have difficulty starting tasks",
+        "currentTextId": "Memiliki kesulitan untuk memulai suatu tugas",
+        "issue": "Terjemahan harfiah ('Memiliki kesulitan').",
+        "recommendedTextId": "Kesulitan memulai suatu tugas"
+      },
+      {
+        "itemNumber": "117",
+        "id": "e7b31bdc-5f6b-40ec-ba91-f5919b0f170e",
+        "facetCode": "E6",
+        "keyed": "plus",
+        "priority": "LOW_STYLE_NUANCE",
+        "categoryCodes": [
+          "E"
+        ],
+        "textEn": "Look at the bright side of life",
+        "currentTextId": "Melihat sisi kehidupan yang cerah",
+        "issue": "Terlalu harfiah; 'bright side' bermakna sisi baik/positif/optimistis.",
+        "recommendedTextId": "Melihat sisi positif dari kehidupan"
+      }
+    ],
+    "implementationGuidanceForQuestionBank": [
+      "Pertahankan seluruh 120 ID UUID asli serta pemetaan domain, faset (1-6), dan keyed (plus/minus) agar kompatibel dengan skoring IPIP-NEO-120 dan atribusi lisensi MIT.",
+      "Wajib perbaiki 10 item Kategori A (#012, #013, #019, #021, #044, #047, #103, #109, #114, #118) serta 2 item bias politik AS (#028, #088) dan label opsi poin 3 ('Netral') sebelum bank soal dikunci.",
+      "Terapkan perbaikan typo/tata bahasa/pronomina (Kategori C & D) serta penyelarasan redaksi Kategori E untuk menjaga konsistensi pronomina 'saya' dan kesetiaan konstruk faset.",
+      "Catat setiap perubahan teks lokal di log audit question-bank dengan tetap merujuk teks asli Bahasa Inggris (ipip-neo-120-en-questions.json)."
+    ],
+    "citations": [
+      "11-open-datasets-notes.md#L18",
+      "11-open-datasets-notes.md#L140-L142",
+      "11-open-datasets-notes.md#L154-L267"
+    ]
+  }
+}

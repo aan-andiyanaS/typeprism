@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 1,
+  "citationsBasis": "Nomor baris pada array citations merujuk langsung pada berkas teks lengkap hasil konversi MinerU di references-md/, bukan nomor baris ringkasan singkat di docs/knowledge-base/sources/.",
+  "inferiorGripProfiles": [
+    {
+      "inferiorFunction": "Ni",
+      "affectedTypes": [
+        "ESTP",
+        "ESFP"
+      ],
+      "normalDominantContrast": "Dalam kondisi normal dengan dominan Extraverted Sensing (Se), ESTP dan ESFP hidup secara realistis dan optimistis pada data indrawi masa kini, cepat menangkap peluang konkret, menerima orang dan situasi apa adanya tanpa membaca motif tersembunyi, serta memilah tindakan secara efektif melalui auxiliary Ti (ESTP) atau Fi (ESFP). Sebaliknya, saat berada in the grip fungsi inferior Introverted Intuition (Ni), kejernihan intelektual berubah menjadi kebingungan batin (internal confusion), interpretasi persepsi yang akurat berubah menjadi pemberian makna keliru (inappropriate attribution of meaning), dan wawasan visioner berubah menjadi visi muluk atau pemikiran magis (grandiose vision).",
+      "chronicTriggers": [
+        "Fokus berlebihan pada masa depan jauh atau keharusan membuat komitmen jangka panjang yang terasa mengikat kebebasan ('have to's').",
+        "Penutupan opsi dan kebebasan bereaksi terhadap momen kini secara paksa.",
+        "Lingkungan kerja dengan struktur kaku, rutinitas berulang, tenggat ketat, aturan membatasi, dan konflik interpersonal berkepanjangan.",
+        "Kelelahan kronis, sakit, atau tekanan berlarut-larut yang memicu penurunan kesadaran (abaissement du niveau mental)."
+      ],
+      "inTheGripSymptoms": [
+        "Menarik diri dan menjadi pendiam, serius, murung, mudah tersinggung, serta kehilangan optimisme dan spontanitas alami Se.",
+        "Kebingungan batin (internal confusion): pikiran berputar pada skenario bencana dan malapetaka pribadi atau keluarga (takut sakit fatal, kehilangan relasi, atau kehilangan kendali mental).",
+        "Pemberian makna keliru (inappropriate attribution of meaning): membaca maksud buruk atau penolakan dari isyarat netral; ESTP dibantu tertiary Fe merasa ditolak secara personal, sedangkan ESFP dibantu tertiary Te membangun 'logika' dingin bahwa dirinya dianggap tidak kompeten.",
+        "Visi muluk atau pemikiran magis (grandiose vision): memaknai kebetulan biasa sebagai pertanda besar atau terobsesi pada kekuatan tak kasatmata dan kosmologi abstrak.",
+        "Ciri universal grip: pandangan terowongan (tunnel vision), hilangnya selera humor, serta pernyataan hitam-putih (all-or-none)."
+      ],
+      "recoverySteps": [
+        "Menyusun rencana kontingensi (contingency plans) yang konkret agar kecemasan tentang skenario terburuk menjadi terukur dan membumi.",
+        "Menerima penenangan realistis dari orang tepercaya bahwa konsekuensi ekstrem tidak akan terjadi, serta dibantu menyusun prioritas secara lembut tanpa dipaksa atau dihakimi.",
+        "Mengaktifkan fungsi auxiliary Ti (menganalisis masalah secara objektif dan menyelesaikan satu tugas nyata pada ESTP) atau Fi (menegaskan nilai personal yang penting dan berbicara dengan orang tepercaya pada ESFP).",
+        "Melakukan aktivitas fisik soliter yang melibatkan tubuh dan indra (olahraga, berkebun, istirahat cukup) serta mengambil jeda tenang untuk memulihkan kendali batin sebelum kembali beraktivitas."
+      ],
+      "questionnaireBiasWarning": "Saat mengisi tes dalam keadaan stres berat, kelelahan, atau tertekan oleh lingkungan kerja yang terlalu terstruktur dan menuntut perencanaan jangka panjang (chronic grip Ni), ESTP/ESFP dapat tampil seperti versi cemas dan pesimistis dari INTJ/INFJ. Mereka cenderung memilih opsi yang menggambarkan penarikan diri sosial (bergeser dari E ke I), kecemasan abstrak akan masa depan dan makna tersembunyi (bergeser dari S ke N), atau kekakuan kontrol akibat tekanan kerja (bergeser dari P ke J). Verifikasi best-fit perlu membedakan energi alami di masa kini (Se) dari kewaspadaan cemas saat tertekan.",
+      "citations": [
+        "04-quenk-was-that-really-me.md#L668-L788",
+        "04-quenk-was-that-really-me.md#L2038-L2262",
+        "05-beebe-energies-patterns.md#L1966-L1984",
+        "05-beebe-energies-patterns.md#L3103-L3108",
+        "02-mbti-manual-ed3.md#L6017-L6019",
+        "02-mbti-manual-ed3.md#L7741-L7755",
+        "02-mbti-manual-ed3.md#L8435-L8465"
+      ]
+    },
+    {
+      "inferiorFunction": "Ne",
+      "affectedTypes": [
+        "ISTJ",
+        "ISFJ"
+      ],
+      "normalDominantContrast": "Dalam kondisi normal dengan dominan Introverted Sensing (Si), ISTJ dan ISFJ cermat, teratur, membumi pada fakta dan pengalaman terverifikasi, teliti menuntaskan tanggung jawab, serta menjaga stabilitas dengan tenang. Sebaliknya, saat berada in the grip fungsi inferior Extraverted Intuition (Ne), keluasan menghadapi ketidakpastian berubah menjadi hilangnya kendali atas fakta dan detail (loss of control over facts and details), fleksibilitas adaptif berubah menjadi impulsivitas (impulsiveness), dan optimisme masa depan berubah menjadi katastrofisasi (catastrophizing / 'awfulizing').",
+      "chronicTriggers": [
+        "Pengingkaran terhadap fakta dan detail nyata oleh orang lain (issues of reality) serta pengambilan keputusan berdasarkan klaim menyapu tanpa bukti.",
+        "Menghadapi situasi yang sepenuhnya baru, asing, mendadak, atau tidak terstruktur tanpa gambaran ekspektasi yang jelas.",
+        "Memaksakan diri melampaui batas ('overdoing their own type'): memikul beban dan tugas orang lain terus-menerus karena rasa tanggung jawab hingga merasa dimanfaatkan dan tak dihargai.",
+        "Lingkungan kerja yang kacau, bising, penuh interupsi, prosedur terus berubah, beban kerja berlebih, atau konflik nilai yang berlarut-larut (berkorelasi dengan kerentanan nyeri kronis serta hipertensi/penyakit jantung pada ISTJ/ISFJ)."
+      ],
+      "inTheGripSymptoms": [
+        "Hilangnya kendali atas fakta dan detail (loss of control over facts and details): membuat kesalahan ceroboh yang tak biasa, merasa seperti dalam 'kabut', dan gagal menyaring fakta relevan untuk mengambil kesimpulan rasional.",
+        "Impulsivitas (impulsiveness): bertindak gegabah di luar kebiasaan, mengambil keputusan mendadak tanpa riset memadai, atau melontarkan ucapan ketus dan tajam.",
+        "Katastrofisasi (catastrophizing / 'awfulizing'): membayangkan rangkaian skenario bencana besar di masa depan dari satu kendala kecil; ISTJ dibantu tertiary Fe memusatkan skenario buruk pada relasi tercinta, sedangkan ISFJ dibantu tertiary Ti merangkai 'logika' bencana karier, keuangan, atau keselamatan.",
+        "Pada dewasa muda kadang muncul ledakan keterbukaan/sosialitas canggung sesaat, sementara pada episode lanjut muncul kelelahan, kemarahan, penarikan diri, tunnel vision, hilangnya selera humor, dan pernyataan hitam-putih."
+      ],
+      "recoverySteps": [
+        "Membiarkan gelombang emosi dan kepanikan melewati titik puncaknya ('hit bottom') alih-alih dipaksa langsung berpikir positif, karena perlawanan paksa justru memperparah spiral cemas.",
+        "Memberi waktu menyendiri yang tenang, lalu memastikan keluhan mereka ditanggapi serius tanpa diremehkan, dihakimi tidak rasional, atau digurui (not patronizing).",
+        "Memberikan bantuan praktis yang tenang dan tidak mencolok (unobtrusive help) untuk mengurangi tumpukan detail yang memicu kelelahan, disertai aktivitas fisik (terutama bagi ISTJ dan pria ISFJ) atau latihan pernapasan.",
+        "Mengaktifkan fungsi auxiliary Te (analisis objektif, cek realitas fakta, dan rencana kontingensi pada ISTJ) atau Fe (berbagi ketakutan secara aman dan menerima penenangan hangat setelah menyendiri pada ISFJ)."
+      ],
+      "questionnaireBiasWarning": "Saat mengisi tes di bawah stres kronis, kelelahan kerja, atau perubahan mendadak yang berkepanjangan (chronic grip Ne), ISTJ/ISFJ dapat menjawab menyerupai versi rapuh dan reaktif dari ENTP/ENFP: merasa dirinya tidak teliti, mudah panik oleh banyak kemungkinan abstrak (bergeser dari S ke N), bertindak impulsif tanpa struktur (bergeser dari J ke P), atau sesaat tampak lebih reaktif dan terbuka ke luar. Selain itu, keharusan bertahan di peran kerja yang menuntut visi abstrak terus-menerus dapat menurunkan kejelasan preferensi Si. Verifikasi best-fit perlu membedakan kecemasan terhadap hal baru dari ketertarikan alami pada abstraksi.",
+      "citations": [
+        "04-quenk-was-that-really-me.md#L668-L788",
+        "04-quenk-was-that-really-me.md#L2542-L2818",
+        "05-beebe-energies-patterns.md#L1966-L1984",
+        "05-beebe-energies-patterns.md#L3103-L3108",
+        "02-mbti-manual-ed3.md#L6017-L6019",
+        "02-mbti-manual-ed3.md#L6130-L6171",
+        "02-mbti-manual-ed3.md#L7741-L7755",
+        "02-mbti-manual-ed3.md#L8435-L8465"
+      ]
+    },
+    {
+      "inferiorFunction": "Si",
+      "affectedTypes": [
+        "ENTP",
+        "ENFP"
+      ],
+      "normalDominantContrast": "Dalam kondisi normal dengan dominan Extraverted Intuition (Ne), ENTP dan ENFP penuh energi mengeksplorasi ide dan kemungkinan baru di dunia luar, optimistis, fleksibel, dan sering mengabaikan detail rutin maupun batas stamina fisik. Sebaliknya, saat berada in the grip fungsi inferior Introverted Sensing (Si), ketenangan reflektif berubah menjadi penarikan diri dan depresi (withdrawal and depression), perhatian pada fakta dan detail berubah menjadi obsesivitas sempit (obsessiveness), dan kesadaran pengalaman internal berubah menjadi fiksasi pada gejala tubuh atau hipokondria (focus on the body).",
+      "chronicTriggers": [
+        "Kelelahan fisik berat dan overcommitment: mengambil terlalu banyak proyek dan melupakan kebutuhan dasar seperti tidur, makan, dan istirahat.",
+        "Keharusan menangani detail rutin, prosedur berulang, administrasi, dan birokrasi kaku dalam jangka panjang tanpa variasi atau otonomi.",
+        "Pelanggaran terhadap nilai dan prinsip penting (khususnya memicu ENFP) atau keharusan bekerja terus-menerus dengan pihak yang dinilai tidak kompeten (khususnya pada ENTP).",
+        "Isolasi berkepanjangan atau pembatasan ruang gerak yang memutus akses terhadap stimulasi ide dan interaksi luar."
+      ],
+      "inTheGripSymptoms": [
+        "Penarikan diri dan depresi (withdrawal and depression): mendadak menjadi pendiam, muram, hampa, kehilangan antusiasme, dan meyakini kondisi negatif saat ini akan berlangsung selamanya karena Ne gagal membayangkan alternatif masa depan.",
+        "Obsesivitas pada detail sempit (obsessiveness): terpaku pada satu-dua fakta atau kesalahan kecil, membersihkan atau mengorganisasi secara kompulsif, bersikap sangat rewel dan otokratis; ENTP dibantu tertiary Fe meluapkan kritik emosional merasa tak dipedulikan, sedangkan ENFP dibantu tertiary Ti melontarkan 'logika' sarkastis-legalistik.",
+        "Fiksasi pada tubuh (focus on the body): menafsirkan sensasi fisik ringan atau wajar sebagai penyakit fatal (hipokondria) serta memunculkan keluhan psikosomatis akibat kelelahan.",
+        "Ciri universal grip: pandangan terowongan pada satu fakta negatif, hilangnya selera humor, serta pernyataan absolut yang tidak menerima alternatif dari orang lain."
+      ],
+      "recoverySteps": [
+        "Memenuhi kebutuhan fisik dasar secara langsung: tidur cukup, makan teratur dan bergizi, pijat, olahraga seperti jogging atau berjalan kaki, serta meditasi atau waktu tenang untuk memulihkan energi tubuh.",
+        "Mendapat dukungan yang hangat dan tidak menggurui (not patronizing) dari teman tepercaya yang mau mendengarkan tanpa menertawakan kecemasan atau memaksakan nasihat instan.",
+        "Bantuan ringan untuk membereskan detail yang menumpuk tanpa mengambil alih kemandirian secara merendahkan.",
+        "Mengaktifkan fungsi auxiliary Ti (uji realitas logis dan penataan prioritas pada ENTP) atau Fi dan tertiary Te (validasi nilai batin, kehangatan, dan evaluasi kenyataan secara terstruktur terutama pada wanita ENFP)."
+      ],
+      "questionnaireBiasWarning": "Saat mengalami kelelahan fisik berat, burnout birokratis, atau depresi dalam cengkeraman Si (chronic grip), ENTP/ENFP dapat menampilkan karikatur murung dan kaku dari ISTJ/ISFJ. Pola jawaban berisiko bergeser dari E ke I (menarik diri dan menghindari stimulasi sosial), dari N ke S (terpaku pada fakta konkret, keluhan tubuh, dan detail administratif), serta dari P ke J (mencoba mengendalikan kekacauan lewat daftar dan rutinitas kaku). Selain itu, ENFP yang mengekstroversi fungsi auxiliary Fi cenderung lebih mudah terpengaruh penilaian luar dan terguncang saat tertekan. Verifikasi best-fit perlu menguji apakah fokus pada kesendirian dan detail tersebut memberi energi atau justru merupakan respons kelelahan.",
+      "citations": [
+        "04-quenk-was-that-really-me.md#L668-L788",
+        "04-quenk-was-that-really-me.md#L2826-L3110",
+        "05-beebe-energies-patterns.md#L1966-L1984",
+        "05-beebe-energies-patterns.md#L3103-L3108",
+        "02-mbti-manual-ed3.md#L5995",
+        "02-mbti-manual-ed3.md#L6011-L6019",
+        "02-mbti-manual-ed3.md#L7741-L7755",
+        "02-mbti-manual-ed3.md#L8435-L8480"
+      ]
+    },
+    {
+      "inferiorFunction": "Se",
+      "affectedTypes": [
+        "INTJ",
+        "INFJ"
+      ],
+      "normalDominantContrast": "Dalam kondisi normal dengan dominan Introverted Intuition (Ni), INTJ dan INFJ visioner, mandiri secara intelektual, berorientasi pola jangka panjang, mampu mengabaikan detail periferal demi menangkap esensi, serta memperoleh energi dari refleksi tenang. Sebaliknya, saat berada in the grip fungsi inferior Extraverted Sensing (Se), perhatian wajar pada data eksternal berubah menjadi fokus obsesif pada detail luar (obsessive focus on external data), pencarian kenikmatan indrawi berubah menjadi pemanjaan berlebihan (overindulgence in sensual pleasures), dan ketertarikan sehat pada dunia luar berubah menjadi sikap bermusuhan terhadap lingkungan (adversarial attitude toward the outer world).",
+      "chronicTriggers": [
+        "Excessive extraverting: paparan berlebihan terhadap keramaian, kebisingan, interaksi sosial beruntun, interupsi terus-menerus, dan hilangnya ruang pribadi.",
+        "Kewalahan menghadapi detail praktis atau teknis secara terus-menerus (administrasi, pajak, navigasi tempat asing, krisis faktual mendadak) serta peristiwa tak terduga.",
+        "Lingkungan kerja tanpa otonomi, tanpa arah atau visi manajemen yang jelas, penuh ketidakefisienan, dan menghalangi kerja mendalam secara mandiri.",
+        "Kelelahan kronis dan kurang tidur yang meruntuhkan ketenangan batin Ni."
+      ],
+      "inTheGripSymptoms": [
+        "Fokus obsesif pada data eksternal (obsessive focus on external data): membersihkan atau mengatur barang secara kompulsif, memeriksa kesalahan kecil berulang-ulang, atau terpaku pada kekurangan fisik/komentar sepintas; INTJ dibantu tertiary Fi memakai 'fakta' sebagai bukti bahwa orang lain meremehkan atau membencinya, sedangkan INFJ dibantu tertiary Ti memakai 'fakta' sebagai bukti kegagalan dirinya.",
+        "Pemanjaan indrawi berlebihan (overindulgence in sensual pleasures): makan berlebihan, belanja kompulsif, atau konsumsi hiburan secara berlebihan tanpa menikmatinya, disusul rasa bersalah dan kritik diri keras.",
+        "Sikap bermusuhan terhadap dunia luar (adversarial attitude toward the outer world): merasa lingkungan fisik dan orang sekitar mengancam, sering canggung/menjatuhkan barang, bersikap curiga, dingin, dan meledakkan amarah tajam terhadap objek atau orang tertentu.",
+        "Kehilangan wawasan gambaran besar Ni, kesulitan mengambil keputusan sederhana, ketegangan fisik/sakit kepala, serta gejala universal grip."
+      ],
+      "recoverySteps": [
+        "Segera mengurangi rangsangan eksternal dan sosial: menyendiri di ruangan tenang atau gelap, memakai penutup telinga, tidur cukup, dan meringankan jadwal dari aktivitas yang tidak mendesak.",
+        "Melakukan aktivitas sensorik ringan dan terukur di lingkungan tenang (berjalan di alam, mengurus hewan peliharaan, atau merapikan satu hal kecil tanpa tekanan kesempurnaan).",
+        "Aturan dukungan bagi orang sekitar: berikan penerimaan tenang tanpa menawarkan nasihat, menyodorkan alternatif, atau mencoba memperbaiki masalahnya—karena INTJ/INFJ dalam kondisi grip menolak saran secara defensif.",
+        "Mengaktifkan fungsi auxiliary Te (menyusun strategi logis dan melepaskan atau mendelegasikan satu beban kerja pada INTJ) atau Fe (menerima keterbatasan manusiawi diri secara lembut dan dukungan empatik yang tidak intrusif pada INFJ)."
+      ],
+      "questionnaireBiasWarning": "Saat mengisi tes dalam kondisi kelelahan sosial berat (excessive extraverting), tekanan pekerjaan berbasis detail, atau krisis psikologis akut, INTJ/INFJ dapat tampil sebagai versi terdistorsi dari ESTP/ESFP atau tampak terpaku pada rutinitas konkret. Fokus obsesif sementara pada fakta fisik dan ketertiban lingkungan dapat menggeser skor N ke S, sementara pelampiasan impulsif atau kewalahan menghadapi tuntutan luar dapat mengaburkan dimensi J–P dan E–I. Pada kondisi distres klinis berat, MBTI Manual juga mencatat kerentanan INTJ menunjukkan simtom depresi mayor dan keraguan diri yang mengganggu kejelasan laporan mandiri. Verifikasi best-fit harus menilai sumber pemulihan energi (kesendirian konseptual Ni vs stimulasi langsung Se).",
+      "citations": [
+        "04-quenk-was-that-really-me.md#L668-L788",
+        "04-quenk-was-that-really-me.md#L2270-L2534",
+        "05-beebe-energies-patterns.md#L1966-L1984",
+        "05-beebe-energies-patterns.md#L3103-L3108",
+        "02-mbti-manual-ed3.md#L6017-L6019",
+        "02-mbti-manual-ed3.md#L6331",
+        "02-mbti-manual-ed3.md#L8435-L8465"
+      ]
+    },
+    {
+      "inferiorFunction": "Ti",
+      "affectedTypes": [
+        "ESFJ",
+        "ENFJ"
+      ],
+      "normalDominantContrast": "Dalam kondisi normal dengan dominan Extraverted Feeling (Fe), ESFJ dan ENFJ hangat, penuh perhatian terhadap kebutuhan dan harmoni interpersonal, mudah membangun kepercayaan, serta optimistis terhadap potensi manusia. Sebaliknya, saat berada in the grip fungsi inferior Introverted Thinking (Ti), kritik impersonal yang objektif berubah menjadi kritik berlebihan yang tajam terhadap pribadi orang lain (excessive criticism), analisis logis berubah menjadi logika berbelit (convoluted logic), dan pencarian kebenaran yang sehat berubah menjadi pencarian kebenaran secara kompulsif (compulsive search for truth).",
+      "chronicTriggers": [
+        "Merasa tidak dipercaya, disalahpahami, tidak dihargai ('taken for granted'), atau menerima kritik yang disampaikan secara dingin dan tidak berperasaan.",
+        "Tekanan untuk mematuhi aturan atau nilai organisasi yang mengabaikan kesejahteraan manusia, serta konflik interpersonal yang berkepanjangan dan tidak diselesaikan.",
+        "Tugas detail rutin dalam kondisi terisolasi tanpa kesempatan berdiskusi atau bekerja sama (khususnya memberatkan wanita ENFJ), atau beban kerja berlebih tanpa dukungan rekan (terutama pada ESFJ).",
+        "Kelelahan menahun karena terlalu banyak menanggung kebutuhan orang lain tanpa menjaga batas pribadi."
+      ],
+      "inTheGripSymptoms": [
+        "Penarikan diri sosial yang mencolok: mendadak menjadi pendiam, dingin, sinis, pesimistis, dan kehilangan kehangatan serta antusiasme terhadap orang lain.",
+        "Kritik berlebihan (excessive criticism): menyerang dan menyalahkan orang terdekat secara pedas, melempar rasa bersalah ('guilt trip'), lalu berbalik menghakimi diri sendiri sebagai tidak kompeten dan tak berharga.",
+        "Logika berbelit (convoluted logic): menyusun analisis internal yang kaku, idiosinkratis, dan keliru berdasarkan data tidak relevan untuk membenarkan kesimpulan hitam-putih; ESFJ dibantu tertiary Ne membuat hipotesis negatif samar, sedangkan ENFJ dibantu tertiary Se mengumpulkan 'fakta' negatif masa lalu dan kini.",
+        "Pencarian kebenaran kompulsif (compulsive search for truth): terobsesi mencari 'kebenaran mutlak' dari para ahli atau buku self-help, atau ngotot menaklukkan tugas teknis rumit seorang diri sebagai ujian kecerdasan.",
+        "Ciri universal grip: pandangan terowongan pada kesalahan, hilangnya selera humor, dan ketegangan fisik (rahang mengatup, mudah meledak)."
+      ],
+      "recoverySteps": [
+        "Mengambil jeda menyendiri secara fisik dan menulis jurnal (journaling) untuk mengeksternalisasikan pikiran secara aman tanpa takut dihakimi atau memicu konflik baru.",
+        "Memulai proyek baru yang memberi rasa kendali konstruktif melalui fungsi auxiliary: proyek detail bertahap yang sistematis (Si pada ESFJ) atau proyek baru yang menggugah kemungkinan masa depan (Ni pada ENFJ).",
+        "Berolahraga secara teratur (sangat konsisten membantu ENFJ meredakan stres jangka pendek maupun panjang), mengubah suasana, atau menikmati hiburan ringan setelah ketegangan menurun.",
+        "Berbicara dengan orang tepercaya yang mendengarkan dengan serius tanpa menggurui atau meremehkan perasaan, serta menegaskan bahwa adanya konflik tidak berarti dirinya orang yang buruk."
+      ],
+      "questionnaireBiasWarning": "Saat mengisi tes di bawah stres interpersonal kronis atau dalam keadaan chronic grip Ti, ESFJ/ENFJ dapat tampil sebagai karikatur muram dari ISTP/INTP: menarik diri dari pergaulan (bergeser dari E ke I), menjawab dengan nada sinis, skeptis, hiper-kritis, dan terlalu analitis (bergeser dari F ke T), serta meragukan kompetensi intelektual atau nilai diri. Selain itu, individu Fe di posisi kepemimpinan yang penuh konflik atau di lingkungan kerja yang menuntut objektivitas dingin dapat memalsukan preferensi F ke T karena tuntutan peran. Verifikasi best-fit perlu menelusuri apakah fokus analitis yang kaku itu merupakan preferensi alami atau reaksi pertahanan saat kehabisan energi Fe.",
+      "citations": [
+        "04-quenk-was-that-really-me.md#L668-L788",
+        "04-quenk-was-that-really-me.md#L1826-L2028",
+        "05-beebe-energies-patterns.md#L1966-L1984",
+        "05-beebe-energies-patterns.md#L3103-L3108",
+        "02-mbti-manual-ed3.md#L6017-L6019",
+        "02-mbti-manual-ed3.md#L7741-L7755",
+        "02-mbti-manual-ed3.md#L8435-L8484"
+      ]
+    },
+    {
+      "inferiorFunction": "Te",
+      "affectedTypes": [
+        "ISFP",
+        "INFP"
+      ],
+      "normalDominantContrast": "Dalam kondisi normal dengan dominan Introverted Feeling (Fi), ISFP dan INFP fleksibel, terbuka, lembut, pemaaf, tidak mudah menghakimi, dan setia menjaga keaslian nilai batin serta keunikan individu. Sebaliknya, saat berada in the grip fungsi inferior Extraverted Thinking (Te), kompetensi objektif berubah menjadi penghakiman atas inkompetensi diri dan orang lain (judgments of incompetence), ketelitian pada kebenaran berubah menjadi kritik agresif (aggressive criticism), dan ketegasan bertindak berubah menjadi tindakan tergesa-gesa (precipitous action).",
+      "chronicTriggers": [
+        "Berada dalam atmosfer yang penuh negativitas, sinisme, dan kritik berlebihan (meskipun kritik tidak ditujukan langsung kepada dirinya).",
+        "Pelanggaran terhadap nilai moral inti, ketidakadilan, manipulasi, atau ketakutan akan kehilangan dan perpisahan dengan orang yang sangat berarti.",
+        "Lingkungan kerja birokratis dengan aturan dan tenggat kaku, politik kantor yang bertentangan dengan hati nurani, serta tuntutan kinerja yang memicu rasa gagal memenuhi standar kompetensi.",
+        "Tekanan jangka panjang untuk hidup dari fungsi inferior ('living in the inferior function') akibat tuntutan jabatan manajerial/hukum atau ekspektasi peran gender (ISFP juga mencatat insidensi tertinggi hipertensi, penyakit jantung, dan burnout emosional saat bertahan di lingkungan stres kronis)."
+      ],
+      "inTheGripSymptoms": [
+        "Penghakiman inkompetensi (judgments of incompetence): awalnya menuding kebodohan atau ketidakcakapan orang dan sistem di dunia luar, lalu berbalik menghakimi diri sendiri sebagai gagal total sepanjang hidup (ISFP dibantu tertiary Ni membayangkan konsekuensi logis terburuk; INFP dibantu tertiary Si mengumpulkan 'fakta' kegagalan masa lalu).",
+        "Kritik agresif (aggressive criticism): berubah menjadi keras, diktatorial, sarkastis, berdebat seperti pengacara, meledak marah, dan kehilangan toleransi serta empati Fi.",
+        "Tindakan tergesa-gesa (precipitous action): dorongan impulsif untuk langsung 'memperbaiki' kesalahan yang dibayangkan (membuat aturan kaku mendadak, menelepon banyak orang, atau merapikan/membersihkan secara obsesif) yang justru menciptakan masalah baru.",
+        "Dalam fase kronis muncul sinisme menetap, rasa terputus dari nilai batin sendiri, tunnel vision, dan hilangnya humor."
+      ],
+      "recoverySteps": [
+        "Memberi waktu dan ruang pribadi agar episode mereda secara alami ('expires on its own'); pria ISFP/INFP dan INFP di fase awal biasanya perlu menyendiri dulu, sedangkan wanita ISFP lebih terbuka berbicara lebih cepat.",
+        "Aturan dukungan bagi orang sekitar: JANGAN berdebat dengan logika, bersikap defensif, atau mencoba mematahkan 'kebenaran' saat itu; dengarkan dan validasikan perasaan mereka terlebih dahulu.",
+        "Mengaktifkan fungsi auxiliary Se (tidur cukup, istirahat santai, menonton, atau mengerjakan kerajinan tangan yang sudah dikuasai pada ISFP) atau Ne (menemukan gagasan baru dan sudut pandang segar untuk membingkai ulang masalah pada INFP), serta olahraga ringan.",
+        "Mengakui batas ketahanan dan menata ulang atau meninggalkan situasi yang terus-menerus melanggar nilai inti sebelum mengalami burnout atau gangguan fisik."
+      ],
+      "questionnaireBiasWarning": "ISFP dan INFP sangat rentan mengalami pergeseran skor saat tertekan kronis (chronic grip Te) atau saat menjalani peran kerja dan norma gender yang menuntut gaya objektif-otoritatif (falsification of type / living in the inferior function, seperti kasus klinis Dr. Parks dan Joe dalam Quenk yang bertipe asli INFP tetapi tampak seperti ESTJ keras). Jawaban kuesioner berisiko bergeser tajam dari F ke T, dari P ke J (karena kompensasi aturan dan kontrol berlebihan), serta tampak lebih asertif menyerang keluar (E). Depresi atau burnout juga dapat menurunkan skor kestabilan dan mengaburkan nilai Fi. Verifikasi best-fit wajib membedakan penggunaan Te sebagai pelindung/tuntutan kerja dari preferensi alami yang memberi makna.",
+      "citations": [
+        "04-quenk-was-that-really-me.md#L668-L788",
+        "04-quenk-was-that-really-me.md#L1234-L1508",
+        "04-quenk-was-that-really-me.md#L3712-L3735",
+        "05-beebe-energies-patterns.md#L675-L678",
+        "05-beebe-energies-patterns.md#L1966-L1984",
+        "05-beebe-energies-patterns.md#L3103-L3108",
+        "02-mbti-manual-ed3.md#L6001-L6019",
+        "02-mbti-manual-ed3.md#L6130-L6171",
+        "02-mbti-manual-ed3.md#L7741-L7755"
+      ]
+    },
+    {
+      "inferiorFunction": "Fi",
+      "affectedTypes": [
+        "ESTJ",
+        "ENTJ"
+      ],
+      "normalDominantContrast": "Dalam kondisi normal dengan dominan Extraverted Thinking (Te), ESTJ dan ENTJ tegas, objektif, logis, efisien, mampu menerima kritik kerja secara impersonal untuk perbaikan sistem, serta menjaga kendali emosional dengan tenang. Sebaliknya, saat berada in the grip fungsi inferior Introverted Feeling (Fi), harmoni batin berubah menjadi hipersensitivitas terhadap keadaan internal (hypersensitivity to inner states), kehematan ekspresi emosi berubah menjadi ledakan emosi (outbursts of emotion), dan penerimaan emosi sebagai hal non-logis berubah menjadi ketakutan terhadap perasaan (fear of feeling).",
+      "chronicTriggers": [
+        "Nilai mendalam yang diam-diam dijunjung tinggi (cherished values) diabaikan, diremehkan, atau niat baik mereka disalahartikan sebagai egois atau bermaksud buruk.",
+        "Penyesalan karena merasa telah bersikap terlalu keras dan menyakiti orang dekat, atau berhadapan dengan ekspresi emosi kuat dari orang yang mereka sayangi.",
+        "Stres kerja berkepanjangan akibat berurusan dengan inkompetensi, ketidakkooperatifan, kriteria/prosedur yang berubah-ubah tanpa kejelasan, atau suasana kerja yang terlalu fokus pada konflik emosional remeh tanpa penyelesaian tugas.",
+        "Kelelahan berat dan kurangnya kendali atas hasil kerja."
+      ],
+      "inTheGripSymptoms": [
+        "Hipersensitivitas terhadap keadaan batin (hypersensitivity to inner states): sangat mudah tersinggung, menafsirkan masukan wajar sebagai serangan atau penolakan personal, merasa tidak dihargai, mengambil peran martir, atau menyalahkan diri atas ketidaksensitifan masa lalu (ESTJ dibantu tertiary Ne membayangkan kemungkinan buruk penolakan; ENTJ dibantu tertiary Si mengumpulkan 'fakta' bahwa dirinya tak disukai).",
+        "Ledakan emosi (outbursts of emotion): berusaha mati-matian menjaga wajah tenang di tempat kerja, namun kemudian menangis mendadak di ruang pribadi, meluapkan amarah tajam atau sarkasme di rumah, atau sewaktu-waktu meledak di depan umum.",
+        "Ketakutan terhadap perasaan (fear of feeling): mengalami emosi tak terduga sebagai kekuatan asing dan 'tidak masuk akal' yang mengancam kewarasan, disertai kabut berpikir, gagal mengorganisasi tugas Te, serta depresi yang tersembunyi di balik sikap luar yang tampak datar dan terkendali.",
+        "Ciri universal grip: pandangan terowongan pada rasa tidak dihargai, hilangnya selera humor, dan kesimpulan hitam-putih."
+      ],
+      "recoverySteps": [
+        "Mendapatkan waktu menyendiri yang tenang setelah insiden terjadi untuk menata ulang pikiran dan memulihkan kendali diri.",
+        "Menyalurkan ketegangan melalui olahraga atau aktivitas fisik teratur (sangat efektif terutama bagi pria ESTJ dan ENTJ) maupun hobi santai/perubahan suasana.",
+        "Berbicara dengan pendengar tepercaya yang suportif, tenang, dan tidak menghakimi; orang sekitar harus menghindari membalas dengan argumen logis, melainkan cukup mendengarkan perasaan secara aman dan membantu meringankan beban logis praktis bila diminta.",
+        "Mengaktifkan fungsi auxiliary Si (berpijak pada fakta konkret dan kebutuhan fisik dasar pada ESTJ) atau Ni (istirahat/tidur cukup untuk memulihkan ide dan arah proyek pada ENTJ), serta membingkai ulang situasi sebagai masalah terstruktur yang dapat dipecahkan bertahap."
+      ],
+      "questionnaireBiasWarning": "Di bawah tekanan kronis Fi atau tuntutan peran kerja/budaya yang memaksa mereka terus-menerus mengelola emosi orang lain (mis. peran konseling atau keperawatan), ESTJ/ENTJ berisiko menunjukkan pergeseran sementara ke arah I atau F akibat merasa sangat rentan, mudah tersinggung, dan kelelahan batin, atau justru tampak meragukan preferensi F–T mereka dengan skor kejelasan rendah (Slight). Meski episode grip Te-dominan cenderung lebih singkat karena mereka cepat menganggap ledakan emosi sebagai masalah yang harus diselesaikan, episode panjang yang tersembunyi dapat memicu jawaban bernuansa depresif dan defensif. Verifikasi best-fit harus membedakan keterlibatan nilai selektif saat tertekan dari orientasi penilaian nilai Fi yang alami.",
+      "citations": [
+        "04-quenk-was-that-really-me.md#L668-L788",
+        "04-quenk-was-that-really-me.md#L1022-L1226",
+        "04-quenk-was-that-really-me.md#L3726",
+        "05-beebe-energies-patterns.md#L1966-L1984",
+        "05-beebe-energies-patterns.md#L3103-L3108",
+        "02-mbti-manual-ed3.md#L6001-L6019",
+        "02-mbti-manual-ed3.md#L8435-L8480"
+      ]
+    },
+    {
+      "inferiorFunction": "Fe",
+      "affectedTypes": [
+        "ISTP",
+        "INTP"
+      ],
+      "normalDominantContrast": "Dalam kondisi normal dengan dominan Introverted Thinking (Ti), ISTP dan INTP sangat objektif, detasemen secara emosional, menikmati analisis presisi dan kritik keras tanpa tersinggung pribadi, serta tenang dalam kemandirian berpikir. Sebaliknya, saat berada in the grip fungsi inferior Extraverted Feeling (Fe), kelonggaran nyaman terhadap logika berubah menjadi penekanan logika secara ekstrem (logic emphasized to an extreme), kepekaan tenang terhadap kesejahteraan orang lain berubah menjadi hipersensitivitas pada relasi (hypersensitivity to relationships), dan berbagi emosi yang sehat berubah menjadi emosionalisme mentah (emotionalism).",
+      "chronicTriggers": [
+        "Berada di sekitar ekspresi emosi yang kuat dan meluap dari orang lain, terutama bila disertai kritik personal atau tuntutan agar mereka merespons secara emosional.",
+        "Nilai atau perasaan pribadi mereka diabaikan dan tidak diakui (disconfirmations of feeling values), atau disingkirkan dari pengambilan keputusan penting.",
+        "Kurangnya waktu hening dan ruang menyendiri untuk mengisi ulang energi (insensitivity to introversion needs), rapat berkepanjangan, mikromanajemen, pembatasan kebebasan otonom, serta harus bergantung pada orang yang dianggap tidak kompeten.",
+        "Keterbatasan strategi koping (INTP mencatat skor sumber daya koping terendah di Coping Resources Inventory, sementara ISTP mencatat insidensi hipertensi/penyakit jantung tertinggi kedua setelah ISFP)."
+      ],
+      "inTheGripSymptoms": [
+        "Penekanan logika secara ekstrem (logic emphasized to an extreme): kehilangan ketajaman dan kejernihan Ti yang sebenarnya, menjadi pelupa dan tidak efisien, namun justru memaksakan 'logika' kaku, obsesif, dan paranoid untuk membela prasangka pribadi ('feeling judgment masquerading as logic').",
+        "Hipersensitivitas pada relasi (hypersensitivity to relationships): salah menafsirkan isyarat kecil atau komentar netral sebagai bukti ketidaksukaan, pengabaian, atau konspirasi terhadap dirinya (ISTP dibantu tertiary Ni mencurigai 'pola' pengabaian; INTP dibantu tertiary Si meninjau ulang secara obsesif setiap 'fakta' pengabaian), hingga merasa terasing dan tak layak dicintai.",
+        "Emosionalisme mentah (emotionalism): mencampuradukkan penilaian nilai dengan luapan afek fisiologis sehingga muncul ledakan amarah mendadak, tangisan tanpa peringatan, rasa menjadi korban, sentimen berlebihan, atau hilangnya inhibisi sosial secara canggung dan agresif.",
+        "Ciri universal grip: pandangan terowongan pada penolakan relasional, hilangnya selera humor, dan pernyataan mutlak hitam-putih."
+      ],
+      "recoverySteps": [
+        "Menghormati ruang fisik dan psikologis mereka secara penuh: biarkan menyendiri dan bebaskan sementara dari tanggung jawab rutin atau tuntutan sosial dunia luar.",
+        "Aturan kritis bagi orang sekitar: JANGAN menanyakan 'Bagaimana perasaanmu?' atau 'Apakah kamu baik-baik saja?' terlalu dini, jangan memaksa membantu, dan jangan meremehkan reaksinya; cukup berikan pengakuan tenang bahwa situasi yang dihadapi memang tidak masuk akal atau menekan.",
+        "Melakukan aktivitas soliter yang menenangkan dan melibatkan perhatian ringan tanpa menguras logika (olahraga sendirian seperti hiking, membaca novel misteri ringan, atau permainan soliter yang terstruktur).",
+        "Mengaktifkan fungsi auxiliary Se (melakukan reality check atas fakta situasi nyata pada ISTP) atau Ne (menemukan ide atau perspektif baru yang memutus lingkaran obsesi pada INTP)."
+      ],
+      "questionnaireBiasWarning": "Saat mengisi tes di bawah tekanan sosial berkepanjangan, minim ruang menyendiri, atau dalam kondisi grip Fe, ISTP/INTP dapat salah teridentifikasi sebagai tipe F atau E: mereka menjadi sangat terobsesi pada penerimaan orang lain, mencari validasi sosial secara mendadak, atau menilai dirinya sangat emosional dan sensitif. Beebe secara khusus memperingatkan bahwa individu yang terus terobsesi pada persoalan perasaan kecil dan merasa kewalahan oleh emosi orang lain sering kali bukan Fe dominan, melainkan Ti dominan dengan Fe inferior. Selain itu, riset klinis pada veteran berdistres berat menunjukkan pria ISTP/INTP rentan menampakkan pola menghindar atau pemberontakan, dan INTP pria mencatat indeks obliviousness tertinggi dalam relasi. Verifikasi best-fit perlu membedakan kebutuhan privasi analitis alami (Ti) dari keterpakuan emosional saat tertekan.",
+      "citations": [
+        "04-quenk-was-that-really-me.md#L668-L788",
+        "04-quenk-was-that-really-me.md#L1516-L1762",
+        "05-beebe-energies-patterns.md#L1966-L1984",
+        "05-beebe-energies-patterns.md#L3103-L3108",
+        "02-mbti-manual-ed3.md#L6013-L6019",
+        "02-mbti-manual-ed3.md#L6130-L6171",
+        "02-mbti-manual-ed3.md#L6271-L6300",
+        "02-mbti-manual-ed3.md#L6331",
+        "02-mbti-manual-ed3.md#L8462-L8480"
+      ]
+    }
+  ]
+}

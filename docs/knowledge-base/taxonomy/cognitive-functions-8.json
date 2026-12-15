@@ -1,0 +1,1678 @@
+{
+  "schemaVersion": 1,
+  "axisConventions": {
+    "EI": {
+      "left": {
+        "code": "E",
+        "label": "Ekstraversi (Extraversion)",
+        "thetaSign": "negative (< 0)"
+      },
+      "right": {
+        "code": "I",
+        "label": "Introversi (Introversion)",
+        "thetaSign": "positive (> 0)"
+      }
+    },
+    "SN": {
+      "left": {
+        "code": "S",
+        "label": "Penginderaan (Sensation / Sensing)",
+        "thetaSign": "negative (< 0)"
+      },
+      "right": {
+        "code": "N",
+        "label": "Intuisi (Intuition)",
+        "thetaSign": "positive (> 0)"
+      }
+    },
+    "TF": {
+      "left": {
+        "code": "T",
+        "label": "Berpikir (Thinking)",
+        "thetaSign": "negative (< 0)"
+      },
+      "right": {
+        "code": "F",
+        "label": "Perasaan (Feeling)",
+        "thetaSign": "positive (> 0)"
+      }
+    },
+    "JP": {
+      "left": {
+        "code": "J",
+        "label": "Menilai / Terstruktur (Judging)",
+        "thetaSign": "negative (< 0)"
+      },
+      "right": {
+        "code": "P",
+        "label": "Memersepsi / Fleksibel (Perceiving)",
+        "thetaSign": "positive (> 0)"
+      }
+    }
+  },
+  "functions": [
+    {
+      "code": "Ni",
+      "name": "Intuisi Introvert (Introverted Intuition)",
+      "attitude": "introverted",
+      "domain": "Persepsi / Irasional (Perceiving / Irrational)",
+      "beebeSemanticField": {
+        "personaLevel": "membayangkan (imagining)",
+        "egoKeyword": "mengetahui secara mendalam (knowing)",
+        "selfLevel": "menyingkap makna terdalam (divining)"
+      },
+      "coreMechanism": "Mempersepsi realitas secara tidak sadar dengan mengarahkan energi psikis (libido) ke dunia batin, citra primordial (primordial images), dan pola simbolik jangka panjang. Fungsi ini menyaring informasi menjadi satu visi inti atau lintasan masa depan yang koheren melalui sintesis batin yang mendalam.",
+      "behavioralCues": [
+        "Menangkap makna tersirat, pola mendasar, dan arah perkembangan jauh sebelum bukti konkret terkumpul lengkap",
+        "Mengolah gagasan secara internal dalam jangka waktu lama hingga menemukan kejelasan konseptual yang utuh",
+        "Menunjukkan keteguhan visi, kemandirian arah batin, dan ketertarikan pada simbol serta kerangka menyeluruh",
+        "Membimbing orang lain lewat keteladanan hidup dan perspektif strategis yang menembus permukaan situasi"
+      ],
+      "overuseSigns": [
+        "Tenggelam dalam fantasi batin atau kepastian subjektif hingga terputus dari kenyataan eksternal dan detail praktis",
+        "Keras kepala mempertahankan firasat tanpa membuka ruang bagi verifikasi fakta indrawi di luar diri",
+        "Saat tertekan berat, memicu ketidakseimbangan fungsi inferior berupa obsesi sensorik berlebihan atau kekhawatiran tubuh (hypochondria)"
+      ],
+      "citations": [
+        "03-jung-psychological-types.md#L74",
+        "03-jung-psychological-types.md#L161",
+        "05-beebe-energies-patterns.md#L67",
+        "01-gifts-differing.md#L68",
+        "02-mbti-manual-ed3.md#L44",
+        "02-mbti-manual-ed3.md#L147"
+      ]
+    },
+    {
+      "code": "Ne",
+      "name": "Intuisi Ekstrovert (Extraverted Intuition)",
+      "attitude": "extraverted",
+      "domain": "Persepsi / Irasional (Perceiving / Irrational)",
+      "beebeSemanticField": {
+        "personaLevel": "menjajaki gagasan (entertaining)",
+        "egoKeyword": "membayangkan kemungkinan (envisioning)",
+        "selfLevel": "memungkinkan terwujudnya potensi (enabling)"
+      },
+      "coreMechanism": "Mempersepsi potensi, keterkaitan baru, dan kemungkinan masa depan yang tersembunyi di balik objek maupun situasi dunia luar. Energi psikis diarahkan keluar untuk membaca peluang transformasi yang belum terwujud dan memantik inovasi lintas konteks.",
+      "behavioralCues": [
+        "Cepat melihat beragam alternatif, sudut pandang baru, dan potensi perubahan dari situasi yang tampak mapan",
+        "Bersemangat merintis gagasan awal, menghubungkan konsep yang berjauhan, dan memfasilitasi terobosan bersama orang lain",
+        "Nyaman menghadapi ketidakpastian karena memandangnya sebagai ruang eksplorasi kreatif",
+        "Membangun ide secara dinamis melalui dialog dan rangsangan lingkungan eksternal"
+      ],
+      "overuseSigns": [
+        "Mudah bosan ketika fase perintisan usai sehingga meninggalkan proyek yang belum tuntas demi mengejar peluang baru",
+        "Melompat antar-asosiasi tanpa menambatkan gagasan pada komitmen, struktur eksekusi, atau fakta realistis",
+        "Di bawah tekanan, rentan mengalami kecemasan, keterikatan kompulsif pada detail kecil, atau kelelahan akibat mengabaikan kebutuhan fisik"
+      ],
+      "citations": [
+        "03-jung-psychological-types.md#L74",
+        "03-jung-psychological-types.md#L158",
+        "05-beebe-energies-patterns.md#L66",
+        "01-gifts-differing.md#L67",
+        "02-mbti-manual-ed3.md#L44"
+      ]
+    },
+    {
+      "code": "Si",
+      "name": "Penginderaan Introvert (Introverted Sensation)",
+      "attitude": "introverted",
+      "domain": "Persepsi / Irasional (Perceiving / Irrational)",
+      "beebeSemanticField": {
+        "personaLevel": "menerapkan prosedur (implementing)",
+        "egoKeyword": "memverifikasi kesesuaian (verifying)",
+        "selfLevel": "mempertanggungjawabkan fakta (accounting)"
+      },
+      "coreMechanism": "Menerima rangsangan fisik melalui pancaindra lalu memproses dan menyimpannya sebagai impresi subjektif yang terstruktur di batin. Pengalaman saat ini terus dibandingkan dengan arsip pengalaman masa lalu untuk menjaga konsistensi, akurasi, dan kontinuitas realitas.",
+      "behavioralCues": [
+        "Mengingat detail faktual, preseden, dan prosedur yang teruji secara teliti serta sistematis",
+        "Memverifikasi klaim atau rencana baru dengan pengalaman nyata masa lalu sebelum menganggapnya andal",
+        "Menjaga stabilitas, keterandalan, dan ketepatan operasional dalam komitmen jangka panjang",
+        "Peka terhadap perubahan halus dalam kondisi fisik, rutinitas, atau lingkungan sekitar dibanding kondisi biasanya"
+      ],
+      "overuseSigns": [
+        "Terpaku secara kaku pada preseden masa lalu dan menolak pembaruan karena cemas menghadapi kemungkinan tak terduga",
+        "Membesar-besarkan skenario terburuk (catastrophizing) saat menghadapi gangguan atas rutinitas yang mapan",
+        "Saat kelelahan psikis, memunculkan hipersensitivitas indrawi atau kecemasan somatik yang sulit ditenangkan"
+      ],
+      "citations": [
+        "03-jung-psychological-types.md#L73",
+        "03-jung-psychological-types.md#L161",
+        "05-beebe-energies-patterns.md#L65",
+        "01-gifts-differing.md#L66",
+        "02-mbti-manual-ed3.md#L44",
+        "02-mbti-manual-ed3.md#L147"
+      ]
+    },
+    {
+      "code": "Se",
+      "name": "Penginderaan Ekstrovert (Extraverted Sensation)",
+      "attitude": "extraverted",
+      "domain": "Persepsi / Irasional (Perceiving / Irrational)",
+      "beebeSemanticField": {
+        "personaLevel": "terlibat langsung (engaging)",
+        "egoKeyword": "mengalami secara nyata (experiencing)",
+        "selfLevel": "menikmati kehadiran penuh (enjoying)"
+      },
+      "coreMechanism": "Mengarahkan persepsi secara langsung pada stimulus fisik dan fakta konkret di dunia luar pada saat ini (here and now). Fungsi ini menangkap kenyataan apa adanya tanpa disaring abstraksi, sehingga menghasilkan respons taktis yang tangkas terhadap lingkungan fisik.",
+      "behavioralCues": [
+        "Tanggap terhadap kondisi faktual saat ini dan sigap bertindak secara realistis ketika situasi berubah cepat",
+        "Menikmati keterlibatan indrawi langsung dengan objek, aktivitas fisik, estetika konkret, dan pengalaman nyata",
+        "Memecahkan masalah secara praktis dengan memanfaatkan sumber daya yang tersedia di depan mata",
+        "Hadir penuh dalam momen aktual tanpa terbebani spekulasi yang terlalu jauh"
+      ],
+      "overuseSigns": [
+        "Dikuasai oleh objek konkret atau pengejaran stimulasi sesaat tanpa mempertimbangkan konsekuensi jangka panjang",
+        "Mengabaikan makna di balik peristiwa sehingga keputusan menjadi reaktif dan pragmatis secara sempit",
+        "Di bawah tekanan berat, muncul fobia, dorongan kompulsif, atau prasangka gelap terhadap niat tersembunyi di masa depan"
+      ],
+      "citations": [
+        "03-jung-psychological-types.md#L73",
+        "03-jung-psychological-types.md#L158",
+        "05-beebe-energies-patterns.md#L64",
+        "05-beebe-energies-patterns.md#L151",
+        "01-gifts-differing.md#L65",
+        "02-mbti-manual-ed3.md#L44"
+      ]
+    },
+    {
+      "code": "Ti",
+      "name": "Berpikir Introvert (Introverted Thinking)",
+      "attitude": "introverted",
+      "domain": "Penilaian / Rasional (Judging / Rational)",
+      "beebeSemanticField": {
+        "personaLevel": "menamai kategori (naming)",
+        "egoKeyword": "mendefinisikan prinsip (defining)",
+        "selfLevel": "memahami struktur dasar (understanding)"
+      },
+      "coreMechanism": "Menghubungkan konsep dan menilai kebenaran secara rasional berdasarkan kerangka logika internal dan prinsip dasar yang mandiri dari tuntutan luar. Fokusnya tertuju pada kedalaman, ketepatan definisi, dan konsistensi struktur gagasan di balik fenomena.",
+      "behavioralCues": [
+        "Membongkar asumsi untuk menemukan prinsip inti, akar sebab-akibat, atau definisi yang paling presisi",
+        "Mengambil keputusan secara objektif dan otonom tanpa mudah terdorong oleh konsensus sosial atau tekanan otoritas",
+        "Berhati-hati dalam merumuskan pernyataan agar konsisten secara konseptual maupun mekanis",
+        "Menganalisis sistem secara tenang untuk memahami cara kerja internal suatu teori atau perangkat"
+      ],
+      "overuseSigns": [
+        "Menarik diri ke isolasi intelektual dan menunda karya nyata karena keraguan serta syarat pengaman konseptual yang berlebihan",
+        "Tampak keras kepala, dingin, atau bereaksi tajam terhadap kritik yang dirasa mengganggu otonomi pemikirannya",
+        "Saat stres berat atau kelelahan, mengalami ledakan emosi mendadak (affect) yang mentah dan tidak terkelola"
+      ],
+      "citations": [
+        "03-jung-psychological-types.md#L70",
+        "03-jung-psychological-types.md#L160",
+        "05-beebe-energies-patterns.md#L69",
+        "01-gifts-differing.md#L62",
+        "02-mbti-manual-ed3.md#L45",
+        "02-mbti-manual-ed3.md#L147"
+      ]
+    },
+    {
+      "code": "Te",
+      "name": "Berpikir Ekstrovert (Extraverted Thinking)",
+      "attitude": "extraverted",
+      "domain": "Penilaian / Rasional (Judging / Rational)",
+      "beebeSemanticField": {
+        "personaLevel": "mengatur tata kerja (regulating)",
+        "egoKeyword": "merencanakan sistem (planning)",
+        "selfLevel": "menegakkan standar objektif (enforcing)"
+      },
+      "coreMechanism": "Menilai dan mengorganisasi dunia luar berdasarkan kriteria objektif, fakta terukur, hubungan sebab-akibat, serta formula intelektual yang dapat diterapkan secara luas. Energi diarahkan untuk menata sistem, menyusun rencana, dan mengeksekusi tujuan secara efisien.",
+      "behavioralCues": [
+        "Merancang struktur kerja, jadwal, metrik, dan prosedur yang jelas agar tugas selesai tepat waktu",
+        "Mengambil keputusan tegas berlandaskan bukti empiris dan efektivitas operasional",
+        "Menyelaraskan sumber daya manusia maupun teknis ke dalam alur kerja yang logis dan terukur",
+        "Memberikan kritik konstruktif berbasis standar objektif guna memperbaiki kinerja sistem"
+      ],
+      "overuseSigns": [
+        "Bersikap dogmatis dan kaku terhadap formula sehingga mengabaikan konteks manusiawi maupun nilai perasaan pribadi",
+        "Mereduksi gagasan kompleks secara dangkal (nothing-but thinking) dan menganggap pihak yang berbeda pandangan tidak rasional",
+        "Saat kehilangan keseimbangan, menekan empati hingga memicu ledakan kemarahan, keraguan diri, atau manipulasi emosional dari fungsi inferior"
+      ],
+      "citations": [
+        "03-jung-psychological-types.md#L70",
+        "03-jung-psychological-types.md#L156",
+        "05-beebe-energies-patterns.md#L68",
+        "01-gifts-differing.md#L61",
+        "02-mbti-manual-ed3.md#L45"
+      ]
+    },
+    {
+      "code": "Fi",
+      "name": "Perasaan Introvert (Introverted Feeling)",
+      "attitude": "introverted",
+      "domain": "Penilaian / Rasional (Judging / Rational)",
+      "beebeSemanticField": {
+        "personaLevel": "menilai keselarasan (judging)",
+        "egoKeyword": "menakar nilai autentik (appraising)",
+        "selfLevel": "menetapkan nilai fundamental (establishing the value)"
+      },
+      "coreMechanism": "Mengevaluasi penerimaan atau penolakan secara rasional melalui kompas nilai batin yang dalam, intensif, dan autentik. Fungsi ini menimbang harga moral dan kemanusiaan suatu pilihan secara privat tanpa bergantung pada persetujuan norma sosial luar.",
+      "behavioralCues": [
+        "Memegang teguh prinsip etika pribadi dan integritas batin meski tidak selalu diungkapkan secara vokal",
+        "Menilai tindakan atau karya berdasarkan keaslian nilai dan dampaknya terhadap martabat manusia",
+        "Menunjukkan empati yang tenang, mendalam, dan selektif kepada pihak yang mengalami ketimpangan atau penderitaan",
+        "Perfeksionis terhadap hal-hal yang selaras dengan idealisme dan keyakinan personal"
+      ],
+      "overuseSigns": [
+        "Menjadi tertutup, sulit dipahami, dan menyimpan kekecewaan batin hingga memicu kecurigaan terhadap motif orang lain",
+        "Menghakimi realitas eksternal secara kaku karena standar ideal internal tidak terpenuhi",
+        "Di bawah tekanan berat, bermanifestasi sebagai kritik diri yang ekstrem, kelelahan batin (neurasthenia), atau ledakan kontrol yang kaku"
+      ],
+      "citations": [
+        "03-jung-psychological-types.md#L71",
+        "03-jung-psychological-types.md#L160",
+        "05-beebe-energies-patterns.md#L71",
+        "05-beebe-energies-patterns.md#L108",
+        "05-beebe-energies-patterns.md#L151",
+        "01-gifts-differing.md#L64",
+        "02-mbti-manual-ed3.md#L45"
+      ]
+    },
+    {
+      "code": "Fe",
+      "name": "Perasaan Ekstrovert (Extraverted Feeling)",
+      "attitude": "extraverted",
+      "domain": "Penilaian / Rasional (Judging / Rational)",
+      "beebeSemanticField": {
+        "personaLevel": "memvalidasi sesama (validating)",
+        "egoKeyword": "meneguhkan relasi (affirming)",
+        "selfLevel": "menjalin keterhubungan (relating)"
+      },
+      "coreMechanism": "Mengevaluasi pilihan dan tindakan secara rasional berdasarkan keselarasan dengan nilai sosial, norma etis bersama, serta dampak emosional antarmanusia di dunia luar. Energi diarahkan untuk merawat keharmonisan kolektif dan membangun keterhubungan interpersonal yang hangat.",
+      "behavioralCues": [
+        "Membaca suasana emosional kelompok secara cepat dan menyesuaikan komunikasi dengan taktis (tactfulness)",
+        "Aktif menegaskan apresiasi, dukungan moral, dan rasa saling memiliki di antara anggota tim atau komunitas",
+        "Mengambil keputusan dengan mempertimbangkan dampak sosial, konsensus nilai, dan kebutuhan orang lain",
+        "Memfasilitasi kerja sama dan meredakan ketegangan relasional secara konstruktif"
+      ],
+      "overuseSigns": [
+        "Menekan pemikiran logis independen demi menjaga persetujuan sosial dan menghindari konflik terbuka",
+        "Terlalu bergantung pada pujian atau rentan terluka secara mendalam oleh kritik eksternal",
+        "Saat kelelahan atau tertekan, memunculkan kritik tajam yang dingin dan pencarian kesalahan secara kaku dari fungsi inferior"
+      ],
+      "citations": [
+        "03-jung-psychological-types.md#L71",
+        "03-jung-psychological-types.md#L157",
+        "05-beebe-energies-patterns.md#L70",
+        "05-beebe-energies-patterns.md#L108",
+        "01-gifts-differing.md#L63",
+        "02-mbti-manual-ed3.md#L45",
+        "02-mbti-manual-ed3.md#L147"
+      ]
+    }
+  ],
+  "beebeArchetypes": [
+    {
+      "position": 1,
+      "archetype": "Hero",
+      "standardTerms": "Hero / Heroine (Superior / Dominant Function)",
+      "realm": "ego",
+      "axis": "Spine (Sumbu Vertikal)",
+      "pairedOppositePosition": 4,
+      "shadowCounterpartPosition": 5,
+      "functionalRole": "Fungsi paling sadar dan paling terdiferensiasi yang menjadi ujung tombak ego (cutting edge of ego). Mengemban tanggung jawab utama atas asersi diri, otonomi, akurasi, pencapaian, serta arah hidup individu.",
+      "stressManifestation": "Pada stres sedang, cenderung digunakan secara berlebihan (overdone) hingga memicu kesatu-sisian (one-sidedness) dan keangkuhan heroik.",
+      "growthIntegration": "Menyadari batas perspektif fungsi dominan dan bekerja sama dengan fungsi bantu serta mengintegrasikan ketegangan sumbu vertikal menuju fungsi inferior.",
+      "citations": [
+        "05-beebe-energies-patterns.md#L80",
+        "05-beebe-energies-patterns.md#L91",
+        "01-gifts-differing.md#L54",
+        "02-mbti-manual-ed3.md#L50",
+        "02-mbti-manual-ed3.md#L54"
+      ]
+    },
+    {
+      "position": 2,
+      "archetype": "Parent",
+      "standardTerms": "Father / Mother (Auxiliary Function)",
+      "realm": "ego",
+      "axis": "Arms (Sumbu Horizontal)",
+      "pairedOppositePosition": 3,
+      "shadowCounterpartPosition": 6,
+      "functionalRole": "Fungsi pengasuhan (nurturing/parental) yang bersifat non-antagonis terhadap Hero: menyeimbangkan pasangan Persepsi–Penilaian dan dunia Introvert–Ekstrovert, membimbing orang lain menjadi kompeten tanpa bersaing, serta menstabilkan fungsi ketiga.",
+      "stressManifestation": "Jika kurang berkembang (terutama pada separuh awal hidup atau falsifikasi tipe), individu kehilangan penyeimbang sehingga terjebak ekstrem di dunia dalam atau luar dan menjadi terlalu mengontrol.",
+      "growthIntegration": "Melatih fungsi bantu secara sadar sebagai jembatan komunikasi keluar bagi tipe Introvert atau jangkar refleksi batin bagi tipe Ekstrovert.",
+      "citations": [
+        "05-beebe-energies-patterns.md#L81",
+        "05-beebe-energies-patterns.md#L92",
+        "03-jung-psychological-types.md#L77",
+        "01-gifts-differing.md#L54-L56",
+        "02-mbti-manual-ed3.md#L51-L52"
+      ]
+    },
+    {
+      "position": 3,
+      "archetype": "Child",
+      "standardTerms": "Puer / Puella (Tertiary Function)",
+      "realm": "ego",
+      "axis": "Arms (Sumbu Horizontal)",
+      "pairedOppositePosition": 2,
+      "shadowCounterpartPosition": 7,
+      "functionalRole": "Berlawanan dengan fungsi bantu dan memiliki sikap energi yang sama dengan Hero; merepresentasikan sisi bermain, kreativitas spontan, dan rasa ingin tahu yang polos namun belum matang dan rentan.",
+      "stressManifestation": "Memicu krisis fungsi ketiga (third-function crisis) berupa ayunan inflasi–deflasi, kecanggungan atau keangkuhan tanpa komitmen (provisional life), dan tampil secara neurotik mencolok ketika taraf kesadaran menurun (abaissement du niveau mental).",
+      "growthIntegration": "Ditengahi oleh kebijaksanaan arketipe Parent dan diintegrasikan secara bertahap sejak usia paruh baya (midlife) sebagai sumber pembaruan kreatif yang membumi.",
+      "citations": [
+        "05-beebe-energies-patterns.md#L82",
+        "05-beebe-energies-patterns.md#L92",
+        "05-beebe-energies-patterns.md#L95",
+        "05-beebe-energies-patterns.md#L149",
+        "02-mbti-manual-ed3.md#L53"
+      ]
+    },
+    {
+      "position": 4,
+      "archetype": "Inferior/Anima",
+      "standardTerms": "Anima / Animus (Inferior Function)",
+      "realm": "ego",
+      "axis": "Spine (Sumbu Vertikal)",
+      "pairedOppositePosition": 1,
+      "shadowCounterpartPosition": 8,
+      "functionalRole": "Berlawanan secara penuh dengan Hero (fungsi maupun sikap); merupakan fungsi paling kurang terdiferensiasi dan titik kepekaan/inferioritas ego, sekaligus pintu gerbang mediasi (mediatrix) menuju ketidaksadaran dan sumbu ego–Diri (ego-Self axis).",
+      "stressManifestation": "Saat kelelahan kronis atau krisis berat, meletup secara tiba-tiba keluar dari karakter normal (in the grip / shadow side) dalam bentuk reaksi kekanak-kanakan, ledakan emosi mentah, atau kritik ekstrem (enantiodromia).",
+      "growthIntegration": "Didekati dengan kerendahan hati tanpa pemaksaan paksa, melalui kesadaran somatik, refleksi simbolik (transcendent function), dan penyatuan kutub berlawanan (symbolic incest) pada fase individuasi.",
+      "citations": [
+        "05-beebe-energies-patterns.md#L83",
+        "05-beebe-energies-patterns.md#L91",
+        "05-beebe-energies-patterns.md#L100",
+        "03-jung-psychological-types.md#L78-L80",
+        "01-gifts-differing.md#L71",
+        "02-mbti-manual-ed3.md#L54"
+      ]
+    },
+    {
+      "position": 5,
+      "archetype": "Opposing",
+      "standardTerms": "Opposing Personality (Shadow of Hero)",
+      "realm": "shadow",
+      "axis": "Spine (Sumbu Vertikal)",
+      "pairedOppositePosition": 8,
+      "shadowOfPosition": 1,
+      "functionalRole": "Memakai fungsi yang sama dengan Hero pada arah sikap (E/I) yang berlawanan; berfungsi sebagai kluster pertahanan diri (defense of the self) ketika keutuhan atau otonomi ego merasa terancam.",
+      "stressManifestation": "Muncul sebagai sikap menentang, pasif-agresif, menghindar (avoidant), defensif, atau kecurigaan paranoid terhadap tuntutan atau pendekatan orang lain.",
+      "growthIntegration": "Menyadari sinyal perlawanan pasif sebagai tanda batas diri yang terlanggar lalu memilih ketegasan dialogis yang sehat alih-alih penolakan otomatis.",
+      "citations": [
+        "05-beebe-energies-patterns.md#L84",
+        "05-beebe-energies-patterns.md#L91",
+        "05-beebe-energies-patterns.md#L94",
+        "05-beebe-energies-patterns.md#L149"
+      ]
+    },
+    {
+      "position": 6,
+      "archetype": "Critical Parent/Senex",
+      "standardTerms": "Senex / Witch (Shadow of Parent)",
+      "realm": "shadow",
+      "axis": "Arms (Sumbu Horizontal)",
+      "pairedOppositePosition": 7,
+      "shadowOfPosition": 2,
+      "functionalRole": "Bayangan dari arketipe Parent yang bekerja pada sikap berlawanan dengan fungsi bantu; memancarkan suara otoritas batin yang dingin, mengawasi, dan menetapkan batas secara kaku alih-alih mengasuh.",
+      "stressManifestation": "Bermanifestasi sebagai kritik yang sinis, skeptis, dogmatis, saturnin, melumpuhkan kepercayaan diri sendiri maupun orang lain, dan memperbesar kerentanan terhadap keputusasaan atau depresi.",
+      "growthIntegration": "Mengubah suara penghakim batin menjadi kebijaksanaan evaluatif yang realistis melalui dialog reflektif dengan bagian bayangan agar tidak mengkhianati diri sendiri.",
+      "citations": [
+        "05-beebe-energies-patterns.md#L85",
+        "05-beebe-energies-patterns.md#L92",
+        "05-beebe-energies-patterns.md#L149",
+        "05-beebe-energies-patterns.md#L152"
+      ]
+    },
+    {
+      "position": 7,
+      "archetype": "Trickster",
+      "standardTerms": "Trickster (Shadow of Child)",
+      "realm": "shadow",
+      "axis": "Arms (Sumbu Horizontal)",
+      "pairedOppositePosition": 6,
+      "shadowOfPosition": 3,
+      "functionalRole": "Bayangan dari arketipe Child yang menggunakan fungsi ketiga pada sikap berlawanan; berperan sebagai pembangkang aturan, pengacau ekspektasi kaku, dan pembalik logika situasional.",
+      "stressManifestation": "Memicu manipulasi paradoks, kebingungan ambivalen, dan jebakan ikatan ganda (double bind) yang membuat diri sendiri maupun lawan bicara serba salah.",
+      "growthIntegration": "Mengakui kelenturan perspektif dan humor sehat dari sisi Trickster untuk membongkar kebuntuan dogma tanpa menjebak atau merugikan relasi.",
+      "citations": [
+        "05-beebe-energies-patterns.md#L86",
+        "05-beebe-energies-patterns.md#L92",
+        "05-beebe-energies-patterns.md#L149"
+      ]
+    },
+    {
+      "position": 8,
+      "archetype": "Demon/Daimonic",
+      "standardTerms": "Demonic / Daimonic Personality (Shadow of Inferior)",
+      "realm": "shadow",
+      "axis": "Spine (Sumbu Vertikal)",
+      "pairedOppositePosition": 5,
+      "shadowOfPosition": 4,
+      "functionalRole": "Aspek terdalam dan terjauh dari kesadaran ego (berlawanan sikap dengan fungsi inferior); menyentuh sisi paling asing dari jiwa yang menuntut integritas mutlak.",
+      "stressManifestation": "Ketika terluka berat atau tertekan tanpa kesadaran, mewujud sebagai destruktivitas narsistik, pengkhianatan nilai inti, dan dorongan merusak diri atau relasi.",
+      "growthIntegration": "Bila diakui dan didekati dengan integritas dalam dialog batin, energi destruktifnya bertransformasi menjadi welas asih dan penuntun batin yang bijak (daimon).",
+      "citations": [
+        "05-beebe-energies-patterns.md#L87",
+        "05-beebe-energies-patterns.md#L91",
+        "05-beebe-energies-patterns.md#L149",
+        "05-beebe-energies-patterns.md#L152"
+      ]
+    }
+  ],
+  "typeStacks16": {
+    "INTJ": {
+      "egoFunctions": [
+        "Ni",
+        "Te",
+        "Fi",
+        "Se"
+      ],
+      "shadowFunctions": [
+        "Ne",
+        "Ti",
+        "Fe",
+        "Si"
+      ],
+      "stack": [
+        {
+          "position": 1,
+          "realm": "ego",
+          "archetype": "Hero",
+          "function": "Ni"
+        },
+        {
+          "position": 2,
+          "realm": "ego",
+          "archetype": "Parent",
+          "function": "Te"
+        },
+        {
+          "position": 3,
+          "realm": "ego",
+          "archetype": "Child",
+          "function": "Fi"
+        },
+        {
+          "position": 4,
+          "realm": "ego",
+          "archetype": "Inferior/Anima",
+          "function": "Se"
+        },
+        {
+          "position": 5,
+          "realm": "shadow",
+          "archetype": "Opposing",
+          "function": "Ne"
+        },
+        {
+          "position": 6,
+          "realm": "shadow",
+          "archetype": "Critical Parent/Senex",
+          "function": "Ti"
+        },
+        {
+          "position": 7,
+          "realm": "shadow",
+          "archetype": "Trickster",
+          "function": "Fe"
+        },
+        {
+          "position": 8,
+          "realm": "shadow",
+          "archetype": "Demon/Daimonic",
+          "function": "Si"
+        }
+      ],
+      "dynamicsNotes": {
+        "jung": "Fungsi utama Ni berfokus pada visi dan pola arketipal batin, ditopang fungsi sekunder non-antagonis Te untuk menata kenyataan eksternal agar tidak terisolasi dalam fantasi subjektif.",
+        "myers": "Kode J menunjuk pada fungsi rasional yang diekstraverkan (Te) sebagai jembatan ke dunia luar, sementara kemampuan terbaiknya (Ni) bekerja di dunia internal sehingga sering tersembunyi pada kontak awal; di bawah stres berat, Se meletup sebagai pemanjaan indrawi berlebihan.",
+        "beebe": "Sumbu vertikal (Spine) Ni Hero–Se Anima dijaga oleh Ne Opposing dan Si Demon; sumbu horizontal (Arms) Te Parent–Fi Child memberi ketegasan strategis sekaligus idealisme nilai pribadi, dengan Ti Senex yang rentan mengkritik presisi logis diri dan Fe Trickster yang canggung pada tata krama sosial."
+      },
+      "citations": [
+        "03-jung-psychological-types.md#L74",
+        "03-jung-psychological-types.md#L77",
+        "01-gifts-differing.md#L54-L55",
+        "01-gifts-differing.md#L68",
+        "02-mbti-manual-ed3.md#L52",
+        "02-mbti-manual-ed3.md#L147",
+        "05-beebe-energies-patterns.md#L78-L92"
+      ]
+    },
+    "INTP": {
+      "egoFunctions": [
+        "Ti",
+        "Ne",
+        "Si",
+        "Fe"
+      ],
+      "shadowFunctions": [
+        "Te",
+        "Ni",
+        "Se",
+        "Fi"
+      ],
+      "stack": [
+        {
+          "position": 1,
+          "realm": "ego",
+          "archetype": "Hero",
+          "function": "Ti"
+        },
+        {
+          "position": 2,
+          "realm": "ego",
+          "archetype": "Parent",
+          "function": "Ne"
+        },
+        {
+          "position": 3,
+          "realm": "ego",
+          "archetype": "Child",
+          "function": "Si"
+        },
+        {
+          "position": 4,
+          "realm": "ego",
+          "archetype": "Inferior/Anima",
+          "function": "Fe"
+        },
+        {
+          "position": 5,
+          "realm": "shadow",
+          "archetype": "Opposing",
+          "function": "Te"
+        },
+        {
+          "position": 6,
+          "realm": "shadow",
+          "archetype": "Critical Parent/Senex",
+          "function": "Ni"
+        },
+        {
+          "position": 7,
+          "realm": "shadow",
+          "archetype": "Trickster",
+          "function": "Se"
+        },
+        {
+          "position": 8,
+          "realm": "shadow",
+          "archetype": "Demon/Daimonic",
+          "function": "Fi"
+        }
+      ],
+      "dynamicsNotes": {
+        "jung": "Fungsi utama Ti menyelami prinsip dasar gagasan secara intensif di batin, berpasangan dengan fungsi persepsi Ne agar tidak terkurung dalam abstraksi sempit atau kemarahan tertutup terhadap kritik.",
+        "myers": "Kode P menandakan fungsi persepsi yang diekstraverkan (Ne) sebagai wajah luar yang penuh rasa ingin tahu konseptual, sedangkan Ti dominan bekerja senyap di dalam; di bawah tekanan, Fe inferior meledak dalam bentuk emosi mendadak atau sensitivitas relasional yang tak terduga.",
+        "beebe": "Spine Ti Hero–Fe Anima kerap diadang Te Opposing saat merasa ditekan aturan eksternal dan Fi Demon ketika nilai batin terluka; Arms Ne Parent–Si Child menyeimbangkan eksplorasi teori dengan kenyamanan preseden, dibayangi Ni Senex yang sinis dan Se Trickster yang kikuk pada realitas fisik langsung."
+      },
+      "citations": [
+        "03-jung-psychological-types.md#L70",
+        "03-jung-psychological-types.md#L150",
+        "01-gifts-differing.md#L62",
+        "02-mbti-manual-ed3.md#L52",
+        "02-mbti-manual-ed3.md#L147",
+        "05-beebe-energies-patterns.md#L78-L92"
+      ]
+    },
+    "ENTJ": {
+      "egoFunctions": [
+        "Te",
+        "Ni",
+        "Se",
+        "Fi"
+      ],
+      "shadowFunctions": [
+        "Ti",
+        "Ne",
+        "Si",
+        "Fe"
+      ],
+      "stack": [
+        {
+          "position": 1,
+          "realm": "ego",
+          "archetype": "Hero",
+          "function": "Te"
+        },
+        {
+          "position": 2,
+          "realm": "ego",
+          "archetype": "Parent",
+          "function": "Ni"
+        },
+        {
+          "position": 3,
+          "realm": "ego",
+          "archetype": "Child",
+          "function": "Se"
+        },
+        {
+          "position": 4,
+          "realm": "ego",
+          "archetype": "Inferior/Anima",
+          "function": "Fi"
+        },
+        {
+          "position": 5,
+          "realm": "shadow",
+          "archetype": "Opposing",
+          "function": "Ti"
+        },
+        {
+          "position": 6,
+          "realm": "shadow",
+          "archetype": "Critical Parent/Senex",
+          "function": "Ne"
+        },
+        {
+          "position": 7,
+          "realm": "shadow",
+          "archetype": "Trickster",
+          "function": "Si"
+        },
+        {
+          "position": 8,
+          "realm": "shadow",
+          "archetype": "Demon/Daimonic",
+          "function": "Fe"
+        }
+      ],
+      "dynamicsNotes": {
+        "jung": "Fungsi utama Te menata dunia luar menurut formula objektif dan efektivitas, membutuhkan keseimbangan fungsi sekunder Ni agar tidak jatuh ke dogmatisme kaku atau penindasan perasaan pribadi.",
+        "myers": "Kode E dan J membuat fungsi dominan Te tampil langsung ke luar sebagai kepemimpinan yang terstruktur, efisien, dan berorientasi eksekusi; stres berat berisiko membangkitkan Fi inferior dalam wujud keraguan nilai diri atau luka emosional yang terpendam.",
+        "beebe": "Spine Te Hero–Fi Anima menuntut integrasi ketegasan eksternal dengan kepekaan nilai batin, ditantang Ti Opposing dan Fe Demon; Arms Ni Parent–Se Child mengarahkan visi jangka panjang dengan aksi nyata, sementara Ne Senex dan Si Trickster muncul sebagai kecurigaan pada alternatif liar atau detail masa lalu."
+      },
+      "citations": [
+        "03-jung-psychological-types.md#L70",
+        "03-jung-psychological-types.md#L156",
+        "01-gifts-differing.md#L61",
+        "02-mbti-manual-ed3.md#L52-L53",
+        "05-beebe-energies-patterns.md#L78-L92"
+      ]
+    },
+    "ENTP": {
+      "egoFunctions": [
+        "Ne",
+        "Ti",
+        "Fe",
+        "Si"
+      ],
+      "shadowFunctions": [
+        "Ni",
+        "Te",
+        "Fi",
+        "Se"
+      ],
+      "stack": [
+        {
+          "position": 1,
+          "realm": "ego",
+          "archetype": "Hero",
+          "function": "Ne"
+        },
+        {
+          "position": 2,
+          "realm": "ego",
+          "archetype": "Parent",
+          "function": "Ti"
+        },
+        {
+          "position": 3,
+          "realm": "ego",
+          "archetype": "Child",
+          "function": "Fe"
+        },
+        {
+          "position": 4,
+          "realm": "ego",
+          "archetype": "Inferior/Anima",
+          "function": "Si"
+        },
+        {
+          "position": 5,
+          "realm": "shadow",
+          "archetype": "Opposing",
+          "function": "Ni"
+        },
+        {
+          "position": 6,
+          "realm": "shadow",
+          "archetype": "Critical Parent/Senex",
+          "function": "Te"
+        },
+        {
+          "position": 7,
+          "realm": "shadow",
+          "archetype": "Trickster",
+          "function": "Fi"
+        },
+        {
+          "position": 8,
+          "realm": "shadow",
+          "archetype": "Demon/Daimonic",
+          "function": "Se"
+        }
+      ],
+      "dynamicsNotes": {
+        "jung": "Fungsi utama Ne terus memburu kemungkinan baru di dunia eksternal, sehingga memerlukan fungsi rasional Ti sebagai pendamping guna menjaga konsistensi nalar serta penyelesaian proyek.",
+        "myers": "Kode E dan P menampilkan Ne dominan secara langsung sebagai antusiasme perintisan dan kecakapan membaca peluang; bila Si inferior terpicu oleh kelelahan atau rutinitas menekan, muncul obsesi pada detail kecil atau gejala tubuh yang mencemaskan.",
+        "beebe": "Spine Ne Hero–Si Anima diimbangi oleh Ni Opposing yang skeptis terhadap satu kesimpulan tunggal dan Se Demon; Arms Ti Parent–Fe Child memadukan ketajaman analisis dengan pesona sosial, dengan Te Senex dan Fi Trickster yang berisiko meremehkan otoritas prosedural maupun komitmen nilai personal."
+      },
+      "citations": [
+        "03-jung-psychological-types.md#L74",
+        "03-jung-psychological-types.md#L158",
+        "01-gifts-differing.md#L67",
+        "02-mbti-manual-ed3.md#L52",
+        "05-beebe-energies-patterns.md#L78-L92"
+      ]
+    },
+    "INFJ": {
+      "egoFunctions": [
+        "Ni",
+        "Fe",
+        "Ti",
+        "Se"
+      ],
+      "shadowFunctions": [
+        "Ne",
+        "Fi",
+        "Te",
+        "Si"
+      ],
+      "stack": [
+        {
+          "position": 1,
+          "realm": "ego",
+          "archetype": "Hero",
+          "function": "Ni"
+        },
+        {
+          "position": 2,
+          "realm": "ego",
+          "archetype": "Parent",
+          "function": "Fe"
+        },
+        {
+          "position": 3,
+          "realm": "ego",
+          "archetype": "Child",
+          "function": "Ti"
+        },
+        {
+          "position": 4,
+          "realm": "ego",
+          "archetype": "Inferior/Anima",
+          "function": "Se"
+        },
+        {
+          "position": 5,
+          "realm": "shadow",
+          "archetype": "Opposing",
+          "function": "Ne"
+        },
+        {
+          "position": 6,
+          "realm": "shadow",
+          "archetype": "Critical Parent/Senex",
+          "function": "Fi"
+        },
+        {
+          "position": 7,
+          "realm": "shadow",
+          "archetype": "Trickster",
+          "function": "Te"
+        },
+        {
+          "position": 8,
+          "realm": "shadow",
+          "archetype": "Demon/Daimonic",
+          "function": "Si"
+        }
+      ],
+      "dynamicsNotes": {
+        "jung": "Fungsi utama Ni menangkap totalitas makna batin dan simbol masa depan, didampingi fungsi rasional Fe agar wawasan batin tetap terhubung secara etis dan sosial dengan dunia luar.",
+        "myers": "Kode J menunjuk Fe sebagai fungsi yang diekstraverkan untuk merawat relasi, sementara Ni dominan berjalan di dalam diri sehingga keteguhan visinya kerap tampak hangat di permukaan namun sulit digoyahkan; di bawah stres berat, Se meletup sebagai pemanjaan indrawi berlebihan.",
+        "beebe": "Sebagaimana diilustrasikan Beebe, Spine Ni Hero–Se Anima dibayang-bayangi Ne Opposing dan Si Demon; Arms Fe Parent–Ti Child menyatukan kepedulian sosial dengan pencarian kejelasan definisi pribadi, sementara Fi Senex sering mengkritik kemurnian motif batin dan Te Trickster mengacaukan efisiensi praktis."
+      },
+      "citations": [
+        "03-jung-psychological-types.md#L74",
+        "03-jung-psychological-types.md#L161",
+        "01-gifts-differing.md#L68",
+        "02-mbti-manual-ed3.md#L52",
+        "02-mbti-manual-ed3.md#L147",
+        "05-beebe-energies-patterns.md#L107"
+      ]
+    },
+    "INFP": {
+      "egoFunctions": [
+        "Fi",
+        "Ne",
+        "Si",
+        "Te"
+      ],
+      "shadowFunctions": [
+        "Fe",
+        "Ni",
+        "Se",
+        "Ti"
+      ],
+      "stack": [
+        {
+          "position": 1,
+          "realm": "ego",
+          "archetype": "Hero",
+          "function": "Fi"
+        },
+        {
+          "position": 2,
+          "realm": "ego",
+          "archetype": "Parent",
+          "function": "Ne"
+        },
+        {
+          "position": 3,
+          "realm": "ego",
+          "archetype": "Child",
+          "function": "Si"
+        },
+        {
+          "position": 4,
+          "realm": "ego",
+          "archetype": "Inferior/Anima",
+          "function": "Te"
+        },
+        {
+          "position": 5,
+          "realm": "shadow",
+          "archetype": "Opposing",
+          "function": "Fe"
+        },
+        {
+          "position": 6,
+          "realm": "shadow",
+          "archetype": "Critical Parent/Senex",
+          "function": "Ni"
+        },
+        {
+          "position": 7,
+          "realm": "shadow",
+          "archetype": "Trickster",
+          "function": "Se"
+        },
+        {
+          "position": 8,
+          "realm": "shadow",
+          "archetype": "Demon/Daimonic",
+          "function": "Ti"
+        }
+      ],
+      "dynamicsNotes": {
+        "jung": "Fungsi utama Fi menjaga kesetiaan mendalam pada nilai batin yang tenang dan intensif, diimbangi fungsi sekunder persepsi Ne agar tidak menutup diri ke dalam kecurigaan terisolasi.",
+        "myers": "Kode P menampilkan Ne sebagai jembatan keluar yang terbuka pada kemungkinan baru dan ekspresi kreatif, sedangkan Fi dominan berdiam di batin sebagai idealisme moral yang kuat; saat tertekan hebat, Te inferior meledak dalam bentuk kritik keras dan tuntutan kontrol yang kaku.",
+        "beebe": "Spine Fi Hero–Te Anima berhadapan dengan Fe Opposing terhadap tekanan konformitas sosial serta Ti Demon yang menggerogoti rasa layak secara logis; Arms Ne Parent–Si Child mengolah imajinasi dengan kenangan personal, dibayangi Ni Senex dan Se Trickster yang canggung terhadap aksi fisik spontan."
+      },
+      "citations": [
+        "03-jung-psychological-types.md#L71",
+        "03-jung-psychological-types.md#L160",
+        "01-gifts-differing.md#L64",
+        "02-mbti-manual-ed3.md#L52",
+        "05-beebe-energies-patterns.md#L78-L92",
+        "05-beebe-energies-patterns.md#L151"
+      ]
+    },
+    "ENFJ": {
+      "egoFunctions": [
+        "Fe",
+        "Ni",
+        "Se",
+        "Ti"
+      ],
+      "shadowFunctions": [
+        "Fi",
+        "Ne",
+        "Si",
+        "Te"
+      ],
+      "stack": [
+        {
+          "position": 1,
+          "realm": "ego",
+          "archetype": "Hero",
+          "function": "Fe"
+        },
+        {
+          "position": 2,
+          "realm": "ego",
+          "archetype": "Parent",
+          "function": "Ni"
+        },
+        {
+          "position": 3,
+          "realm": "ego",
+          "archetype": "Child",
+          "function": "Se"
+        },
+        {
+          "position": 4,
+          "realm": "ego",
+          "archetype": "Inferior/Anima",
+          "function": "Ti"
+        },
+        {
+          "position": 5,
+          "realm": "shadow",
+          "archetype": "Opposing",
+          "function": "Fi"
+        },
+        {
+          "position": 6,
+          "realm": "shadow",
+          "archetype": "Critical Parent/Senex",
+          "function": "Ne"
+        },
+        {
+          "position": 7,
+          "realm": "shadow",
+          "archetype": "Trickster",
+          "function": "Si"
+        },
+        {
+          "position": 8,
+          "realm": "shadow",
+          "archetype": "Demon/Daimonic",
+          "function": "Te"
+        }
+      ],
+      "dynamicsNotes": {
+        "jung": "Fungsi utama Fe menyelaraskan diri dengan nilai sosial dan kehangatan interpersonal, perlu berpasangan dengan Ni agar tidak menekan otonomi pemikiran dan larut dalam ekspektasi luar.",
+        "myers": "Kode E dan J menampakkan Fe dominan secara langsung dalam kepedulian dan fasilitasi kelompok; bila fungsi bantu Ni kurang terlatih, keputusan mudah terasa terburu-buru, dan stres berat membangkitkan Ti inferior berupa kritik tajam yang dingin atau pencarian kesalahan.",
+        "beebe": "Sesuai pemetaan Beebe, Spine Fe Hero–Ti Anima diimbangi Fi Opposing dan Te Demon; Arms Ni Parent–Se Child mendukung orang lain mencapai potensi masa depan lewat kehadiran nyata, dengan Ne Senex dan Si Trickster yang memicu kekhawatiran berlebihan pada skenario alternatif maupun detail masa lalu."
+      },
+      "citations": [
+        "03-jung-psychological-types.md#L71",
+        "03-jung-psychological-types.md#L157",
+        "01-gifts-differing.md#L63",
+        "02-mbti-manual-ed3.md#L147",
+        "02-mbti-manual-ed3.md#L153",
+        "05-beebe-energies-patterns.md#L106"
+      ]
+    },
+    "ENFP": {
+      "egoFunctions": [
+        "Ne",
+        "Fi",
+        "Te",
+        "Si"
+      ],
+      "shadowFunctions": [
+        "Ni",
+        "Fe",
+        "Ti",
+        "Se"
+      ],
+      "stack": [
+        {
+          "position": 1,
+          "realm": "ego",
+          "archetype": "Hero",
+          "function": "Ne"
+        },
+        {
+          "position": 2,
+          "realm": "ego",
+          "archetype": "Parent",
+          "function": "Fi"
+        },
+        {
+          "position": 3,
+          "realm": "ego",
+          "archetype": "Child",
+          "function": "Te"
+        },
+        {
+          "position": 4,
+          "realm": "ego",
+          "archetype": "Inferior/Anima",
+          "function": "Si"
+        },
+        {
+          "position": 5,
+          "realm": "shadow",
+          "archetype": "Opposing",
+          "function": "Ni"
+        },
+        {
+          "position": 6,
+          "realm": "shadow",
+          "archetype": "Critical Parent/Senex",
+          "function": "Fe"
+        },
+        {
+          "position": 7,
+          "realm": "shadow",
+          "archetype": "Trickster",
+          "function": "Ti"
+        },
+        {
+          "position": 8,
+          "realm": "shadow",
+          "archetype": "Demon/Daimonic",
+          "function": "Se"
+        }
+      ],
+      "dynamicsNotes": {
+        "jung": "Fungsi utama Ne membangkitkan antusiasme atas potensi baru di dunia luar, perlu berpasangan dengan fungsi rasional Fi untuk menimbang makna dan menjaga kontinuitas komitmen jangka panjang.",
+        "myers": "Kode E dan P mengarahkan Ne dominan ke luar sebagai inspirasi dan keterbukaan peluang, sementara Fi bantu menakar keselarasan nilai; di bawah tekanan atau kelelahan kronis, Si inferior muncul sebagai keterikatan cemas pada detail fisik atau keluhan tubuh.",
+        "beebe": "Spine Ne Hero–Si Anima ditopang Arms Fi Parent–Te Child yang memadukan kepedulian otentik dengan dorongan eksekusi kreatif, sedangkan bayangan Ni Opposing, Fe Senex, Ti Trickster, dan Se Demon muncul saat merasa dibatasi oleh tuntutan seragam atau analisis dingin."
+      },
+      "citations": [
+        "03-jung-psychological-types.md#L74",
+        "03-jung-psychological-types.md#L158",
+        "01-gifts-differing.md#L67",
+        "02-mbti-manual-ed3.md#L52",
+        "05-beebe-energies-patterns.md#L78-L92"
+      ]
+    },
+    "ISTJ": {
+      "egoFunctions": [
+        "Si",
+        "Te",
+        "Fi",
+        "Ne"
+      ],
+      "shadowFunctions": [
+        "Se",
+        "Ti",
+        "Fe",
+        "Ni"
+      ],
+      "stack": [
+        {
+          "position": 1,
+          "realm": "ego",
+          "archetype": "Hero",
+          "function": "Si"
+        },
+        {
+          "position": 2,
+          "realm": "ego",
+          "archetype": "Parent",
+          "function": "Te"
+        },
+        {
+          "position": 3,
+          "realm": "ego",
+          "archetype": "Child",
+          "function": "Fi"
+        },
+        {
+          "position": 4,
+          "realm": "ego",
+          "archetype": "Inferior/Anima",
+          "function": "Ne"
+        },
+        {
+          "position": 5,
+          "realm": "shadow",
+          "archetype": "Opposing",
+          "function": "Se"
+        },
+        {
+          "position": 6,
+          "realm": "shadow",
+          "archetype": "Critical Parent/Senex",
+          "function": "Ti"
+        },
+        {
+          "position": 7,
+          "realm": "shadow",
+          "archetype": "Trickster",
+          "function": "Fe"
+        },
+        {
+          "position": 8,
+          "realm": "shadow",
+          "archetype": "Demon/Daimonic",
+          "function": "Ni"
+        }
+      ],
+      "dynamicsNotes": {
+        "jung": "Fungsi utama Si menghimpun kesan fakta dan pengalaman subjektif yang terverifikasi, didampingi fungsi sekunder Te agar keteraturan batin terwujud dalam tata kelola nyata di lingkungan.",
+        "myers": "Kode J menunjuk Te sebagai fungsi yang diekstraverkan sehingga tampak sangat terorganisir dan tegas di luar, sementara kekayaan arsip pengalaman Si bekerja secara internal; stres berat memicu Ne inferior berupa bayangan skenario ancaman masa depan yang tak terkendali.",
+        "beebe": "Spine Si Hero–Ne Anima dijaga oleh Se Opposing dan Ni Demon; Arms Te Parent–Fi Child memadukan disiplin prosedural dengan kesetiaan nilai personal, sementara Ti Senex dan Fe Trickster dapat memunculkan sinisme atas logika yang berbelit atau kecanggungan dalam dinamika emosional kelompok."
+      },
+      "citations": [
+        "03-jung-psychological-types.md#L73",
+        "01-gifts-differing.md#L66",
+        "02-mbti-manual-ed3.md#L52-L53",
+        "05-beebe-energies-patterns.md#L78-L92"
+      ]
+    },
+    "ISFJ": {
+      "egoFunctions": [
+        "Si",
+        "Fe",
+        "Ti",
+        "Ne"
+      ],
+      "shadowFunctions": [
+        "Se",
+        "Fi",
+        "Te",
+        "Ni"
+      ],
+      "stack": [
+        {
+          "position": 1,
+          "realm": "ego",
+          "archetype": "Hero",
+          "function": "Si"
+        },
+        {
+          "position": 2,
+          "realm": "ego",
+          "archetype": "Parent",
+          "function": "Fe"
+        },
+        {
+          "position": 3,
+          "realm": "ego",
+          "archetype": "Child",
+          "function": "Ti"
+        },
+        {
+          "position": 4,
+          "realm": "ego",
+          "archetype": "Inferior/Anima",
+          "function": "Ne"
+        },
+        {
+          "position": 5,
+          "realm": "shadow",
+          "archetype": "Opposing",
+          "function": "Se"
+        },
+        {
+          "position": 6,
+          "realm": "shadow",
+          "archetype": "Critical Parent/Senex",
+          "function": "Fi"
+        },
+        {
+          "position": 7,
+          "realm": "shadow",
+          "archetype": "Trickster",
+          "function": "Te"
+        },
+        {
+          "position": 8,
+          "realm": "shadow",
+          "archetype": "Demon/Daimonic",
+          "function": "Ni"
+        }
+      ],
+      "dynamicsNotes": {
+        "jung": "Fungsi utama Si memelihara arsip pengalaman konkret secara mendalam dan tenang, berpasangan dengan Fe untuk mewujudkan ketelitian tersebut sebagai pelayanan yang penuh perhatian.",
+        "myers": "Kode J menampilkan Fe sebagai fungsi bantu yang diekstraverkan agar hangat dan responsif pada kebutuhan sesama, sementara Si dominan menjaga konsistensi di batin; di bawah stres berat, Ne inferior memicu kecenderungan membesar-besarkan risiko masa depan (catastrophizing).",
+        "beebe": "Spine Si Hero–Ne Anima berpasangan dengan bayangan Se Opposing dan Ni Demon; Arms Fe Parent–Ti Child merawat komunitas sembari diam-diam memeriksa konsistensi logika pribadi, dengan Fi Senex yang rentan menyalahkan diri serta Te Trickster yang kewalahan oleh tuntutan efisiensi dingin."
+      },
+      "citations": [
+        "03-jung-psychological-types.md#L73",
+        "01-gifts-differing.md#L66",
+        "02-mbti-manual-ed3.md#L52",
+        "02-mbti-manual-ed3.md#L147",
+        "05-beebe-energies-patterns.md#L78-L92"
+      ]
+    },
+    "ESTJ": {
+      "egoFunctions": [
+        "Te",
+        "Si",
+        "Ne",
+        "Fi"
+      ],
+      "shadowFunctions": [
+        "Ti",
+        "Se",
+        "Ni",
+        "Fe"
+      ],
+      "stack": [
+        {
+          "position": 1,
+          "realm": "ego",
+          "archetype": "Hero",
+          "function": "Te"
+        },
+        {
+          "position": 2,
+          "realm": "ego",
+          "archetype": "Parent",
+          "function": "Si"
+        },
+        {
+          "position": 3,
+          "realm": "ego",
+          "archetype": "Child",
+          "function": "Ne"
+        },
+        {
+          "position": 4,
+          "realm": "ego",
+          "archetype": "Inferior/Anima",
+          "function": "Fi"
+        },
+        {
+          "position": 5,
+          "realm": "shadow",
+          "archetype": "Opposing",
+          "function": "Ti"
+        },
+        {
+          "position": 6,
+          "realm": "shadow",
+          "archetype": "Critical Parent/Senex",
+          "function": "Se"
+        },
+        {
+          "position": 7,
+          "realm": "shadow",
+          "archetype": "Trickster",
+          "function": "Ni"
+        },
+        {
+          "position": 8,
+          "realm": "shadow",
+          "archetype": "Demon/Daimonic",
+          "function": "Fe"
+        }
+      ],
+      "dynamicsNotes": {
+        "jung": "Fungsi utama Te mengatur lingkungan melalui aturan dan logika objektif, ditopang fungsi sekunder Si agar eksekusi bertumpu pada fakta dan prosedur yang telah teruji waktu.",
+        "myers": "Kode E dan J membuat Te dominan langsung tampak sebagai ketegasan manajerial, struktur tanggung jawab yang jelas, dan efisiensi tugas; di bawah stres berat, Fi inferior meletup sebagai perasaan tidak dihargai atau ketegangan moral yang sensitif.",
+        "beebe": "Spine Te Hero–Fi Anima menyeimbangkan tuntutan sistem dengan kepekaan nilai batin, dibayangi Ti Opposing dan Fe Demon; Arms Si Parent–Ne Child memelihara kestabilan tradisi sembari membuka ruang rasa ingin tahu, dengan Se Senex dan Ni Trickster yang mudah curiga pada tindakan impulsif atau motif terselubung."
+      },
+      "citations": [
+        "03-jung-psychological-types.md#L70",
+        "03-jung-psychological-types.md#L156",
+        "01-gifts-differing.md#L61",
+        "02-mbti-manual-ed3.md#L52",
+        "05-beebe-energies-patterns.md#L78-L92"
+      ]
+    },
+    "ESFJ": {
+      "egoFunctions": [
+        "Fe",
+        "Si",
+        "Ne",
+        "Ti"
+      ],
+      "shadowFunctions": [
+        "Fi",
+        "Se",
+        "Ni",
+        "Te"
+      ],
+      "stack": [
+        {
+          "position": 1,
+          "realm": "ego",
+          "archetype": "Hero",
+          "function": "Fe"
+        },
+        {
+          "position": 2,
+          "realm": "ego",
+          "archetype": "Parent",
+          "function": "Si"
+        },
+        {
+          "position": 3,
+          "realm": "ego",
+          "archetype": "Child",
+          "function": "Ne"
+        },
+        {
+          "position": 4,
+          "realm": "ego",
+          "archetype": "Inferior/Anima",
+          "function": "Ti"
+        },
+        {
+          "position": 5,
+          "realm": "shadow",
+          "archetype": "Opposing",
+          "function": "Fi"
+        },
+        {
+          "position": 6,
+          "realm": "shadow",
+          "archetype": "Critical Parent/Senex",
+          "function": "Se"
+        },
+        {
+          "position": 7,
+          "realm": "shadow",
+          "archetype": "Trickster",
+          "function": "Ni"
+        },
+        {
+          "position": 8,
+          "realm": "shadow",
+          "archetype": "Demon/Daimonic",
+          "function": "Te"
+        }
+      ],
+      "dynamicsNotes": {
+        "jung": "Fungsi utama Fe berorientasi pada keharmonisan sosial dan nilai kolektif yang berlaku, ditopang Si agar kepedulian diwujudkan melalui perhatian praktis dan tradisi yang dapat diandalkan.",
+        "myers": "Kode E dan J menampilkan Fe dominan ke luar sebagai keramahan, ketaktisan, dan dedikasi melayani orang lain; di bawah stres berat, Ti inferior meletup sebagai kritik logis yang tajam, skeptis, dan menyakitkan bagi dirinya sendiri maupun sekitar.",
+        "beebe": "Spine Fe Hero–Ti Anima dibayangi Fi Opposing dan Te Demon ketika harmoni sosial berbenturan dengan batasan tegas; Arms Si Parent–Ne Child memadukan ketekunan tradisi dengan keterbukaan ringan atas ide baru, sementara Se Senex dan Ni Trickster dapat memicu kecemasan atas perubahan mendadak."
+      },
+      "citations": [
+        "03-jung-psychological-types.md#L71",
+        "03-jung-psychological-types.md#L157",
+        "01-gifts-differing.md#L63",
+        "02-mbti-manual-ed3.md#L52",
+        "05-beebe-energies-patterns.md#L78-L92"
+      ]
+    },
+    "ISTP": {
+      "egoFunctions": [
+        "Ti",
+        "Se",
+        "Ni",
+        "Fe"
+      ],
+      "shadowFunctions": [
+        "Te",
+        "Si",
+        "Ne",
+        "Fi"
+      ],
+      "stack": [
+        {
+          "position": 1,
+          "realm": "ego",
+          "archetype": "Hero",
+          "function": "Ti"
+        },
+        {
+          "position": 2,
+          "realm": "ego",
+          "archetype": "Parent",
+          "function": "Se"
+        },
+        {
+          "position": 3,
+          "realm": "ego",
+          "archetype": "Child",
+          "function": "Ni"
+        },
+        {
+          "position": 4,
+          "realm": "ego",
+          "archetype": "Inferior/Anima",
+          "function": "Fe"
+        },
+        {
+          "position": 5,
+          "realm": "shadow",
+          "archetype": "Opposing",
+          "function": "Te"
+        },
+        {
+          "position": 6,
+          "realm": "shadow",
+          "archetype": "Critical Parent/Senex",
+          "function": "Si"
+        },
+        {
+          "position": 7,
+          "realm": "shadow",
+          "archetype": "Trickster",
+          "function": "Ne"
+        },
+        {
+          "position": 8,
+          "realm": "shadow",
+          "archetype": "Demon/Daimonic",
+          "function": "Fi"
+        }
+      ],
+      "dynamicsNotes": {
+        "jung": "Fungsi utama Ti membedah prinsip mekanis dan struktur logis di dunia dalam, berpasangan dengan Se agar analisisnya langsung teruji melalui pengamatan konkret dan aksi taktis.",
+        "myers": "Kode P menandai Se sebagai fungsi bantu yang diekstraverkan sehingga tampil responsif, tenang, dan praktis pada situasi nyata, sedangkan Ti dominan bekerja senyap di batin; stres berat membangkitkan Fe inferior dalam bentuk ledakan emosi mendadak yang keluar dari karakter tenang.",
+        "beebe": "Spine Ti Hero–Fe Anima dijaga oleh Te Opposing terhadap kontrol eksternal dan Fi Demon; Arms Se Parent–Ni Child memadukan ketangkasan taktis dengan kilasan intuisi arah tujuan, sementara Si Senex dan Ne Trickster rentan menolak prosedur kaku serta spekulasi tanpa bukti fisik."
+      },
+      "citations": [
+        "03-jung-psychological-types.md#L70",
+        "01-gifts-differing.md#L62",
+        "02-mbti-manual-ed3.md#L52",
+        "02-mbti-manual-ed3.md#L147",
+        "05-beebe-energies-patterns.md#L78-L92"
+      ]
+    },
+    "ISFP": {
+      "egoFunctions": [
+        "Fi",
+        "Se",
+        "Ni",
+        "Te"
+      ],
+      "shadowFunctions": [
+        "Fe",
+        "Si",
+        "Ne",
+        "Ti"
+      ],
+      "stack": [
+        {
+          "position": 1,
+          "realm": "ego",
+          "archetype": "Hero",
+          "function": "Fi"
+        },
+        {
+          "position": 2,
+          "realm": "ego",
+          "archetype": "Parent",
+          "function": "Se"
+        },
+        {
+          "position": 3,
+          "realm": "ego",
+          "archetype": "Child",
+          "function": "Ni"
+        },
+        {
+          "position": 4,
+          "realm": "ego",
+          "archetype": "Inferior/Anima",
+          "function": "Te"
+        },
+        {
+          "position": 5,
+          "realm": "shadow",
+          "archetype": "Opposing",
+          "function": "Fe"
+        },
+        {
+          "position": 6,
+          "realm": "shadow",
+          "archetype": "Critical Parent/Senex",
+          "function": "Si"
+        },
+        {
+          "position": 7,
+          "realm": "shadow",
+          "archetype": "Trickster",
+          "function": "Ne"
+        },
+        {
+          "position": 8,
+          "realm": "shadow",
+          "archetype": "Demon/Daimonic",
+          "function": "Ti"
+        }
+      ],
+      "dynamicsNotes": {
+        "jung": "Fungsi utama Fi mengevaluasi makna dan keutuhan moral secara mendalam di batin, didampingi Se agar penghayatan nilai tersebut terwujud nyata dalam tindakan estetis, bantuan langsung, dan kepekaan terhadap momen kini.",
+        "myers": "Kode P menampilkan Se sebagai fungsi bantu yang keluar secara ramah, adaptif, dan membumi, sementara Fi dominan menjaga prinsip personal yang kuat di dalam; saat tertekan hebat, Te inferior memicu penilaian keras, kecemasan akan inkompetensi, dan pengendalian berlebihan.",
+        "beebe": "Spine Fi Hero–Te Anima menghadapi Fe Opposing dan Ti Demon saat keaslian diri ditekan standar luar; Arms Se Parent–Ni Child menggabungkan kepekaan indrawi dengan wawasan simbolik yang tenang, dibayangi Si Senex dan Ne Trickster ketika rutinitas atau ketidakpastian terasa mengancam."
+      },
+      "citations": [
+        "03-jung-psychological-types.md#L71",
+        "01-gifts-differing.md#L64",
+        "02-mbti-manual-ed3.md#L52",
+        "05-beebe-energies-patterns.md#L78-L92",
+        "05-beebe-energies-patterns.md#L151"
+      ]
+    },
+    "ESTP": {
+      "egoFunctions": [
+        "Se",
+        "Ti",
+        "Fe",
+        "Ni"
+      ],
+      "shadowFunctions": [
+        "Si",
+        "Te",
+        "Fi",
+        "Ne"
+      ],
+      "stack": [
+        {
+          "position": 1,
+          "realm": "ego",
+          "archetype": "Hero",
+          "function": "Se"
+        },
+        {
+          "position": 2,
+          "realm": "ego",
+          "archetype": "Parent",
+          "function": "Ti"
+        },
+        {
+          "position": 3,
+          "realm": "ego",
+          "archetype": "Child",
+          "function": "Fe"
+        },
+        {
+          "position": 4,
+          "realm": "ego",
+          "archetype": "Inferior/Anima",
+          "function": "Ni"
+        },
+        {
+          "position": 5,
+          "realm": "shadow",
+          "archetype": "Opposing",
+          "function": "Si"
+        },
+        {
+          "position": 6,
+          "realm": "shadow",
+          "archetype": "Critical Parent/Senex",
+          "function": "Te"
+        },
+        {
+          "position": 7,
+          "realm": "shadow",
+          "archetype": "Trickster",
+          "function": "Fi"
+        },
+        {
+          "position": 8,
+          "realm": "shadow",
+          "archetype": "Demon/Daimonic",
+          "function": "Ne"
+        }
+      ],
+      "dynamicsNotes": {
+        "jung": "Fungsi utama Se berorientasi pada realisme konkret dan respons tangkas atas objek masa kini, membutuhkan pendampingan fungsi rasional Ti agar keputusan tetap bernalar dan tidak dikuasai impulsivitas situasi.",
+        "myers": "Kode E dan P menampakkan Se dominan secara langsung dalam aksi nyata, pragmatisme, dan kelincahan memecahkan persoalan lapangan; di bawah stres berat, Ni inferior muncul sebagai fantasi negatif, firasat suram, atau tafsir konspiratif atas masa depan.",
+        "beebe": "Spine Se Hero–Ni Anima berhadapan dengan Si Opposing dan Ne Demon ketika dibatasi aturan masa lalu atau ketidakjelasan konseptual; Arms Ti Parent–Fe Child memadukan ketajaman analisis situasional dengan daya tarik sosial, sementara Te Senex dan Fi Trickster dapat memicu sikap sinis pada otoritas maupun nilai subjektif."
+      },
+      "citations": [
+        "03-jung-psychological-types.md#L73",
+        "03-jung-psychological-types.md#L158",
+        "01-gifts-differing.md#L65",
+        "02-mbti-manual-ed3.md#L52",
+        "02-mbti-manual-ed3.md#L147",
+        "05-beebe-energies-patterns.md#L78-L92"
+      ]
+    },
+    "ESFP": {
+      "egoFunctions": [
+        "Se",
+        "Fi",
+        "Te",
+        "Ni"
+      ],
+      "shadowFunctions": [
+        "Si",
+        "Fe",
+        "Ti",
+        "Ne"
+      ],
+      "stack": [
+        {
+          "position": 1,
+          "realm": "ego",
+          "archetype": "Hero",
+          "function": "Se"
+        },
+        {
+          "position": 2,
+          "realm": "ego",
+          "archetype": "Parent",
+          "function": "Fi"
+        },
+        {
+          "position": 3,
+          "realm": "ego",
+          "archetype": "Child",
+          "function": "Te"
+        },
+        {
+          "position": 4,
+          "realm": "ego",
+          "archetype": "Inferior/Anima",
+          "function": "Ni"
+        },
+        {
+          "position": 5,
+          "realm": "shadow",
+          "archetype": "Opposing",
+          "function": "Si"
+        },
+        {
+          "position": 6,
+          "realm": "shadow",
+          "archetype": "Critical Parent/Senex",
+          "function": "Fe"
+        },
+        {
+          "position": 7,
+          "realm": "shadow",
+          "archetype": "Trickster",
+          "function": "Ti"
+        },
+        {
+          "position": 8,
+          "realm": "shadow",
+          "archetype": "Demon/Daimonic",
+          "function": "Ne"
+        }
+      ],
+      "dynamicsNotes": {
+        "jung": "Fungsi utama Se memaksimalkan pengalaman konkret dan keterlibatan langsung dengan realitas masa kini, perlu berpasangan dengan Fi agar pilihan tetap berakar pada nilai kemanusiaan dan empati pribadi.",
+        "myers": "Kode E dan P menampilkan Se dominan sebagai kehangatan yang energik, praktis, dan menikmati pengalaman bersama orang lain; di bawah stres berat, Ni inferior meletup dalam wujud firasat cemas mengenai makna tersembunyi atau masa depan yang mengancam.",
+        "beebe": "Spine Se Hero–Ni Anima berinteraksi dengan Si Opposing dan Ne Demon; Arms Fi Parent–Te Child menyatukan kepedulian otentik dengan dorongan menata hasil nyata, sedangkan Fe Senex dan Ti Trickster muncul saat merasa ditekan ekspektasi sosial atau argumen analitis yang terasa dingin."
+      },
+      "citations": [
+        "03-jung-psychological-types.md#L73",
+        "03-jung-psychological-types.md#L158",
+        "01-gifts-differing.md#L65",
+        "02-mbti-manual-ed3.md#L52",
+        "05-beebe-energies-patterns.md#L78-L92",
+        "05-beebe-energies-patterns.md#L151"
+      ]
+    }
+  }
+}

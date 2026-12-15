@@ -1,0 +1,545 @@
+{
+  "schemaVersion": 1,
+  "citationsBasis": "Nomor baris pada array citations merujuk langsung pada berkas teks lengkap hasil konversi MinerU di references-md/ (dan 11-open-datasets-notes.md untuk OEJTS), bukan nomor baris ringkasan singkat di docs/knowledge-base/sources/.",
+  "dichotomies": [
+    {
+      "code": "EI",
+      "leftPole": {
+        "code": "E",
+        "label": "Ekstraversi (Extraversion)"
+      },
+      "rightPole": {
+        "code": "I",
+        "label": "Introversi (Introversion)"
+      },
+      "facets": [
+        {
+          "id": "EI_F1",
+          "leftLabel": "Inisiatif Sosial (Initiating)",
+          "rightLabel": "Reseptif Sosial (Receiving)",
+          "operationalContrast": "Cenderung mengambil langkah pertama untuk memulai percakapan, memperluas perkenalan, dan membangun jejaring (Initiating) dibanding menunggu orang lain membuka interaksi atau membiarkan hubungan mengalir secara bertahap (Receiving).",
+          "behavioralIndicators": {
+            "left": [
+              "Membuka obrolan ringan dengan orang yang belum dikenal di acara komunitas atau rapat lintas tim",
+              "Menginisiasi pertemuan atau mengundang rekan baru bergabung ke diskusi kelompok",
+              "Merasa terpacu untuk berperan sebagai penghubung atau pemandu saat suasana forum masih kaku"
+            ],
+            "right": [
+              "Menunggu orang lain menyapa atau membuka topik lebih dulu sebelum terlibat aktif dalam percakapan",
+              "Lebih nyaman menjalin relasi setelah ada konteks bersama yang jelas daripada memperkenalkan diri secara acak",
+              "Mengamati dinamika ruangan terlebih dahulu sebelum menentukan kepada siapa akan berbicara"
+            ]
+          },
+          "citations": [
+            "02-mbti-manual-ed3.md#L4197-L4203",
+            "02-mbti-manual-ed3.md#L7709-L7713",
+            "01-gifts-differing.md#L260-L266",
+            "11-open-datasets-notes.md#L57-L60"
+          ]
+        },
+        {
+          "id": "EI_F2",
+          "leftLabel": "Ekspresif Terbuka (Expressive)",
+          "rightLabel": "Tertutup Terjaga (Contained)",
+          "operationalContrast": "Cenderung menyuarakan pikiran, reaksi, dan perasaan secara langsung di luar diri sambil berinteraksi (Expressive) dibanding memproses gagasan dan emosi secara internal terlebih dahulu serta hanya membagikannya kepada kalangan terpilih (Contained).",
+          "behavioralIndicators": {
+            "left": [
+              "Berpikir sambil berbicara dengan melontarkan gagasan mentah dalam diskusi agar cepat teruji",
+              "Menunjukkan antusiasme, ketidaksenangan, atau reaksi emosional secara spontan lewat ekspresi wajah dan suara",
+              "Mudah membagikan cerita keseharian atau kemajuan pekerjaan kepada rekan sekitar tanpa diminta"
+            ],
+            "right": [
+              "Menyusun argumen dan mengendapkan perasaan di dalam pikiran sebelum mengutarakannya secara ringkas",
+              "Menjaga batas privasi dengan tidak langsung memperlihatkan reaksi batin di hadapan umum",
+              "Lebih sering menyimak alur pembicaraan orang lain dan baru berbicara ketika merasa poinnya matang"
+            ]
+          },
+          "citations": [
+            "02-mbti-manual-ed3.md#L4197-L4198",
+            "02-mbti-manual-ed3.md#L7057-L7058",
+            "02-mbti-manual-ed3.md#L7711-L7712",
+            "01-gifts-differing.md#L699-L701",
+            "11-open-datasets-notes.md#L61-L64"
+          ]
+        },
+        {
+          "id": "EI_F3",
+          "leftLabel": "Sosialisasi Kelompok (Gregarious)",
+          "rightLabel": "Kedekatan Intim (Intimate)",
+          "operationalContrast": "Cenderung mengisi energi melalui interaksi di kelompok besar dan lingkungan ramai (Gregarious) dibanding memilih interaksi satu lawan satu atau lingkup sangat akrab serta menjaga waktu menyendiri untuk memulihkan tenaga (Intimate).",
+          "behavioralIndicators": {
+            "left": [
+              "Merasa bersemangat setelah menghadiri pertemuan ramai, diskusi panel, atau kegiatan bersama banyak orang",
+              "Lebih suka bekerja atau belajar di ruang bersama yang hidup daripada ruang tertutup yang sepi",
+              "Memiliki lingkaran kenalan yang luas dan menikmati keterlibatan di berbagai komunitas sekaligus"
+            ],
+            "right": [
+              "Memilih obrolan mendalam empat mata atau kelompok kecil beranggotakan dua hingga tiga orang dekat",
+              "Merasa energi cepat terkuras setelah berada di keramaian terlalu lama sehingga butuh jeda menyendiri",
+              "Merasa paling produktif saat mengerjakan tugas secara mandiri tanpa gangguan sosial di sekitar"
+            ]
+          },
+          "citations": [
+            "02-mbti-manual-ed3.md#L4953-L4989",
+            "02-mbti-manual-ed3.md#L7711-L7712",
+            "02-mbti-manual-ed3.md#L9617",
+            "11-open-datasets-notes.md#L57-L59"
+          ]
+        },
+        {
+          "id": "EI_F4",
+          "leftLabel": "Aktif Beraksi (Active)",
+          "rightLabel": "Reflektif Mendalam (Reflective)",
+          "operationalContrast": "Cenderung belajar dan memahami situasi melalui keterlibatan langsung, uji coba cepat, dan dinamika luar (Active) dibanding berhenti untuk menelaah konsep secara mendalam di benak sebelum bertindak (Reflective).",
+          "behavioralIndicators": {
+            "left": [
+              "Langsung mencoba mempraktikkan alat atau metode baru dan menyesuaikan langkah sambil berjalan",
+              "Memilih variasi aktivitas yang bergerak cepat daripada rutinitas tunggal yang berkepanjangan sendirian",
+              "Merasa lebih mudah merumuskan keputusan setelah menguji ide lewat tindakan atau percakapan nyata"
+            ],
+            "right": [
+              "Mengambil jeda untuk memetakan kemungkinan dan konsekuensi di kepala sebelum mengambil tindakan pertama",
+              "Menikmati alur kerja tunggal yang tenang dan mendalam pada satu persoalan tanpa disela rapat mendadak",
+              "Lebih percaya pada pemahaman konseptual yang matang sebelum memaparkan hasil ke luar"
+            ]
+          },
+          "citations": [
+            "02-mbti-manual-ed3.md#L4957-L4993",
+            "02-mbti-manual-ed3.md#L7057-L7058",
+            "01-gifts-differing.md#L262-L268",
+            "01-gifts-differing.md#L683-L701"
+          ]
+        },
+        {
+          "id": "EI_F5",
+          "leftLabel": "Antusias Eksternal (Enthusiastic)",
+          "rightLabel": "Tenang Kontemplatif (Quiet)",
+          "operationalContrast": "Cenderung menyalurkan energi sosial dengan nada bertenaga tinggi, responsif terhadap rangsangan lingkungan, dan vokal (Enthusiastic) dibanding mempertahankan ketenangan batin, tempo stabil, dan pengendalian stimulasi eksternal (Quiet).",
+          "behavioralIndicators": {
+            "left": [
+              "Tampil ekspresif dan bersemangat ketika mempresentasikan ide atau menyambut rekan di forum",
+              "Merasa cepat bosan jika berada terlalu lama dalam lingkungan sunyi tanpa interaksi luar",
+              "Menyambut panggilan telepon atau sapaan spontan sebagai selingan energi yang menyenangkan"
+            ],
+            "right": [
+              "Menjaga pembawaan kalem dan tidak terburu-buru meski berada di tengah suasana yang riuh",
+              "Menilai interupsi mendadak seperti telepon atau ajakan bicara tiba-tiba dapat memecah konsentrasi",
+              "Mampu bekerja stabil berjam-jam tanpa dorongan atau validasi emosional dari orang sekitar"
+            ]
+          },
+          "citations": [
+            "02-mbti-manual-ed3.md#L4967-L4989",
+            "02-mbti-manual-ed3.md#L7057-L7058",
+            "01-gifts-differing.md#L689-L695",
+            "11-open-datasets-notes.md#L62-L66"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SN",
+      "leftPole": {
+        "code": "S",
+        "label": "Penginderaan (Sensing)"
+      },
+      "rightPole": {
+        "code": "N",
+        "label": "Intuisi (Intuition)"
+      },
+      "facets": [
+        {
+          "id": "SN_F1",
+          "leftLabel": "Konkret Inderawi (Concrete)",
+          "rightLabel": "Abstrak Pola (Abstract)",
+          "operationalContrast": "Cenderung memercayai informasi yang tertangkap langsung oleh pancaindra, kronologi kejadian, serta fakta literal siapa-apa-kapan (Concrete) dibanding mencari makna tersirat, keterkaitan simbolik, dan pertanyaan mengapa di balik peristiwa (Abstract).",
+          "behavioralIndicators": {
+            "left": [
+              "Menjelaskan suatu kejadian secara runtut berdasarkan apa yang benar-benar terlihat dan terdengar",
+              "Menanyakan rincian faktual seperti waktu, angka, dan lokasi pasti sebelum menarik simpulan",
+              "Menganggap pernyataan yang disampaikan secara lugas lebih tepercaya daripada kiasan atau makna tersirat"
+            ],
+            "right": [
+              "Menangkap benang merah atau pola tersembunyi yang menghubungkan beberapa peristiwa terpisah",
+              "Lebih tertarik menggali alasan mendasar dan implikasi suatu peristiwa daripada kronologi permukaannya",
+              "Sering membaca pesan tersirat di balik kalimat dan menyukai metafora untuk menjelaskan gagasan"
+            ]
+          },
+          "citations": [
+            "02-mbti-manual-ed3.md#L763",
+            "02-mbti-manual-ed3.md#L4994-L5029",
+            "01-gifts-differing.md#L186-L188",
+            "01-gifts-differing.md#L710-L728",
+            "11-open-datasets-notes.md#L75-L77"
+          ]
+        },
+        {
+          "id": "SN_F2",
+          "leftLabel": "Realistis Masa Kini (Realistic)",
+          "rightLabel": "Imajinatif Kemungkinan (Imaginative)",
+          "operationalContrast": "Cenderung memusatkan perhatian pada kenyataan saat ini, kondisi aktual, dan hal yang langsung dapat diwujudkan (Realistic) dibanding membayangkan kemungkinan masa depan, skenario hipotetis, dan potensi yang belum terjadi (Imaginative).",
+          "behavioralIndicators": {
+            "left": [
+              "Mempertimbangkan keterbatasan sumber daya dan kondisi nyata hari ini sebelum menyetujui suatu rencana",
+              "Menikmati aktivitas yang memberi hasil nyata dan dapat langsung dirasakan manfaatnya sekarang",
+              "Lebih mudah memahami contoh kasus nyata daripada perumpamaan masa depan yang spekulatif"
+            ],
+            "right": [
+              "Secara refleks membayangkan bagaimana situasi dapat berkembang menjadi bentuk baru di masa depan",
+              "Antusias mengeksplorasi peluang yang belum pernah dicoba meski wujud akhirnya belum sepenuhnya pasti",
+              "Rela menunda kenyamanan atau hasil instan demi mengejar visi jangka panjang yang menginspirasi"
+            ]
+          },
+          "citations": [
+            "02-mbti-manual-ed3.md#L4994-L5008",
+            "02-mbti-manual-ed3.md#L7066-L7067",
+            "01-gifts-differing.md#L706-L716",
+            "01-gifts-differing.md#L750-L752",
+            "11-open-datasets-notes.md#L74-L78"
+          ]
+        },
+        {
+          "id": "SN_F3",
+          "leftLabel": "Praktis Empiris (Practical)",
+          "rightLabel": "Konseptual Teoretis (Conceptual)",
+          "operationalContrast": "Cenderung mempelajari dan menilai gagasan lewat bukti empiris, kegunaan praktis, dan pembiasaan langsung (Practical) dibanding menyusun model teoretis, prinsip umum, dan kerangka konseptual (Conceptual).",
+          "behavioralIndicators": {
+            "left": [
+              "Memilih panduan langkah kerja yang langsung bisa diterapkan daripada bahasan teori yang panjang",
+              "Menguji keabsahan gagasan dengan memeriksa catatan data atau hasil praktik lapangan yang sudah terbukti",
+              "Merasa puas saat mampu memperbaiki atau membuat sesuatu berfungsi secara nyata di dunia fisik"
+            ],
+            "right": [
+              "Menikmati merancang kerangka teori atau arsitektur konsep sebelum memikirkan detail teknis pelaksanaannya",
+              "Lebih cepat menangkap pelajaran bila memahami prinsip besarnya terlebih dahulu daripada menghafal contoh satu per satu",
+              "Tertarik berdiskusi tentang hipotesis ilmiah, filosofis, atau konsep abstrak meski belum punya aplikasi segera"
+            ]
+          },
+          "citations": [
+            "02-mbti-manual-ed3.md#L4994-L5031",
+            "01-gifts-differing.md#L728-L744",
+            "11-open-datasets-notes.md#L79-L82",
+            "11-open-datasets-notes.md#L121"
+          ]
+        },
+        {
+          "id": "SN_F4",
+          "leftLabel": "Teruji Tradisional (Traditional)",
+          "rightLabel": "Inovatif Orisinal (Original)",
+          "operationalContrast": "Cenderung memelihara metode mapan, pengalaman masa lalu yang teruji, dan penyempurnaan bertahap (Traditional) dibanding mencari terobosan baru, cara kerja tidak biasa, dan rancangan orisinal (Original).",
+          "behavioralIndicators": {
+            "left": [
+              "Mengandalkan prosedur standar yang sudah terbukti andal ketika menangani persoalan kerja yang familier",
+              "Menyempurnakan sistem yang ada dengan memoles bagian yang kurang efisien tanpa merombak keseluruhannya",
+              "Menghargai kebiasaan, aturan kerja, dan pelajaran dari pengalaman historis sebelum mengganti arah"
+            ],
+            "right": [
+              "Cepat merasa jenuh terhadap tugas berulang dan terdorong merancang pendekatan alternatif yang segar",
+              "Menghasilkan ide orisinal lewat lompatan wawasan pribadi meski berbeda dari cara yang lazim dipakai orang lain",
+              "Lebih bersemangat mempelajari keterampilan baru atau merintis proyek awal daripada memelihara rutinitas"
+            ]
+          },
+          "citations": [
+            "02-mbti-manual-ed3.md#L5002-L5027",
+            "02-mbti-manual-ed3.md#L7066-L7067",
+            "01-gifts-differing.md#L714-L716",
+            "01-gifts-differing.md#L750-L752",
+            "11-open-datasets-notes.md#L84"
+          ]
+        },
+        {
+          "id": "SN_F5",
+          "leftLabel": "Teliti Detail Bertahap (Detail-Oriented)",
+          "rightLabel": "Gambaran Besar Lompatan (Big-Picture)",
+          "operationalContrast": "Cenderung memproses informasi secara teliti, langkah demi langkah, dan menjaga akurasi detail spesifik (Detail-Oriented) dibanding langsung menangkap gambaran besar dan melompat ke sintesis menyeluruh (Big-Picture).",
+          "behavioralIndicators": {
+            "left": [
+              "Membaca instruksi, angka, atau dokumen secara cermat dari awal hingga akhir agar tidak ada detail yang terlewat",
+              "Membangun kesimpulan secara bertahap dengan memastikan setiap data pendukung sudah terverifikasi",
+              "Merasa kurang nyaman ketika orang lain menyampaikan ringkasan singkat tanpa menyertakan rincian konkret"
+            ],
+            "right": [
+              "Langsung memetakan arah keseluruhan dan keterkaitan antarkomponen sebelum menelusuri detail teknis",
+              "Menangkap inti persoalan secara cepat melalui sintesis intuitif meski terkadang melewatkan rincian kecil",
+              "Cenderung tidak sabar apabila diskusi terlalu lama berkutat pada rincian teknis yang dianggap sepele"
+            ]
+          },
+          "citations": [
+            "02-mbti-manual-ed3.md#L7066-L7067",
+            "01-gifts-differing.md#L714",
+            "01-gifts-differing.md#L728-L730",
+            "11-open-datasets-notes.md#L83"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "TF",
+      "leftPole": {
+        "code": "T",
+        "label": "Berpikir (Thinking)"
+      },
+      "rightPole": {
+        "code": "F",
+        "label": "Perasaan (Feeling)"
+      },
+      "facets": [
+        {
+          "id": "TF_F1",
+          "leftLabel": "Logis Analitis (Logical)",
+          "rightLabel": "Empatis Relasional (Empathetic)",
+          "operationalContrast": "Cenderung menimbang keputusan secara impersonal menggunakan analisis sebab-akibat dan konsistensi logika benar-salah (Logical) dibanding menimbang nilai personal, empati, dan dampak emosional bagi orang-orang yang terlibat (Empathetic).",
+          "behavioralIndicators": {
+            "left": [
+              "Menguraikan pro dan kontra suatu pilihan secara rasional dengan memisahkan argumen dari sentimen pribadi",
+              "Menguji apakah suatu kesimpulan konsisten secara logis sebelum menerimanya sebagai dasar keputusan",
+              "Menggunakan kriteria objektif benar-atau-salah saat mengevaluasi kelayakan gagasan"
+            ],
+            "right": [
+              "Membayangkan bagaimana keputusan akan memengaruhi perasaan, martabat, dan kesejahteraan pihak terkait",
+              "Memasukkan nilai-nilai personal dan kepedulian antarmanusia sebagai pertimbangan utama saat memilih jalan keluar",
+              "Peka menangkap suasana batin orang lain sehingga berusaha memastikan tidak ada pihak yang terabaikan"
+            ]
+          },
+          "citations": [
+            "02-mbti-manual-ed3.md#L765",
+            "02-mbti-manual-ed3.md#L5035-L5058",
+            "02-mbti-manual-ed3.md#L7715",
+            "01-gifts-differing.md#L198-L204",
+            "11-open-datasets-notes.md#L91-L98"
+          ]
+        },
+        {
+          "id": "TF_F2",
+          "leftLabel": "Keadilan Prinsip (Reasonable)",
+          "rightLabel": "Welas Asih Kontekstual (Compassionate)",
+          "operationalContrast": "Cenderung menerapkan aturan, keadilan prosedural, dan standar yang berlaku secara konsisten bagi semua orang (Reasonable) dibanding mengutamakan welas asih, kelonggaran kontekstual, dan kebutuhan khusus tiap individu (Compassionate).",
+          "behavioralIndicators": {
+            "left": [
+              "Memastikan kebijakan atau sanksi diterapkan setara kepada siapa pun sesuai standar yang telah disepakati",
+              "Menilai keadilan dari kejujuran prinsip dan konsistensi aturan, bukan dari kedekatan hubungan",
+              "Berani mengambil keputusan sulit yang tidak populer selama secara prinsip dinilai paling tepat"
+            ],
+            "right": [
+              "Mempertimbangkan latar belakang dan kondisi personal seseorang sebelum menetapkan penilaian atau konsekuensi",
+              "Lebih terdorong mencari jalan yang meringankan beban manusia daripada berpegang kaku pada prosedur",
+              "Menempatkan rasa kemanusiaan dan kasih sayang sebagai kompas moral dalam menilai suatu tindakan"
+            ]
+          },
+          "citations": [
+            "02-mbti-manual-ed3.md#L7069-L7070",
+            "02-mbti-manual-ed3.md#L7715",
+            "01-gifts-differing.md#L760-L766",
+            "11-open-datasets-notes.md#L92"
+          ]
+        },
+        {
+          "id": "TF_F3",
+          "leftLabel": "Kritis Skeptis (Questioning)",
+          "rightLabel": "Akomodatif Harmoni (Accommodating)",
+          "operationalContrast": "Cenderung menguji asumsi secara kritis dan mendahulukan kejelasan argumen meski memicu perdebatan (Questioning) dibanding mengupayakan keselarasan kelompok, titik temu, dan sikap saling mendukung (Accommodating).",
+          "behavioralIndicators": {
+            "left": [
+              "Secara otomatis mencari celah logika atau potensi kelemahan dalam proposal sebelum menyetujuinya",
+              "Tetap tenang dan produktif bekerja meski berada di tengah perbedaan pendapat yang tajam",
+              "Mengutamakan kejelasan posisi dan ketepatan analisis di atas kesepakatan semu"
+            ],
+            "right": [
+              "Berusaha meredakan ketegangan konflik dan menemukan kesamaan nilai agar kerja sama tim tetap utuh",
+              "Cenderung menghargai sisi baik pendapat orang lain lebih dulu sebelum mengajukan keberatan",
+              "Merasa kinerja dan fokus terganggu apabila suasana kerja dipenuhi perselisihan antarpersonal"
+            ]
+          },
+          "citations": [
+            "02-mbti-manual-ed3.md#L5035-L5056",
+            "02-mbti-manual-ed3.md#L7069-L7070",
+            "01-gifts-differing.md#L780-L782",
+            "11-open-datasets-notes.md#L97-L101"
+          ]
+        },
+        {
+          "id": "TF_F4",
+          "leftLabel": "Terus Terang Tegas (Tough)",
+          "rightLabel": "Taktis Lembut (Tender)",
+          "operationalContrast": "Cenderung menyampaikan kritik dan kebenaran secara langsung, ringkas, serta tahan menghadapi gesekan argumen (Tough) dibanding menjaga ketaktisan bahasa, kehalusan penyampaian, dan kepekaan terhadap luka perasaan (Tender).",
+          "behavioralIndicators": {
+            "left": [
+              "Menyampaikan koreksi secara lugas dan berorientasi bisnis agar perbaikan bisa segera dilakukan",
+              "Tidak mudah tersinggung saat gagasan pribadinya dikritik keras selama kritik tersebut berbasis argumen",
+              "Memilih mengatakan kebenaran apa adanya ketika harus memilih antara kejujuran langsung dan basa-basi"
+            ],
+            "right": [
+              "Memilih kata dengan hati-hati dan mengawali masukan dengan apresiasi agar tidak melukai perasaan lawan bicara",
+              "Berusaha menghindari keharusan menyampaikan kabar atau evaluasi yang tidak menyenangkan secara blak-blakan",
+              "Lebih mudah merasa terpengaruh oleh nada bicara yang keras atau konflik interpersonal yang dingin"
+            ]
+          },
+          "citations": [
+            "02-mbti-manual-ed3.md#L5039",
+            "02-mbti-manual-ed3.md#L7069-L7070",
+            "01-gifts-differing.md#L780-L782",
+            "11-open-datasets-notes.md#L99"
+          ]
+        },
+        {
+          "id": "TF_F5",
+          "leftLabel": "Orientasi Tugas & Sistem (Task-Detached)",
+          "rightLabel": "Orientasi Manusia & Nilai (People-Warm)",
+          "operationalContrast": "Cenderung memusatkan perhatian pada mekanisme objek, efisiensi sistem, dan isi pikiran dalam interaksi (Task-Detached) dibanding berfokus pada relasi manusia, kehangatan personal, dan ekspresi emosi (People-Warm).",
+          "behavioralIndicators": {
+            "left": [
+              "Lebih mudah terhubung dengan orang lain lewat pertukaran ide, analisis teknis, atau pemecahan masalah bersama",
+              "Merasa canggung saat harus menenangkan luapan emosi yang intens tanpa adanya solusi teknis yang jelas",
+              "Menilai keberhasilan interaksi dari tercapainya kejelasan tujuan daripada sekadar suasana yang akrab"
+            ],
+            "right": [
+              "Memprioritaskan penguatan hubungan dan dukungan emosional sebelum masuk ke persoalan teknis",
+              "Menganggap ekspresi emosi sebagai bagian alami yang memperkaya kedekatan antarmanusia",
+              "Merasa paling termotivasi ketika pekerjaan secara langsung membantu dan memberi kehangatan bagi orang lain"
+            ]
+          },
+          "citations": [
+            "02-mbti-manual-ed3.md#L5035-L5059",
+            "02-mbti-manual-ed3.md#L7069-L7070",
+            "01-gifts-differing.md#L760-L780",
+            "11-open-datasets-notes.md#L90-L94"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "leftPole": {
+        "code": "J",
+        "label": "Penilaian (Judging)"
+      },
+      "rightPole": {
+        "code": "P",
+        "label": "Persepsi (Perceiving)"
+      },
+      "facets": [
+        {
+          "id": "JP_F1",
+          "leftLabel": "Sistematis Teratur (Systematic)",
+          "rightLabel": "Kasual Cair (Casual)",
+          "operationalContrast": "Cenderung membangun sistem kerja yang terstruktur, merapikan barang atau alur, dan menjaga keteraturan lingkungan (Systematic) dibanding bekerja dengan gaya kasual, cair, dan tidak terikat kerapian formal (Casual).",
+          "behavioralIndicators": {
+            "left": [
+              "Menyusun folder, catatan, atau perlengkapan kerja secara terklasifikasi agar mudah ditemukan kembali",
+              "Menetapkan metode kerja yang konsisten untuk menangani tugas berulang sehingga hasilnya stabil",
+              "Merasa pikiran lebih jernih ketika ruang fisik maupun daftar tugas tertata rapi"
+            ],
+            "right": [
+              "Tetap nyaman bekerja di lingkungan yang agak berantakan selama tahu letak barang yang sedang dibutuhkan",
+              "Menyesuaikan cara kerja secara organik mengikuti kebutuhan situasi saat itu alih-alih satu sistem baku",
+              "Merasakan aturan prosedur yang terlalu kaku justru menghambat keluwesan dalam bekerja"
+            ]
+          },
+          "citations": [
+            "02-mbti-manual-ed3.md#L5083-L5088",
+            "02-mbti-manual-ed3.md#L7713",
+            "01-gifts-differing.md#L802-L804",
+            "11-open-datasets-notes.md#L110-L114"
+          ]
+        },
+        {
+          "id": "JP_F2",
+          "leftLabel": "Terencana Jauh Hari (Planful)",
+          "rightLabel": "Terbuka Spontan (Open-Ended)",
+          "operationalContrast": "Cenderung mempersiapkan agenda dan target jauh sebelum pelaksanaan serta mengikuti rencana tersebut (Planful) dibanding membiarkan rencana tetap lentur agar mudah berimprovisasi saat situasi berubah (Open-Ended).",
+          "behavioralIndicators": {
+            "left": [
+              "Membuat daftar agenda, perkiraan waktu, dan skenario cadangan sebelum perjalanan atau proyek dimulai",
+              "Berusaha menjalankan rencana yang sudah disusun dan merasa terganggu jika jadwal berubah mendadak",
+              "Merasa lebih aman ketika tahapan pekerjaan dari awal sampai selesai sudah terpetakan jelas"
+            ],
+            "right": [
+              "Menyukai rencana garis besar yang masih memberi ruang luas untuk berimprovisasi di lapangan",
+              "Cepat beradaptasi dan justru bersemangat ketika situasi memaksa perubahan arah di tengah jalan",
+              "Memutuskan langkah lanjutan sambil berjalan setelah melihat perkembangan situasi terkini"
+            ]
+          },
+          "citations": [
+            "02-mbti-manual-ed3.md#L5081-L5094",
+            "02-mbti-manual-ed3.md#L7076-L7077",
+            "01-gifts-differing.md#L806-L822",
+            "11-open-datasets-notes.md#L107-L111"
+          ]
+        },
+        {
+          "id": "JP_F3",
+          "leftLabel": "Berjadwal Tegas (Scheduled)",
+          "rightLabel": "Eksploratif Mengalir (Spontaneous)",
+          "operationalContrast": "Cenderung mengunci komitmen waktu, menghargai rutinitas terprediksi, dan menuntaskan satu agenda sebelum beralih (Scheduled) dibanding menjaga opsi tetap terbuka, mengikuti rasa ingin tahu, dan bergerak spontan (Spontaneous).",
+          "behavioralIndicators": {
+            "left": [
+              "Menjaga keteraturan waktu kegiatan harian dengan blok jadwal yang jelas antara kerja dan istirahat",
+              "Lebih suka menyepakati komitmen sejak awal agar tidak menggantung di kalender",
+              "Tidak suka menyela pekerjaan yang sedang berjalan hanya demi mengejar topik baru yang mendadak muncul"
+            ],
+            "right": [
+              "Menahan diri untuk tidak mengunci komitmen terlalu cepat agar peluang yang lebih menarik tidak terlewat",
+              "Mengikuti rasa ingin tahu dengan menyelami informasi atau pengalaman baru yang muncul secara spontan",
+              "Sering mengerjakan beberapa hal menarik sekaligus dan berpindah antaraktivitas sesuai momentum"
+            ]
+          },
+          "citations": [
+            "02-mbti-manual-ed3.md#L5081-L5094",
+            "02-mbti-manual-ed3.md#L7076-L7077",
+            "01-gifts-differing.md#L786-L792",
+            "01-gifts-differing.md#L820-L830",
+            "11-open-datasets-notes.md#L109-L115"
+          ]
+        },
+        {
+          "id": "JP_F4",
+          "leftLabel": "Mulai Lebih Awal (Early Starting)",
+          "rightLabel": "Terpicu Tenggat (Pressure-Prompted)",
+          "operationalContrast": "Cenderung memulai pekerjaan segera setelah memahami poin inti dengan usaha bertahap hingga selesai (Early Starting) dibanding menunda eksekusi sambil mengumpulkan konteks lebih luas dan baru melaju kencang menjelang tenggat (Pressure-Prompted).",
+          "behavioralIndicators": {
+            "left": [
+              "Langsung mencicil tugas begitu informasi dasar tersedia agar tidak menumpuk di akhir waktu",
+              "Mempertahankan ritme kerja yang stabil dan terukur dari hari ke hari menuju tenggat",
+              "Merasa lega dan puas apabila pekerjaan tuntas lebih awal sebelum batas waktu pengumpulan"
+            ],
+            "right": [
+              "Menghimpun sebanyak mungkin informasi latar terlebih dahulu sebelum mulai menulis atau mengeksekusi",
+              "Bekerja dalam lonjakan energi intens dan fokus tajam saat batas waktu sudah dekat",
+              "Cenderung menunda tugas yang dirasa kurang mendesak atau kurang menarik demi hal lain di saat itu"
+            ]
+          },
+          "citations": [
+            "02-mbti-manual-ed3.md#L7076-L7077",
+            "01-gifts-differing.md#L808",
+            "11-open-datasets-notes.md#L108-L113"
+          ]
+        },
+        {
+          "id": "JP_F5",
+          "leftLabel": "Dorongan Penutupan (Closure-Seeking)",
+          "rightLabel": "Penundaan Eksploratif (Emergent)",
+          "operationalContrast": "Cenderung merasa nyaman setelah suatu persoalan diputuskan tuntas dan dianggap selesai (Closure-Seeking) dibanding menunda keputusan final selama informasi baru masih mungkin muncul dan membiarkan solusi mengkristal alami (Emergent).",
+          "behavioralIndicators": {
+            "left": [
+              "Berusaha segera menuntaskan perdebatan agar tim punya pegangan keputusan yang pasti dan bisa dieksekusi",
+              "Merasa kurang nyaman ketika banyak persoalan atau rencana dibiarkan menggantung tanpa kepastian",
+              "Menilai keputusan yang jelas dan dapat dijalankan sekarang lebih berguna daripada terus menunggu kesempurnaan"
+            ],
+            "right": [
+              "Merasa keputusan yang diambil terlalu dini berisiko menutup informasi penting yang belum terlihat",
+              "Tetap terbuka untuk meninjau ulang kesimpulan lama ketika muncul sudut pandang atau bukti baru",
+              "Membiarkan pemahaman terhadap situasi matang secara alami hingga arah terbaik tampak dengan sendirinya"
+            ]
+          },
+          "citations": [
+            "02-mbti-manual-ed3.md#L759",
+            "02-mbti-manual-ed3.md#L767",
+            "02-mbti-manual-ed3.md#L5081-L5094",
+            "02-mbti-manual-ed3.md#L7076-L7077",
+            "01-gifts-differing.md#L274-L281",
+            "01-gifts-differing.md#L788-L793"
+          ]
+        }
+      ]
+    }
+  ]
+}

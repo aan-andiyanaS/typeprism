@@ -1,0 +1,1469 @@
+{
+  "schemaVersion": 1,
+  "temperaments4": [
+    {
+      "code": "SJ",
+      "name": "Guardian",
+      "keirseyAxis": "Concrete Cooperators (komunikasi konkret/referensial dengan penggunaan alat secara kooperatif dan selaras aturan)",
+      "intelligenceType": "Kecerdasan Logistik (Logistical Intelligence)",
+      "locusOfReference": "Heteronom (berorientasi pada standar sosial, tradisi, dan tanggung jawab kolektif)",
+      "mbtiTypes": [
+        "ESTJ",
+        "ISTJ",
+        "ESFJ",
+        "ISFJ"
+      ],
+      "roleVariants": [
+        {
+          "category": "Administrator",
+          "mbtiType": "ESTJ",
+          "roleName": "Supervisor",
+          "focus": "Penegakan prosedur, koordinasi operasional, dan ketertiban rantai komando"
+        },
+        {
+          "category": "Administrator",
+          "mbtiType": "ISTJ",
+          "roleName": "Inspector",
+          "focus": "Verifikasi kepatuhan, akurasi catatan, dan pemeriksaan mutu berkala"
+        },
+        {
+          "category": "Conservator",
+          "mbtiType": "ESFJ",
+          "roleName": "Provider",
+          "focus": "Penyediaan kebutuhan praktis komunitas dan pemeliharaan tradisi sosial"
+        },
+        {
+          "category": "Conservator",
+          "mbtiType": "ISFJ",
+          "roleName": "Protector",
+          "focus": "Penjagaan keamanan, perawatan personal, dan pelestarian aset atau prosedur"
+        }
+      ],
+      "characteristics": [
+        "Menggunakan bahasa konkret dan faktual serta memilih kerja sama yang patuh pada norma, hukum, dan prosedur baku.",
+        "Menjadikan logistik—pengadaan, distribusi, pemeliharaan, dan pengamanan sumber daya materiil—sebagai fokus utama.",
+        "Menjaga stabilitas kelompok melalui penjadwalan teratur (Schedulers), kesetiaan pada institusi, dan etos kerja yang mendahulukan kewajiban sebelum kesenangan.",
+        "Mendominasi profesi penopang struktur sosial dan pendidikan formal (sekitar 38% populasi AS dan ~60% guru sekolah publik dalam rujukan Kroeger)."
+      ],
+      "strengths": [
+        "Keandalan tinggi dalam mengeksekusi tugas rutin, administrasi, audit, dan pengawasan mutu tanpa mengabaikan detail.",
+        "Ketangguhan stoik dan kesiapsiagaan menghadapi risiko atau kelangkaan sumber daya sebelum krisis terjadi.",
+        "Kemampuan menstabilkan organisasi melalui standar operasional yang jelas, keadilan prosedural, dan rasa tanggung jawab kolektif."
+      ],
+      "challengeAreas": [
+        "Kecenderungan pesimistis berbasis antisipasi risiko ('Murphy's Law') yang memicu kekhawatiran berlebihan.",
+        "Rentan mengalami burnout kronis karena merasa harus memikul seluruh beban sendirian ('Jika bukan saya yang mengerjakan, siapa lagi?').",
+        "Terjebak pada inersia birokrasi ('Hukum Parkinson'), kaku terhadap perubahan mendadak, dan kurang memberi apresiasi kecuali pada pekerja yang paling rajin.",
+        "Berisiko menjalankan 'Pygmalion Project'—mendorong bawahan, pasangan, atau anak agar patuh pada standar konvensional milik sendiri."
+      ],
+      "workNeeds": [
+        "Struktur organisasi, ekspektasi peran, wewenang, dan tanggung jawab yang dirumuskan secara eksplisit dan konsisten.",
+        "Kepastian jadwal, aturan main yang adil, serta jaminan keamanan kerja dan penghargaan atas loyalitas jangka panjang.",
+        "Lingkungan kolaboratif yang menghargai keandalan prosedural dan menyediakan mitra strategis/katalisator saat inovasi diperlukan."
+      ],
+      "citations": [
+        "06-keirsey-temperaments.md#L52-L58",
+        "06-keirsey-temperaments.md#L87-L94",
+        "06-keirsey-temperaments.md#L175",
+        "06-keirsey-temperaments.md#L187",
+        "06-keirsey-temperaments.md#L193",
+        "07-kroeger-type-talk.md#L108",
+        "07-kroeger-type-talk.md#L127",
+        "02-mbti-manual-ed3.md#L117",
+        "02-mbti-manual-ed3.md#L121"
+      ]
+    },
+    {
+      "code": "SP",
+      "name": "Artisan",
+      "keirseyAxis": "Concrete Utilitarians (komunikasi konkret/referensial dengan penggunaan alat secara utilitarian dan fungsional)",
+      "intelligenceType": "Kecerdasan Taktis (Tactical Intelligence)",
+      "locusOfReference": "Heteronom (responsif terhadap dampak langsung di lingkungan nyata dan situasi saat ini)",
+      "mbtiTypes": [
+        "ESTP",
+        "ISTP",
+        "ESFP",
+        "ISFP"
+      ],
+      "roleVariants": [
+        {
+          "category": "Operator",
+          "mbtiType": "ESTP",
+          "roleName": "Promoter",
+          "focus": "Persuasi taktis, negosiasi cepat, dan pemanfaatan peluang spontan"
+        },
+        {
+          "category": "Operator",
+          "mbtiType": "ISTP",
+          "roleName": "Crafter",
+          "focus": "Penguasaan instrumen, mekanika, dan eksekusi teknis presisi"
+        },
+        {
+          "category": "Entertainer",
+          "mbtiType": "ESFP",
+          "roleName": "Performer",
+          "focus": "Demonstrasi energik, hiburan langsung, dan pelibatan audiens"
+        },
+        {
+          "category": "Entertainer",
+          "mbtiType": "ISFP",
+          "roleName": "Composer",
+          "focus": "Sintesis estetika, ekspresi sensorik, dan kehalusan karya artistik"
+        }
+      ],
+      "characteristics": [
+        "Berfokus pada realitas 'di sini dan saat ini' (here and now) dengan orientasi aksi cepat, fleksibilitas tinggi, dan penolakan terhadap birokrasi kaku.",
+        "Mengejar keunggulan penguasaan teknik dan peralatan hingga mencapai tingkat presisi tinggi (virtuosity).",
+        "Mengambil keputusan secara pragmatis dan adaptif di tengah perubahan situasi lapangan (Probers), memandang tenggat sebagai pemicu aksi.",
+        "Cenderung belajar paling optimal melalui praktik langsung dan pengalaman inderawi dibanding teori abstrak berkepanjangan."
+      ],
+      "strengths": [
+        "Ketangkasan luar biasa dalam menangani krisis lapangan, negosiasi berisiko tinggi, dan pemecahan masalah mendesak (troubleshooter).",
+        "Adaptabilitas, keberanian mengambil tindakan nyata, dan ketepatan eksekusi teknis maupun artistik.",
+        "Kemampuan menjaga semangat kerja dan menikmati proses eksekusi langsung tanpa terjebak over-analisis."
+      ],
+      "challengeAreas": [
+        "Cepat bosan dan kehilangan motivasi dalam organisasi yang terlalu stabil, penuh rutinitas berulang, atau minim tantangan baru.",
+        "Impulsivitas dalam mengambil keputusan serta kecenderungan menghindari administrasi tertulis dan tindak lanjut jangka panjang.",
+        "Kurang andal pada komitmen jangka panjang atau perencanaan finansial rutin tanpa sistem pendampingan.",
+        "Sering kurang terakomodasi dalam sistem pendidikan konvensional yang sangat menekankan teori abstrak dibanding praktik."
+      ],
+      "workNeeds": [
+        "Kebebasan operasional untuk bereksperimen, variasi tugas yang dinamis, dan otonomi dari aturan birokratis yang mengekang.",
+        "Umpan balik hasil yang cepat, nyata, dan teramati secara langsung dari tindakan atau karya yang dihasilkan.",
+        "Dukungan sistemik atau rekan kerja yang metodis (misalnya Guardian) untuk mengelola dokumentasi, regulasi, dan tindak lanjut administratif."
+      ],
+      "citations": [
+        "06-keirsey-temperaments.md#L52-L58",
+        "06-keirsey-temperaments.md#L76-L85",
+        "06-keirsey-temperaments.md#L174",
+        "06-keirsey-temperaments.md#L186",
+        "06-keirsey-temperaments.md#L192",
+        "07-kroeger-type-talk.md#L109",
+        "07-kroeger-type-talk.md#L122",
+        "07-kroeger-type-talk.md#L128"
+      ]
+    },
+    {
+      "code": "NF",
+      "name": "Idealist",
+      "keirseyAxis": "Abstract Cooperators (komunikasi abstrak/metaforis dengan penggunaan alat secara kooperatif dan harmonis)",
+      "intelligenceType": "Kecerdasan Diplomatik (Diplomatic Intelligence)",
+      "locusOfReference": "Autonom (berpedoman pada keaslian batin, pencarian identitas, dan integritas nilai personal)",
+      "mbtiTypes": [
+        "ENFJ",
+        "INFJ",
+        "ENFP",
+        "INFP"
+      ],
+      "roleVariants": [
+        {
+          "category": "Mentor",
+          "mbtiType": "ENFJ",
+          "roleName": "Teacher",
+          "focus": "Menggerakkan dan memfasilitasi pertumbuhan potensi manusia secara kolektif"
+        },
+        {
+          "category": "Mentor",
+          "mbtiType": "INFJ",
+          "roleName": "Counselor",
+          "focus": "Pendampingan batin mendalam dan membaca motif serta kebutuhan tersembunyi"
+        },
+        {
+          "category": "Advocate",
+          "mbtiType": "ENFP",
+          "roleName": "Champion",
+          "focus": "Mengadvokasi gagasan kemanusiaan dan membangkitkan antusiasme perubahan"
+        },
+        {
+          "category": "Advocate",
+          "mbtiType": "INFP",
+          "roleName": "Healer",
+          "focus": "Pemulihan keutuhan nilai, empati mendalam, dan mediasi konflik batin"
+        }
+      ],
+      "characteristics": [
+        "Menggunakan bahasa abstrak, interpretatif, dan metaforis untuk mengeksplorasi makna, kemungkinan masa depan, serta pengembangan potensi manusia.",
+        "Menjadikan keharmonisan relasi, konsensus, empati, dan otentisitas sebagai poros pengambilan keputusan.",
+        "Memiliki kepekaan tinggi terhadap moral, semangat tim (morale), dan dinamika psikologis di balik perilaku orang lain.",
+        "Merupakan kelompok minoritas (~12% populasi AS dalam rujukan Kroeger) yang sangat terwakili di bidang konseling, humaniora, dan layanan pengembangan manusia."
+      ],
+      "strengths": [
+        "Kecakapan diplomatik dalam memediasi konflik, menyatukan pihak yang terpecah, dan membangun rasa memiliki dalam tim.",
+        "Kemampuan melihat bakat tersembunyi orang lain serta bertindak sebagai katalisator pertumbuhan pribadi maupun budaya organisasi.",
+        "Komitmen moral yang kuat, kreativitas naratif, dan ketulusan dalam melayani kepentingan kemanusiaan."
+      ],
+      "challengeAreas": [
+        "Kelelahan emosional (burnout) akibat keterlibatan perasaan yang berlebihan (over-involved) dan dorongan terus-menerus menyenangkan semua orang.",
+        "Sangat sensitif terhadap kritik negatif, penolakan personal, dan konflik interpersonal yang terbuka.",
+        "Kecenderungan mengidealisasi situasi atau orang lain secara berlebihan serta cepat bosan pada detail mekanis rutin.",
+        "Risiko merasa terasing atau terjebak dalam pemikiran hitam-putih ketika nilai internalnya terbentur realitas pragmatis."
+      ],
+      "workNeeds": [
+        "Pekerjaan yang selaras dengan nilai moral pribadi dan memberi dampak nyata bagi kesejahteraan atau perkembangan manusia.",
+        "Lingkungan kerja yang kooperatif, suportif, menghargai pengakuan personal (recognition), dan minim konflik destruktif.",
+        "Otonomi bermakna beserta jeda waktu pemulihan (renewal time) yang terjadwal untuk menjaga batas emosional."
+      ],
+      "citations": [
+        "06-keirsey-temperaments.md#L52-L58",
+        "06-keirsey-temperaments.md#L96-L106",
+        "06-keirsey-temperaments.md#L176",
+        "06-keirsey-temperaments.md#L188",
+        "06-keirsey-temperaments.md#L194-L198",
+        "07-kroeger-type-talk.md#L110",
+        "01-gifts-differing.md#L100",
+        "01-gifts-differing.md#L118"
+      ]
+    },
+    {
+      "code": "NT",
+      "name": "Rational",
+      "keirseyAxis": "Abstract Utilitarians (komunikasi abstrak/konseptual dengan penggunaan alat secara utilitarian dan efisien)",
+      "intelligenceType": "Kecerdasan Strategis (Strategic Intelligence)",
+      "locusOfReference": "Autonom (berpedoman pada penalaran mandiri, ketepatan konseptual, dan kompetensi internal)",
+      "mbtiTypes": [
+        "ENTJ",
+        "INTJ",
+        "ENTP",
+        "INTP"
+      ],
+      "roleVariants": [
+        {
+          "category": "Coordinator",
+          "mbtiType": "ENTJ",
+          "roleName": "Fieldmarshal",
+          "focus": "Pengorganisasian sistem skala besar untuk mengatasi ketidakteraturan (disorder)"
+        },
+        {
+          "category": "Coordinator",
+          "mbtiType": "INTJ",
+          "roleName": "Mastermind",
+          "focus": "Perencanaan kontinjensi jangka panjang dan manajemen implikasi sistem (entailment)"
+        },
+        {
+          "category": "Engineer",
+          "mbtiType": "ENTP",
+          "roleName": "Inventor",
+          "focus": "Perancangan prototipe inovatif untuk memperbaiki ketidakefisienan struktural"
+        },
+        {
+          "category": "Engineer",
+          "mbtiType": "INTP",
+          "roleName": "Architect",
+          "focus": "Pemodelan prinsip teoretis dan arsitektur sistem dasar"
+        }
+      ],
+      "characteristics": [
+        "Berfokus pada analisis logis, penalaran deduktif, ketepatan definisi, dan peningkatan efisiensi pada sistem mekanik, organik, maupun sosial.",
+        "Bersikap pragmatis terhadap metode dan skeptis terhadap otoritas atau tradisi yang tidak terbukti fungsional secara rasional.",
+        "Menghargai penguasaan pengetahuan, otonomi intelektual, dan pencapaian standar kompetensi tinggi.",
+        "Merupakan kelompok minoritas (~12% populasi AS dalam rujukan Kroeger) yang mendominasi riset ilmiah dan perancangan sistem kompleks."
+      ],
+      "strengths": [
+        "Ketajaman strategis dalam mendeteksi galat (error) sistemik, memetakan skenario kontinjensi, dan merumuskan visi jangka panjang.",
+        "Objektivitas tinggi dalam mengambil keputusan kompleks tanpa mudah goyah oleh tekanan sosial atau sentimen sesaat.",
+        "Kapasitas inovasi konseptual untuk menyederhanakan masalah rumit menjadi kerangka kerja yang koheren."
+      ],
+      "challengeAreas": [
+        "Menjadi sangat kritis terhadap diri sendiri maupun orang lain ketika standar kompetensi atau logika tidak terpenuhi.",
+        "Sering dipersepsikan dingin, berjarak secara emosional, minim basa-basi, dan kurang memberikan apresiasi verbal.",
+        "Cepat kehilangan kesabaran menghadapi birokrasi berulang, rutinitas tanpa makna, serta cenderung mengabaikan detail domestik atau administratif rutin.",
+        "Rentan mengalami kecemasan kontrol atau kekecewaan mendalam ketika gagal mencapai target ideal intelektualnya."
+      ],
+      "workNeeds": [
+        "Tantangan intelektual yang kompleks, berbasis sistem, dan membuka ruang pemecahan masalah secara otonom.",
+        "Lingkungan meritokratis yang menghargai kompetensi, argumen berbasis bukti, dan efisiensi dibanding senioritas atau basa-basi politis.",
+        "Kebebasan dari rutinitas kaku yang tidak rasional serta kejelasan tujuan strategis."
+      ],
+      "citations": [
+        "06-keirsey-temperaments.md#L52-L58",
+        "06-keirsey-temperaments.md#L108-L118",
+        "06-keirsey-temperaments.md#L177",
+        "06-keirsey-temperaments.md#L189",
+        "06-keirsey-temperaments.md#L199-L203",
+        "07-kroeger-type-talk.md#L111",
+        "01-gifts-differing.md#L112",
+        "01-gifts-differing.md#L119"
+      ]
+    }
+  ],
+  "functionCareerClusters": [
+    {
+      "functionCode": "Ni",
+      "functionName": "Introverted Intuition (Ni)",
+      "attitude": "Introverted",
+      "processType": "Perceiving",
+      "dominantTypes": [
+        "INTJ",
+        "INFJ"
+      ],
+      "auxiliaryTypes": [
+        "ENTJ",
+        "ENFJ"
+      ],
+      "expressionDynamics": "Sebagai fungsi dominan (INTJ, INFJ), Ni beroperasi secara batiniah untuk menyaring pola dan membentuk visi jangka panjang, sementara dunia luar lebih sering melihat fungsi auxiliary-nya (Te atau Fe) sehingga kedalaman perspektifnya kerap baru tampak setelah interaksi bermakna. Sebagai fungsi auxiliary (ENTJ, ENFJ), Ni bertindak sebagai penyeimbang strategis yang memberi kedalaman arah di balik kepemimpinan eksternal yang tegas atau empatik.",
+      "characteristics": [
+        "Didorong oleh visi batiniah terhadap masa depan, makna mendalam, dan proyeksi implikasi jangka panjang dari pola yang teramati.",
+        "Mandiri dalam membentuk keyakinan konseptual serta memiliki determinasi tinggi untuk mewujudkan arah yang diyakini.",
+        "Menyintesis informasi secara tidak langsung dari bawah sadar sehingga kerap menangkap benang merah yang belum disadari orang lain.",
+        "Pada konteks riset dan organisasi, terwakili kuat pada ilmu pengetahuan teoretis, perencanaan strategis, psikiatri, dan kepemimpinan visioner."
+      ],
+      "strengths": [
+        "Kemampuan memprediksi konsekuensi jangka panjang, menyusun perencanaan kontinjensi, dan melihat pola besar di balik gejala terpisah.",
+        "Ketekunan dan fokus mendalam dalam menuntaskan gagasan atau visi kompleks hingga matang.",
+        "Kapasitas memadukan pemahaman konseptual abstrak dengan eksekusi terarah (melalui dukungan fungsi penilaian Te atau Fe)."
+      ],
+      "weaknessesWithMitigation": [
+        {
+          "weakness": "Mengabaikan detail fakta realistis dan prosedur operasional harian sehingga visi sulit membumi.",
+          "whyItHappens": "Dominasi persepsi intuitif internal (Ni) mengesampingkan fungsi penginderaan konkret (Se) sebagai fungsi inferior atau kurang terlatih.",
+          "howToOvercome": [
+            "Terapkan langkah pertama model pemecahan masalah Zig-Zag: kumpulkan fakta lapangan dan batasan sumber daya nyata sebelum menyimpulkan visi.",
+            "Terjemahkan sasaran jangka panjang menjadi tonggak waktu realistis dan libatkan rekan berpreferensi Sensing untuk memverifikasi kelayakan detail."
+          ]
+        },
+        {
+          "weakness": "Keras kepala mempertahankan visi batiniah dan tampak sulit diajak berkompromi saat cara pandangnya ditantang.",
+          "whyItHappens": "Kesimpulan intuitif yang terasa sangat meyakinkan secara internal membuat individu kurang membuka diri terhadap sudut pandang alternatif atau bukti konkret baru.",
+          "howToOvercome": [
+            "Sajikan gagasan secara terstruktur dan to the point lalu mintalah umpan balik faktual dengan sikap terbuka alih-alih defensif.",
+            "Uji asumsi visi pribadi menggunakan pertanyaan eksploratif dan bandingkan dengan data empiris sebelum mengunci keputusan."
+          ]
+        },
+        {
+          "weakness": "Rentan mengalami overindulgence pada aktivitas inderawi atau kritik berlebihan ketika berada di bawah tekanan berat.",
+          "whyItHappens": "Saat kelelahan kronis atau stres ekstrem, fungsi inferior (Se pada INTJ/INFJ) atau dinamika ketidakseimbangan auxiliary dapat meledak di luar karakter normal ('in the grip').",
+          "howToOvercome": [
+            "Kenali tanda awal eksagerasi fungsi dominan (terlalu kaku pada satu skenario) sebelum berlanjut menjadi kelelahan kronis.",
+            "Jadwalkan waktu tenang untuk menyelaraskan kembali ritme fisik dan mental sebelum mengambil keputusan besar."
+          ]
+        }
+      ],
+      "suitableCareers": [
+        {
+          "field": "Riset Ilmiah, Strategi, & Arsitektur Sistem Kompleks",
+          "exampleRoles": [
+            "Peneliti Sains",
+            "Perencana Strategis",
+            "Arsitek Sistem",
+            "Analis Kebijakan Jangka Panjang"
+          ],
+          "fitRationale": "Membutuhkan sintesis pola mendalam, visi masa depan, dan kemandirian intelektual yang selaras dengan Ni (didukung SSR tinggi INTJ di Cal Tech serta data NT 77% pada peneliti sains).",
+          "thrivingEnvironment": "Otonomi tinggi, tantangan konseptual yang mendalam, fokus pada dampak jangka panjang, dan minim interupsi administratif berulang.",
+          "drainingEnvironment": "Rutinitas mikro-manajemen tanpa arah strategis, penekanan berlebih pada kepatuhan prosedural yang tidak rasional, dan rapat sosial tanpa agenda jelas."
+        },
+        {
+          "field": "Konseling Mendalam, Psikiatri, & Pengembangan Manusia",
+          "exampleRoles": [
+            "Psikiater",
+            "Psikolog Klinis",
+            "Konselor Terapeutik",
+            "Pendidik/Mentor Pengembangan Diri"
+          ],
+          "fitRationale": "Memanfaatkan kepekaan Ni membaca makna dan motif tersembunyi di balik perilaku manusia (selaras dengan dominasi Intuitive 82% di psikiatri serta peran Counselor/Teacher pada INFJ/ENFJ).",
+          "thrivingEnvironment": "Interaksi bermakna satu-lawan-satu atau kelompok terfokus, budaya empatik yang menghargai wawasan psikologis, serta kebebasan merancang pendekatan pendampingan.",
+          "drainingEnvironment": "Lingkungan yang dangkal secara interpersonal, tekanan target kuantitatif murni tanpa memperhatikan proses manusia, atau konflik terbuka berkepanjangan."
+        },
+        {
+          "field": "Kepemimpinan Eksekutif & Transformasi Organisasi",
+          "exampleRoles": [
+            "Manajer Strategis",
+            "Direktur Program",
+            "Konsultan Transformasi Organisasi",
+            "Penulis Gagasan/Media"
+          ],
+          "fitRationale": "Menggabungkan proyeksi masa depan Ni dengan ketegasan eksekusi atau daya persuasi auxiliary (selaras dengan profil manajer CCL untuk INTJ 10.5% dan peran ENFJ/ENTJ).",
+          "thrivingEnvironment": "Kewenangan merumuskan arah organisasi, tim yang kompeten dan responsif terhadap visi, serta budaya diskusi intelektual yang jujur.",
+          "drainingEnvironment": "Organisasi yang sangat resisten terhadap perubahan jangka panjang atau lingkungan politis yang menghargai basa-basi di atas substansi visi."
+        }
+      ],
+      "recommendations": {
+        "SELF_GROWTH": {
+          "title": "Membumikan Visi & Keseimbangan Empat Fungsi",
+          "actions": [
+            "Latih disiplin menguji setiap intuisi besar melalui urutan Zig-Zag (fakta Sensing -> kemungkinan Intuition -> logika Thinking -> dampak manusia Feeling).",
+            "Berikan ruang bagi pengembangan fungsi auxiliary (Te atau Fe) agar visi internal dapat dikomunikasikan dan diwujudkan secara nyata."
+          ]
+        },
+        "COMMUNICATION_RELATIONS": {
+          "title": "Kejernihan Penyampaian Lintas Tipe",
+          "actions": [
+            "Saat berbicara dengan rekan bertipe Sensing, siapkan detail realistis, data terstruktur, dan sampaikan inti kesimpulan secara langsung tanpa melompat-lompat antar-ide.",
+            "Latih kepekaan menerima kritik sebagai masukan data (bagi NF) sekaligus memberi apresiasi verbal eksplisit atas usaha rekan (bagi NT)."
+          ]
+        },
+        "WORK_LEARNING": {
+          "title": "Struktur Eksekusi & Pemilihan Peran",
+          "actions": [
+            "Tetapkan jadwal tindak lanjut untuk detail operasional (seperti administrasi atau tenggat rutin) agar tidak menumpuk menjadi beban mendadak.",
+            "Jika peran kerja saat ini terlalu sempit, negosiasikan modifikasi tugas untuk menyisipkan proyek perancangan konsep atau analisis jangka panjang."
+          ]
+        },
+        "STRESS_RECOVERY": {
+          "title": "Pencegahan Kelelahan & Erupsi Inferior",
+          "actions": [
+            "Lindungi waktu kesendirian berkualitas (khususnya bagi tipe Introvert INTJ/INFJ) untuk memproses stimulasi dan memulihkan kejernihan batin.",
+            "Cegah dorongan kompensasi fisik berlebihan saat tertekan dengan menjaga pola istirahat dan aktivitas inderawi yang terukur."
+          ]
+        }
+      },
+      "citations": [
+        "01-gifts-differing.md#L68",
+        "01-gifts-differing.md#L99",
+        "01-gifts-differing.md#L112",
+        "01-gifts-differing.md#L131",
+        "01-gifts-differing.md#L157",
+        "02-mbti-manual-ed3.md#L52",
+        "02-mbti-manual-ed3.md#L111",
+        "02-mbti-manual-ed3.md#L147",
+        "02-mbti-manual-ed3.md#L154",
+        "06-keirsey-temperaments.md#L105",
+        "06-keirsey-temperaments.md#L117",
+        "07-kroeger-type-talk.md#L70",
+        "07-kroeger-type-talk.md#L82",
+        "07-kroeger-type-talk.md#L183"
+      ]
+    },
+    {
+      "functionCode": "Ne",
+      "functionName": "Extraverted Intuition (Ne)",
+      "attitude": "Extraverted",
+      "processType": "Perceiving",
+      "dominantTypes": [
+        "ENTP",
+        "ENFP"
+      ],
+      "auxiliaryTypes": [
+        "INTP",
+        "INFP"
+      ],
+      "expressionDynamics": "Sebagai fungsi dominan (ENTP, ENFP), Ne tampil langsung ke dunia luar sebagai antusiasme mengeksplorasi peluang, melontarkan ide baru, dan menantang batas konvensional. Sebagai fungsi auxiliary (INTP, INFP), Ne menjadi jembatan kreatif keluar dari dunia prinsip logis atau nilai batin yang mendalam, sehingga membantu tipe Introvert tersebut menerjemahkan konsep internal menjadi inovasi nyata.",
+      "characteristics": [
+        "Penuh inspirasi, gemar membaca berbagai kemungkinan baru, dan tertarik pada tantangan konseptual maupun proyek perintisan.",
+        "Mengaitkan gagasan dari beragam disiplin secara spontan serta menikmati diskusi teka-teki atau debat intelektual.",
+        "Menjaga opsi tetap terbuka (sering berpadu dengan orientasi Perceiving) dan memiliki skor kreativitas tinggi dalam riset tipe (IPAR Creativity Index).",
+        "Cenderung cepat menangkap peluang pembaruan institusional, penulisan kreatif, konseling, maupun penemuan teknologi."
+      ],
+      "strengths": [
+        "Daya cipta dan kelincahan berpikir divergen untuk menghasilkan banyak alternatif solusi ketika tim mengalami kebuntuan.",
+        "Keberanian merintis gagasan baru, menantang status quo yang tidak efisien, dan menginspirasi orang lain dengan antusiasme.",
+        "Fleksibilitas kognitif untuk beradaptasi dengan perubahan ide serta menghubungkan konsep abstrak lintas bidang."
+      ],
+      "weaknessesWithMitigation": [
+        {
+          "weakness": "Minimnya tindak lanjut (follow-through), kekacauan struktural/finansial, dan kebiasaan menunda penyelesaian akhir.",
+          "whyItHappens": "Energi Ne yang terus mengejar kemungkinan baru berisiko mengabaikan fungsi penginderaan terstruktur (Si) dan menutup keputusan terlalu lambat.",
+          "howToOvercome": [
+            "Batasi fokus aktif pada satu atau dua proyek prioritas sebelum memulai inisiatif baru.",
+            "Tetapkan tenggat waktu eksternal yang tegas, buat struktur dasar catatan finansial/administratif, dan bermitralah dengan tipe terstruktur untuk fase penyelesaian."
+          ]
+        },
+        {
+          "weakness": "Mengabaikan detail implementasi praktis dan melompat-lompat dalam komunikasi sehingga membingungkan rekan yang faktual.",
+          "whyItHappens": "Asosiasi ide Ne bergerak cepat antar-konsep abstrak tanpa secara otomatis menjabarkan tahapan faktual di lapangan.",
+          "howToOvercome": [
+            "Latih pengecekan realitas terhadap kendala waktu, biaya, dan prosedur nyata sebelum mengajukan proposal.",
+            "Sajikan uraian secara berurutan dengan langkah konkret ketika berdiskusi dengan audiens berpreferensi Sensing."
+          ]
+        },
+        {
+          "weakness": "Kelelahan fisik/mental (burnout) akibat memforsir diri menyenangkan semua peluang atau terjebak keterasingan kritis.",
+          "whyItHappens": "Pada ENFP, kebutuhan afirmasi tinggi dan keinginan merespons semua orang memicu kelelahan; pada ENTP/INTP/INFP, minimnya jeda pemulihan atau sumber daya koping rendah memperberat stres.",
+          "howToOvercome": [
+            "Pelajari batasan energi pribadi dan beranilah mengatakan tidak pada komitmen tambahan yang tidak selaras prioritas inti.",
+            "Gunakan daftar prioritas sederhana untuk menyaring mana gagasan yang benar-benar layak dieksekusi sekarang."
+          ]
+        }
+      ],
+      "suitableCareers": [
+        {
+          "field": "Inovasi Produk, Kewirausahaan, & Pengembangan Teknologi",
+          "exampleRoles": [
+            "Pengembang Prototipe/Inventor",
+            "Wirausahawan Perintis",
+            "Arsitek Perangkat Lunak/Ilmuwan Komputer",
+            "Analis Investasi/Inovasi"
+          ],
+          "fitRationale": "Memberi ruang luas bagi eksplorasi gagasan baru dan perancangan prototipe tanpa terikat rutinitas birokratis (selaras dengan profil ENTP/INTP di Keirsey dan Kroeger).",
+          "thrivingEnvironment": "Dinamis, menghargai eksperimen dan pemecahan masalah kreatif, minim birokrasi berulang, serta memberi kebebasan menguji ide baru.",
+          "drainingEnvironment": "Prosedur administratif yang kaku, tugas pemeliharaan berulang tanpa variasi, atau manajemen yang menghukum eksplorasi gagasan berbeda."
+        },
+        {
+          "field": "Penulisan Kreatif, Jurnalisme, & Seni Komunikasi",
+          "exampleRoles": [
+            "Penulis Kreatif",
+            "Jurnalis",
+            "Penulis Skenario/Media",
+            "Dosen/Pengajar Perguruan Tinggi"
+          ],
+          "fitRationale": "Memungkinkan Ne merangkai berbagai perspektif, metafora, dan kemungkinan naratif (didukung temuan 65% NF dan 23% NT pada penulis kreatif serta 70%–77% Intuitive pada dosen perguruan tinggi).",
+          "thrivingEnvironment": "Kebebasan berekspresi, keragaman topik yang menantang rasa ingin tahu, serta audiens yang terbuka pada perspektif segar.",
+          "drainingEnvironment": "Penulisan teknis yang sangat repetitif berdasarkan templat kaku atau sensor ketat terhadap kebaruan ide."
+        },
+        {
+          "field": "Konseling, Psikologi, & Advokasi Sosial",
+          "exampleRoles": [
+            "Konselor",
+            "Psikolog",
+            "Pekerja Sosial/Advokat Inovasi Sosial",
+            "Pendidik Humaniora"
+          ],
+          "fitRationale": "Menggabungkan kemampuan melihat potensi dan alternatif jalan keluar bagi individu atau komunitas (selaras dengan dominasi NF di konseling 76% dan minat INFP/ENFP).",
+          "thrivingEnvironment": "Kolaboratif, berorientasi pada pertumbuhan manusia, memberi fleksibilitas pendekatan, dan sarat makna nilai.",
+          "drainingEnvironment": "Sistem layanan yang semata-mata berorientasi kepatuhan angka tanpa memperhatikan keunikan individu."
+        }
+      ],
+      "recommendations": {
+        "SELF_GROWTH": {
+          "title": "Menyeimbangkan Ideasi dengan Ketuntasan",
+          "actions": [
+            "Latih kebiasaan menuntaskan satu proyek hingga tahap pengiriman nyata sebelum membuka proyek eksplorasi berikutnya.",
+            "Kembangkan kesadaran terhadap detail konkret (Sensing) dan kriteria penilaian objektif/nilai (Thinking/Feeling) agar ide tidak berhenti sebagai wacana."
+          ]
+        },
+        "COMMUNICATION_RELATIONS": {
+          "title": "Struktur Pesan & Batasan Sosial",
+          "actions": [
+            "Rangkum gagasan besar menjadi poin-poin praktis dan jelaskan langkah awalnya saat berinteraksi dengan rekan kerja yang berorientasi fakta.",
+            "Kelola kebutuhan afirmasi eksternal (khususnya ENFP) dan berlatihlah menerima masukan realistis tanpa menganggapnya sebagai penolakan terhadap kreativitas."
+          ]
+        },
+        "WORK_LEARNING": {
+          "title": "Fokus Proyek & Pengelolaan Detail",
+          "actions": [
+            "Gunakan sistem pengingat otomatis dan jadwal berkala untuk hal-hal administratif rutin (seperti pajak, laporan keuangan, dan tenggat kepatuhan).",
+            "Pilih peran yang menyediakan variasi tugas dan proyek perintisan, atau bangun ruang eksperimen di dalam peran yang sudah ada."
+          ]
+        },
+        "STRESS_RECOVERY": {
+          "title": "Pemulihan dari Overstimulasi & Kebuntuan",
+          "actions": [
+            "Kurangi beban komitmen sosial atau proyek paralel saat merasa kewalahan, dan beri jeda diam untuk menyaring ide yang benar-benar penting.",
+            "Hindari membuat keputusan impulsif besar saat kelelahan; kembalilah pada rutinitas dasar tidur, makan, dan keteraturan lingkungan fisik."
+          ]
+        }
+      },
+      "citations": [
+        "01-gifts-differing.md#L67",
+        "01-gifts-differing.md#L106",
+        "01-gifts-differing.md#L111-L112",
+        "01-gifts-differing.md#L157",
+        "02-mbti-manual-ed3.md#L108",
+        "02-mbti-manual-ed3.md#L113",
+        "02-mbti-manual-ed3.md#L147",
+        "06-keirsey-temperaments.md#L106",
+        "06-keirsey-temperaments.md#L118",
+        "06-keirsey-temperaments.md#L188-L189",
+        "07-kroeger-type-talk.md#L82",
+        "07-kroeger-type-talk.md#L126",
+        "07-kroeger-type-talk.md#L183",
+        "07-kroeger-type-talk.md#L196-L197",
+        "07-kroeger-type-talk.md#L208-L209"
+      ]
+    },
+    {
+      "functionCode": "Si",
+      "functionName": "Introverted Sensing (Si)",
+      "attitude": "Introverted",
+      "processType": "Perceiving",
+      "dominantTypes": [
+        "ISTJ",
+        "ISFJ"
+      ],
+      "auxiliaryTypes": [
+        "ESTJ",
+        "ESFJ"
+      ],
+      "expressionDynamics": "Sebagai fungsi dominan (ISTJ, ISFJ), Si bekerja secara internal menyimpan arsip pengalaman inderawi, fakta historis, dan standar presisi yang sangat rinci, sementara yang tampak di permukaan adalah fungsi auxiliary terstruktur (Te atau Fe). Sebagai fungsi auxiliary (ESTJ, ESFJ), Si menjadi jangkar pengalaman masa lalu dan ketelitian prosedural yang menopang ketegasan organisasi atau pelayanan sosial mereka.",
+      "characteristics": [
+        "Sistematis, teliti, sangat dapat diandalkan, dan mengandalkan arsip pengalaman masa lalu untuk menjaga kestabilan masa kini.",
+        "Menghargai keamanan, kepastian prosedur, konsistensi, serta kejelasan tanggung jawab dalam pekerjaan.",
+        "Memandang waktu secara literal dan presisi serta lebih memilih pembuktian konkret dibanding spekulasi abstrak tanpa dasar.",
+        "Dominan pada profesi administratif, akuntansi, keperawatan, pendidikan dasar, dan manajemen logistik (tercermin pada tingginya proporsi STJ/ESJ/ISJ di sampel normatif dan manajerial)."
+      ],
+      "strengths": [
+        "Ketelitian luar biasa terhadap fakta, catatan historis, kepatuhan regulasi, dan konsistensi kualitas kerja.",
+        "Kesetiaan, disiplin diri yang tinggi, dan kemampuan menjaga keberlangsungan sistem atau komunitas dari waktu ke waktu.",
+        "Kehati-hatian berbasis pengalaman untuk mencegah kesalahan berulang yang mahal bagi organisasi."
+      ],
+      "weaknessesWithMitigation": [
+        {
+          "weakness": "Kesulitan melihat gambaran besar (big picture), menolak ide abstrak baru, dan kaku terhadap perubahan mendadak.",
+          "whyItHappens": "Keterikatan kuat pada arsip pengalaman masa lalu (Si) membuat perubahan yang belum teruji dianggap berisiko dan memicu resistensi.",
+          "howToOvercome": [
+            "Latih respons eksploratif seperti 'Hal ini mungkin berhasil jika...' sebelum menolak gagasan baru.",
+            "Sampaikan fakta pengalaman masa lalu sebagai kontribusi penyempurna rencana, bukan sebagai sangkalan mutlak terhadap inovasi."
+          ]
+        },
+        {
+          "weakness": "Rentan mengalami kecemasan skenario terburuk (catastrophizing) dan kelelahan kronis karena memikul beban sendirian.",
+          "whyItHappens": "Rasa tanggung jawab tinggi yang berpadu dengan stres berat memicu erupsi fungsi inferior (Ne) berupa bayangan kemungkinan buruk yang tak terkendali.",
+          "howToOvercome": [
+            "Delegasikan tanggung jawab operasional secara terukur dan izinkan orang lain menggunakan cara berbeda selama hasil akhirnya aman.",
+            "Uji kekhawatiran masa depan dengan data probabilitas yang realistis dan manfaatkan jeda istirahat terstruktur."
+          ]
+        },
+        {
+          "weakness": "Menunda pemikiran jangka panjang yang imajinatif dan cenderung menghakimi gaya kerja fleksibel sebagai kurang disiplin.",
+          "whyItHappens": "Preferensi Sensing-Judging mengutamakan kepastian segera dan prosedur tetap dibanding eksplorasi terbuka.",
+          "howToOvercome": [
+            "Luangkan sesi terencana khusus untuk membahas visi jangka panjang bersama rekan berpreferensi Intuitive.",
+            "Bedakan antara standar mutu hasil akhir dengan keluwesan metode kerja yang dipakai anggota tim lain."
+          ]
+        }
+      ],
+      "suitableCareers": [
+        {
+          "field": "Akuntansi, Audit, Keuangan, & Hukum Korporat",
+          "exampleRoles": [
+            "Akuntan/Auditor",
+            "Analis Kepatuhan & Risiko",
+            "Pegawai/Manajer Bank",
+            "Administrator Hukum/Regulasi"
+          ],
+          "fitRationale": "Menuntut ketelitian catatan, kepatuhan aturan, dan konsistensi prosedur (selaras dengan data Figure 33: akuntan 64% ST, keuangan/komersial 51% ST, bank 47% ST).",
+          "thrivingEnvironment": "Struktur tugas jelas, standar baku yang dihormati, jadwal terprediksi, dan penghargaan atas akurasi serta loyalitas.",
+          "drainingEnvironment": "Aturan yang berubah setiap hari tanpa dokumentasi, ambiguitas peran tinggi, dan budaya kerja yang mengabaikan kepatuhan."
+        },
+        {
+          "field": "Manajemen Operasional, Logistik, & Pengawasan Mutu",
+          "exampleRoles": [
+            "Manajer Operasional/Supervisor",
+            "Inspektur Pengawasan Mutu",
+            "Administrator Sekolah/Institusi",
+            "Spesialis Logistik & Pengadaan"
+          ],
+          "fitRationale": "Memanfaatkan kecerdasan logistik dan ketepatan pengarsipan pengalaman Si untuk menjaga keandalan sistem (didukung data 86% Judging pada administrator sekolah dan 18.2% ISTJ pada sampel manajer CCL).",
+          "thrivingEnvironment": "Rantai komando jelas, prosedur pemeliharaan terencana, serta budaya kerja yang menghargai keandalan eksekusi.",
+          "drainingEnvironment": "Kekacauan koordinasi berkepanjangan tanpa wewenang penertiban dan tuntutan improvisasi konstan tanpa data dasar."
+        },
+        {
+          "field": "Pelayanan Kesehatan, Keperawatan, & Pendidikan Dasar",
+          "exampleRoles": [
+            "Perawat/Praktisi Kesehatan",
+            "Guru Sekolah Dasar/Menengah",
+            "Pekerja Layanan Publik",
+            "Koordinator Perawatan Komunitas"
+          ],
+          "fitRationale": "Memadukan perhatian detail prosedural dengan kepedulian nyata dan ketelatenan pelayanan langsung (selaras dengan keperawatan 44% SF, pendidikan 42% SF, dan 2/3 guru SD bertipe Sensing).",
+          "thrivingEnvironment": "Komunitas kerja yang suportif, prosedur keselamatan/pengajaran yang jelas, dan manfaat nyata yang langsung dirasakan penerima layanan.",
+          "drainingEnvironment": "Beban kerja ekstrem tanpa dukungan rekan, konflik sosial terus-menerus, atau kurangnya pengakuan atas dedikasi rutin."
+        }
+      ],
+      "recommendations": {
+        "SELF_GROWTH": {
+          "title": "Melenturkan Perspektif & Membangun Kepercayaan Delegasi",
+          "actions": [
+            "Latih diri menerima perubahan bertahap dengan melihatnya sebagai pembaruan prosedur, bukan ancaman terhadap seluruh stabilitas.",
+            "Kembangkan fungsi auxiliary dan berlatih mendelegasikan tugas tanpa rasa bersalah agar terhindar dari kelelahan kronis."
+          ]
+        },
+        "COMMUNICATION_RELATIONS": {
+          "title": "Membuka Ruang Bagi Gagasan Baru",
+          "actions": [
+            "Saat rekan melontarkan ide abstrak, dengarkan dahulu arah besarnya sebelum mengajukan daftar kendala teknis.",
+            "Sampaikan koreksi atau fakta historis secara konstruktif agar tidak dianggap menolak inisiatif orang lain sejak awal."
+          ]
+        },
+        "WORK_LEARNING": {
+          "title": "Pembelajaran Terstruktur & Pencegahan Beban Berlebih",
+          "actions": [
+            "Dalam mempelajari hal baru, mintalah contoh konkret, langkah berurutan, dan kaitan praktis dengan pengalaman yang sudah dikuasai.",
+            "Tetapkan batas jam kerja yang sehat mengingat tipe SJ/I dalam literatur tercatat memiliki kerentanan stres fisik (termasuk hipertensi) bila memikul beban berlebih."
+          ]
+        },
+        "STRESS_RECOVERY": {
+          "title": "Meredakan Kecemasan & Risiko Catastrophizing",
+          "actions": [
+            "Saat pikiran mulai membayangkan berbagai kemungkinan terburuk, tuliskan kekhawatiran tersebut dan pisahkan mana fakta saat ini dan mana asumsi.",
+            "Pastikan waktu relaksasi tidak terus-menerus ditunda demi menyelesaikan daftar tugas (mengingat Judger kerap menunda istirahat)."
+          ]
+        }
+      },
+      "citations": [
+        "01-gifts-differing.md#L66",
+        "01-gifts-differing.md#L97-L98",
+        "01-gifts-differing.md#L106-L122",
+        "01-gifts-differing.md#L157",
+        "02-mbti-manual-ed3.md#L52-L53",
+        "02-mbti-manual-ed3.md#L111",
+        "02-mbti-manual-ed3.md#L114",
+        "02-mbti-manual-ed3.md#L117",
+        "02-mbti-manual-ed3.md#L147",
+        "06-keirsey-temperaments.md#L87-L94",
+        "06-keirsey-temperaments.md#L175",
+        "06-keirsey-temperaments.md#L187",
+        "07-kroeger-type-talk.md#L81",
+        "07-kroeger-type-talk.md#L124",
+        "07-kroeger-type-talk.md#L182"
+      ]
+    },
+    {
+      "functionCode": "Se",
+      "functionName": "Extraverted Sensing (Se)",
+      "attitude": "Extraverted",
+      "processType": "Perceiving",
+      "dominantTypes": [
+        "ESTP",
+        "ESFP"
+      ],
+      "auxiliaryTypes": [
+        "ISTP",
+        "ISFP"
+      ],
+      "expressionDynamics": "Sebagai fungsi dominan (ESTP, ESFP), Se hadir sangat nyata di dunia luar sebagai responsivitas cepat, keberanian fisik atau sosial, serta kenikmatan pada pengalaman konkret saat ini. Sebagai fungsi auxiliary (ISTP, ISFP), Se menjadi penyalur nyata ke dunia luar bagi ketajaman prinsip teknis atau kepekaan estetika internal mereka.",
+      "characteristics": [
+        "Realistis, membumi, berorientasi pada fakta konkret saat ini, dan menikmati pengalaman inderawi serta aksi nyata.",
+        "Mengandalkan pengamatan langsung terhadap peluang di lingkungan fisik maupun sosial dengan kecepatan reaksi tinggi.",
+        "Cenderung belajar melalui praktik langsung ('hands-on') dibanding teori abstrak berkepanjangan (sebagaimana temuan eksperimen Lego Man pada kelompok SP).",
+        "Menonjol pada bidang aksi lapangan, layanan pelanggan langsung, olahraga, seni pertunjukan, dan spesialisasi medis aktif seperti bedah."
+      ],
+      "strengths": [
+        "Ketangkasan tinggi membaca situasi nyata dan bertindak tepat pada momen kritis tanpa terhambat keraguan teoretis.",
+        "Keterampilan teknis atau artistik yang membumi dan mudah menghasilkan karya maupun solusi yang langsung terasa manfaatnya.",
+        "Energi positif, pragmatisme, dan kemampuan membuat suasana kerja tetap hidup serta adaptif."
+      ],
+      "weaknessesWithMitigation": [
+        {
+          "weakness": "Toleransi rendah terhadap rutinitas statis, sering memulai banyak hal tanpa penyelesaian tuntas, dan menghindari administrasi.",
+          "whyItHappens": "Fokus kuat Se pada stimulus langsung saat ini membuat tugas dokumentasi berulang dan perencanaan jangka panjang terasa menguras energi.",
+          "howToOvercome": [
+            "Pecah tugas jangka panjang menjadi target pendek dengan hasil konkret yang cepat terlihat.",
+            "Gunakan sistem pengingat sederhana atau bermitra dengan rekan metodis untuk mengawal kepatuhan administratif dan tindak lanjut."
+          ]
+        },
+        {
+          "weakness": "Keputusan impulsif yang kurang mempertimbangkan konsekuensi jangka panjang maupun dampak sistemik.",
+          "whyItHappens": "Dominasi persepsi spontan (Se) yang belum diimbangi oleh refleksi fungsi penilaian (Ti/Fi) dan pertimbangan masa depan (Ni) mudah bereaksi sesaat.",
+          "howToOvercome": [
+            "Biasakan mengambil jeda singkat sebelum keputusan finansial atau komitmen besar guna mengevaluasi konsekuensi 6–12 bulan ke depan.",
+            "Latih diri mengidentifikasi pola jangka panjang dari tindakan serupa di masa lalu."
+          ]
+        },
+        {
+          "weakness": "Kecemasan membayangkan skenario terburuk abstrak atau letupan emosi mendadak saat berada di bawah stres berkepanjangan.",
+          "whyItHappens": "Lingkungan yang terlalu membatasi gerak atau tekanan kronis memicu fungsi inferior (Ni pada ESTP/ESFP; Fe pada ISTP) mengambil alih secara negatif.",
+          "howToOvercome": [
+            "Ubah lingkungan kerja yang terlalu pasif dengan menyisipkan aktivitas fisik terukur atau tugas pemecahan masalah nyata.",
+            "Periksa apakah skenario negatif yang muncul di pikiran memiliki bukti faktual saat ini alih-alih sekadar dugaan abstrak."
+          ]
+        }
+      ],
+      "suitableCareers": [
+        {
+          "field": "Aksi Lapangan, Penanganan Krisis, & Spesialisasi Medis Aktif",
+          "exampleRoles": [
+            "Dokter Bedah / Spesialis Obgin",
+            "Petugas Kepolisian/Tanggap Darurat",
+            "Troubleshooter Operasional",
+            "Atlet/Pelatih Fisik"
+          ],
+          "fitRationale": "Menggunakan kecepatan pengamatan inderawi dan ketenangan aksi langsung di bawah tekanan nyata (didukung data polisi 79% Sensing dan preferensi ES pada bedah/obgin).",
+          "thrivingEnvironment": "Dinamis, penuh tantangan nyata di lapangan, membutuhkan keputusan taktis cepat, dan hasil kerja langsung terukur.",
+          "drainingEnvironment": "Pekerjaan meja clerical yang tenang dan statis sepanjang hari (risiko turnover Extravert hampir 2x lipat pada kerja clerical dibanding kerja aktif)."
+        },
+        {
+          "field": "Penjualan Relasional, Negosiasi, & Kewirausahaan Praktis",
+          "exampleRoles": [
+            "Negosiator / Pengembang Real Estate",
+            "Konsultan Penjualan & Relasi Pelanggan",
+            "Wirausahawan Layanan/Kuliner",
+            "Promotor Acara"
+          ],
+          "fitRationale": "Mengandalkan daya tanggap terhadap kebutuhan nyata klien saat ini dan keluwesan persuasif di situasi tatap muka (didukung data 81% SF pada penjualan/customer relations).",
+          "thrivingEnvironment": "Interaksi langsung yang aktif, fleksibilitas strategi lapangan, dan penghargaan berbasis kinerja nyata.",
+          "drainingEnvironment": "Birokrasi kaku dengan skrip komunikasi seragam dan sedikit kontak langsung dengan situasi nyata."
+        },
+        {
+          "field": "Keterampilan Teknis, Desain Estetika, & Seni Pertunjukan",
+          "exampleRoles": [
+            "Mekanik/Teknisi Ahli & Pilot",
+            "Koki/Seniman Kuliner",
+            "Desainer Produk/Estetika",
+            "Aktor/Seniman Pertunjukan"
+          ],
+          "fitRationale": "Menyalurkan orientasi teknik, peralatan, dan kepekaan inderawi menjadi keahlian presisi tingkat tinggi (virtuosity).",
+          "thrivingEnvironment": "Ruang praktik langsung dengan alat kerja nyata, kebebasan berekspresi atau mengutak-atik sistem fisik, dan umpan balik sensorik langsung.",
+          "drainingEnvironment": "Pembelajaran atau pekerjaan yang sepenuhnya teoretis di atas kertas tanpa kesempatan mempraktikkan langsung."
+        }
+      ],
+      "recommendations": {
+        "SELF_GROWTH": {
+          "title": "Membangun Jembatan Menuju Visi & Konsistensi",
+          "actions": [
+            "Lengkapi ketangkasan saat ini dengan kebiasaan meninjau konsekuensi jangka panjang sebelum mengikat komitmen.",
+            "Latih kejelasan fungsi penilaian internal (logika Ti atau nilai Fi) sebagai kompas saat menghadapi godaan impulsif."
+          ]
+        },
+        "COMMUNICATION_RELATIONS": {
+          "title": "Mendengar Perspektif Abstrak & Menjaga Komitmen",
+          "actions": [
+            "Berikan kesabaran saat rekan membahas teori atau visi jangka panjang dengan menanyakan contoh penerapan nyatanya.",
+            "Pastikan janji dan tenggat yang telah disepakati bersama dicatat secara jelas agar keandalan relasi tetap terjaga."
+          ]
+        },
+        "WORK_LEARNING": {
+          "title": "Desain Kerja Aktif & Dukungan Sistem",
+          "actions": [
+            "Pilih metode belajar berbasis simulasi, praktik langsung, dan studi kasus nyata (termasuk pengajaran eksplisit langkah demi langkah bila materi bersifat simbolik).",
+            "Jika pekerjaan saat ini terlalu statis, tambahkan komponen tugas lapangan, interaksi aktif, atau proyek perbaikan taktis."
+          ]
+        },
+        "STRESS_RECOVERY": {
+          "title": "Pelepasan Energi Fisik & Reduksi Kecemasan Abstrak",
+          "actions": [
+            "Atasi stres akibat rutinitas monoton melalui aktivitas fisik, olahraga, atau perubahan stimulus lingkungan yang sehat.",
+            "Saat muncul kecemasan skenario terburuk, kembalilah memeriksa fakta konkret yang bisa dikendalikan hari ini."
+          ]
+        }
+      },
+      "citations": [
+        "01-gifts-differing.md#L65",
+        "01-gifts-differing.md#L102",
+        "01-gifts-differing.md#L110",
+        "01-gifts-differing.md#L126",
+        "01-gifts-differing.md#L131",
+        "02-mbti-manual-ed3.md#L113-L114",
+        "02-mbti-manual-ed3.md#L147",
+        "02-mbti-manual-ed3.md#L152",
+        "06-keirsey-temperaments.md#L76-L85",
+        "06-keirsey-temperaments.md#L186",
+        "06-keirsey-temperaments.md#L192",
+        "07-kroeger-type-talk.md#L122",
+        "07-kroeger-type-talk.md#L128",
+        "07-kroeger-type-talk.md#L194-L195",
+        "07-kroeger-type-talk.md#L206-L207"
+      ]
+    },
+    {
+      "functionCode": "Ti",
+      "functionName": "Introverted Thinking (Ti)",
+      "attitude": "Introverted",
+      "processType": "Judging",
+      "dominantTypes": [
+        "ISTP",
+        "INTP"
+      ],
+      "auxiliaryTypes": [
+        "ESTP",
+        "ENTP"
+      ],
+      "expressionDynamics": "Sebagai fungsi dominan (ISTP, INTP), Ti memproses prinsip dasar dan kerangka logika secara mandiri di dunia batin, sementara dunia luar lebih sering melihat ketangkasan praktis atau rasa ingin tahu eksploratif dari fungsi auxiliary-nya (Se atau Ne). Sebagai fungsi auxiliary (ESTP, ENTP), Ti menjadi penyaring analitis di balik aksi cepat atau eksperimen ide agar tetap konsisten secara logis.",
+      "characteristics": [
+        "Menganalisis prinsip dasar dan mekanisme sebab-akibat di balik fakta secara mandiri, skeptis, dan objektif.",
+        "Terarah pada pemahaman konsep/teori mendalam (INTP, ENTP) maupun penguasaan mekanika serta aplikasi instrumen praktis (ISTP, ESTP).",
+        "Mengutamakan otonomi berpikir dan kebebasan dari struktur otoriter yang tidak logis (INTP mencatat preferensi terendah untuk struktur ketat dalam sampel nasional, 73.7%).",
+        "Cenderung menggunakan gaya resolusi konflik kompromi (pada ITP) dan kurang tertarik pada pekerjaan relasional murni tanpa pemecahan masalah objektif."
+      ],
+      "strengths": [
+        "Ketajaman analitis dalam membongkar akar masalah, mengidentifikasi inkonsistensi logis, dan merancang sistem kerja yang efisien.",
+        "Kemandirian intelektual serta ketenangan mengambil keputusan objektif tanpa mudah terpengaruh tekanan sosial.",
+        "Kemampuan memahami cara kerja mesin, kode, maupun sistem konseptual secara mendalam hingga ke elemen dasarnya."
+      ],
+      "weaknessesWithMitigation": [
+        {
+          "weakness": "Dipersepsikan dingin, terlalu kritis, serta menunda permintaan maaf atau pemeliharaan hubungan interpersonal.",
+          "whyItHappens": "Fokus Ti pada kebenaran logis internal sering mengabaikan kebutuhan ekspresi emosional dan apresiasi (Fe inferior pada ISTP/INTP).",
+          "howToOvercome": [
+            "Awali umpan balik kritis dengan poin kesepakatan atau apresiasi atas usaha rekan sebelum menyampaikan koreksi teknis.",
+            "Latih kebiasaan menyampaikan apresiasi verbal dan memperhitungkan dampak perasaan manusia dalam keputusan tim (mengingat risiko indeks obliviousness tinggi pada INTP)."
+          ]
+        },
+        {
+          "weakness": "Ledakan emosi mendadak yang tidak terduga saat mengalami stres kronis atau kelelahan berkepanjangan.",
+          "whyItHappens": "Penekanan berkepanjangan terhadap fungsi Feeling (Fe inferior) membuat emosi yang tidak terolah menumpuk dan meledak secara tiba-tiba ('in the grip').",
+          "howToOvercome": [
+            "Perhatikan sinyal kelelahan interpersonal sejak dini (terutama jika sumber daya koping sedang rendah, sebagaimana temuan CRI pada INTP).",
+            "Berikan waktu pemulihan diri yang tenang serta ungkapkan ketidaknyamanan secara tenang sebelum menumpuk."
+          ]
+        },
+        {
+          "weakness": "Risiko keluar lebih cepat dari pekerjaan lapangan yang terlalu sosial atau birokratis tanpa otonomi analitis.",
+          "whyItHappens": "Data empiris menunjukkan Thinker memiliki turnover tinggi di peran penjualan/relasi pelanggan dan Introvert berisiko 2x lipat keluar dari kerja aktif eksternal dibanding kerja reflektif.",
+          "howToOvercome": [
+            "Pilih ceruk peran di dalam organisasi yang memberi ruang analisis mandiri dan fokus pemecahan masalah teknis/konseptual.",
+            "Negosiasikan kejelasan masalah yang harus dipecahkan alih-alih tuntutan basa-basi sosial."
+          ]
+        }
+      ],
+      "suitableCareers": [
+        {
+          "field": "Arsitektur Sistem, Pemrograman, & Riset Teoretis",
+          "exampleRoles": [
+            "Arsitek Sistem/Perangkat Lunak",
+            "Ilmuwan/Peneliti Teoretis",
+            "Analis Sistem & Data",
+            "Dosen/Peneliti Filsafat Sains"
+          ],
+          "fitRationale": "Membutuhkan penalaran internal yang presisi, otonomi tinggi, dan pendalaman model konseptual (selaras dengan profil INTP Architect dan dominasi NT 77% di riset sains).",
+          "thrivingEnvironment": "Otonomi intelektual tinggi, masalah teknis kompleks yang menantang, dan budaya kerja yang menghargai akurasi logika dibanding formalitas hierarki.",
+          "drainingEnvironment": "Mikro-manajemen prosedural, rapat seremonial berkepanjangan tanpa substansi analitis, dan tuntutan persuasi emosional terus-menerus."
+        },
+        {
+          "field": "Teknik Mekanika, Instrumentasi, & Forensik/Pemecahan Masalah Teknis",
+          "exampleRoles": [
+            "Insinyur Mekanik/Teknik",
+            "Spesialis Instrumentasi & Peralatan (Crafter)",
+            "Analis Keamanan/Troubleshooting Sistem",
+            "Pengembang Prototipe Teknis"
+          ],
+          "fitRationale": "Menggabungkan analisis prinsip dasar Ti dengan kepekaan nyata terhadap alat dan mekanisme kerja (selaras dengan sampel teknik $N=2,188$ dan peran ISTP Crafter/ENTP Inventor).",
+          "thrivingEnvironment": "Kebebasan mengeksplorasi cara kerja alat atau sistem secara langsung, tolok ukur keberhasilan objektif, dan minim intervensi birokratis.",
+          "drainingEnvironment": "Tugas penjualan berorientasi persuasi sosial murni atau lingkungan yang melarang modifikasi teknis meski sistem tidak efisien."
+        },
+        {
+          "field": "Analisis Finansial, Hukum Analitis, & Inovasi Kewirausahaan",
+          "exampleRoles": [
+            "Analis Investasi Finansial",
+            "Konsultan Strategi/Teknologi",
+            "Peneliti/Analis Hukum",
+            "Pendiri Usaha Berbasis Produk Teknis"
+          ],
+          "fitRationale": "Memanfaatkan objektivitas sebab-akibat dan deteksi celah sistem untuk merumuskan solusi bernilai tinggi (selaras dengan temuan NT di hukum analitis 42% dan ENTP di investasi finansial).",
+          "thrivingEnvironment": "Debat gagasan yang sehat berbasis data, kebebasan merancang solusi inovatif, dan penghargaan terhadap kompetensi nyata.",
+          "drainingEnvironment": "Lingkungan yang menghakimi pertanyaan kritis sebagai pembangkangan atau menuntut konformitas sosial tanpa alasan logis."
+        }
+      ],
+      "recommendations": {
+        "SELF_GROWTH": {
+          "title": "Integrasi Pertimbangan Manusia & Tindakan Nyata",
+          "actions": [
+            "Lengkapi analisis logis Ti dengan langkah keempat model Zig-Zag: mengevaluasi dampak keputusan terhadap nilai dan relasi manusia.",
+            "Bagi tipe Introvert (ISTP/INTP), sadari bahwa rekan kerja sering tidak melihat ketajaman analisis batin Anda kecuali Anda mengartikulasikannya secara jelas."
+          ]
+        },
+        "COMMUNICATION_RELATIONS": {
+          "title": "Keseimbangan Objektivitas & Kehangatan Relasional",
+          "actions": [
+            "Biasakan membuka umpan balik dengan pengakuan atas hal yang sudah berjalan baik sebelum membedah kekurangan logika.",
+            "Jangan menunda penyelesaian salah paham interpersonal atau permintaan maaf ketika kelalaian berdampak pada orang lain."
+          ]
+        },
+        "WORK_LEARNING": {
+          "title": "Menjaga Fokus Implementasi & Ruang Otonomi",
+          "actions": [
+            "Pastikan pemahaman prinsip mendalam segera diikuti dengan jadwal pengiriman keluaran nyata agar tidak terjebak analisis tanpa akhir.",
+            "Jika peran kerja menuntut banyak interaksi sosial, ciptakan jeda kerja mendalam (deep work) atau carilah ceruk tugas analitis."
+          ]
+        },
+        "STRESS_RECOVERY": {
+          "title": "Mengelola Akumulasi Emosi & Energi Introversi",
+          "actions": [
+            "Sediakan waktu refleksi tenang secara teratur setelah interaksi intensif agar cadangan energi mental tidak terkuras.",
+            "Pelajari strategi pelepasan stres sehat dan bangun jaringan pendukung tepercaya guna memperkuat sumber daya koping (mengingat kerentanan CRI rendah pada INTP)."
+          ]
+        }
+      },
+      "citations": [
+        "01-gifts-differing.md#L62",
+        "01-gifts-differing.md#L97",
+        "01-gifts-differing.md#L125-L126",
+        "01-gifts-differing.md#L156",
+        "02-mbti-manual-ed3.md#L105",
+        "02-mbti-manual-ed3.md#L115",
+        "02-mbti-manual-ed3.md#L117",
+        "02-mbti-manual-ed3.md#L120",
+        "02-mbti-manual-ed3.md#L147",
+        "02-mbti-manual-ed3.md#L159",
+        "06-keirsey-temperaments.md#L84",
+        "06-keirsey-temperaments.md#L118",
+        "06-keirsey-temperaments.md#L189",
+        "06-keirsey-temperaments.md#L216",
+        "07-kroeger-type-talk.md#L83",
+        "07-kroeger-type-talk.md#L184",
+        "07-kroeger-type-talk.md#L209"
+      ]
+    },
+    {
+      "functionCode": "Te",
+      "functionName": "Extraverted Thinking (Te)",
+      "attitude": "Extraverted",
+      "processType": "Judging",
+      "dominantTypes": [
+        "ESTJ",
+        "ENTJ"
+      ],
+      "auxiliaryTypes": [
+        "ISTJ",
+        "INTJ"
+      ],
+      "expressionDynamics": "Sebagai fungsi dominan (ESTJ, ENTJ), Te langsung terlihat sebagai kepemimpinan tegas, penataan sistem, penegakan jadwal, dan dorongan efisiensi eksternal. Sebagai fungsi auxiliary (ISTJ, INTJ), Te menjadi instrumen eksekusi di dunia luar yang menerjemahkan ketelitian arsip pengalaman (Si) atau visi strategis (Ni) menjadi keputusan dan struktur organisasi yang konkret.",
+      "characteristics": [
+        "Analitis, objektif, terorganisir, berorientasi pada eksekusi terukur dan efisiensi sistem, serta menghargai fakta, formula, dan metode baku.",
+        "Mengambil keputusan secara tegas berdasarkan standar objektif (berkorelasi dengan asertivitas, kemandirian, dan kontrol impuls pada EQ-i).",
+        "Sangat terwakili dalam peran manajemen dan kepemimpinan global (sekitar 60% manajer global adalah TJ; di CCL tercatat ISTJ 18.2%, ENTJ 13.1%, INTJ 10.5%).",
+        "Cenderung menggunakan gaya resolusi konflik kompetitif (Compete pada ETJ) dan memenangkan kecepatan eksekusi kelompok (seperti temuan Lego Man pada kelompok TJ)."
+      ],
+      "strengths": [
+        "Kecepatan mengorganisasi sumber daya, merumuskan target terukur, dan mengeksekusi proyek tepat waktu.",
+        "Keadilan objektif, ketegasan dalam mengambil keputusan sulit terkait anggaran, kinerja, atau prioritas kerja.",
+        "Kejelasan struktur, rantai komando, dan sistem evaluasi yang membuat alur kerja tim dapat diprediksi."
+      ],
+      "weaknessesWithMitigation": [
+        {
+          "weakness": "Tampak arogan, kaku, mendominasi, dan mengasingkan anggota tim atau mengabaikan penerimaan emosional pasar/rekan.",
+          "whyItHappens": "Dominasi Te yang terlalu menekan fungsi Feeling (Fi inferior) dan dorongan Judging yang tinggi mengejar jadwal cepat tanpa ruang pelibatan perasaan orang lain (seperti kasus New Coke dan eksperimen Lego Man).",
+          "howToOvercome": [
+            "Awali setiap kritik dengan pengakuan atas kesepakatan atau kontribusi rekan sebelum masuk ke koreksi teknis.",
+            "Sertakan pertimbangan dampak emosional dan libatkan rekan berpreferensi Feeling sebelum mengunci keputusan yang memengaruhi manusia."
+          ]
+        },
+        {
+          "weakness": "Tekanan jadwal berlebihan ('stay on schedule') dan kekakuan terhadap perubahan mendadak hingga mengabaikan peringatan risiko.",
+          "whyItHappens": "Kombinasi J ekstrem dan Te yang mengejar penutupan cepat berisiko memicu closed-mindedness (seperti ilustrasi analisis organisasi pada kasus NASA).",
+          "howToOvercome": [
+            "Bangun mekanisme tinjauan ulang bersama tim lintas tipe dan dengarkan pandangan alternatif sebelum menutup opsi.",
+            "Pisahkan antara tenggat yang benar-benar kritis dengan jadwal yang masih aman untuk disesuaikan demi keselamatan dan mutu."
+          ]
+        },
+        {
+          "weakness": "Mudah marah pada detail kecil atau ketidakpatuhan serta menunda istirahat hingga berisiko kelelahan.",
+          "whyItHappens": "Stres sedang memicu eksagerasi fungsi dominan (kontrol berlebihan dan tuntutan kepatuhan kaku) serta kebiasaan Judger menunda relaksasi.",
+          "howToOvercome": [
+            "Latih pelenturan gaya kepemimpinan agar lebih inklusif dan berikan apresiasi verbal yang eksplisit, bukan hanya kepada pekerja yang paling patuh.",
+            "Jadwalkan waktu istirahat sebagai bagian resmi dari rencana kerja agar produktivitas jangka panjang tetap terjaga."
+          ]
+        }
+      ],
+      "suitableCareers": [
+        {
+          "field": "Manajemen Eksekutif, Administrasi Organisasi, & Operasi Strategis",
+          "exampleRoles": [
+            "Manajer Eksekutif/Puncak",
+            "Direktur Operasional",
+            "Administrator Pemerintahan/Institusi",
+            "Komandan/Manajer Program Skala Besar"
+          ],
+          "fitRationale": "Membutuhkan ketegasan pengambilan keputusan, penataan sistem kerja, dan efisiensi koordinasi sumber daya (didukung data 60% manajer global TJ, CCL ISTJ/ENTJ/INTJ, dan peran Supervisor/Fieldmarshal).",
+          "thrivingEnvironment": "Struktur wewenang jelas, sasaran kinerja terukur, tim yang disiplin terhadap tanggung jawab, dan budaya keterusterangan objektif.",
+          "drainingEnvironment": "Ketidakjelasan akuntabilitas, rapat berlarut-larut tanpa keputusan, atau penolakan terhadap standar efisiensi demi menjaga kenyamanan semu."
+        },
+        {
+          "field": "Keuangan, Akuntansi Manajerial, & Hukum Korporat",
+          "exampleRoles": [
+            "Analis Keuangan/Perbankan",
+            "Akuntan/Manajer Audit",
+            "Pengacara Korporat/Litigasi",
+            "Manajer Pemasaran Strategis"
+          ],
+          "fitRationale": "Menuntut penalaran sebab-akibat yang objektif, ketegasan analisis fakta/aturan, dan kontrol mutu (didukung data hukum dengan dropout rendah pada TJ, akuntan 64% ST, keuangan 51% ST).",
+          "thrivingEnvironment": "Kriteria evaluasi berbasis bukti dan aturan jelas, tantangan kompetitif yang adil, serta target hasil yang konkret.",
+          "drainingEnvironment": "Situasi yang mengandalkan subjektivitas politis tanpa dasar data atau pekerjaan layanan emosional tanpa kejelasan batas."
+        },
+        {
+          "field": "Teknik Terapan, Manajemen Proyek, & Pengawasan Sistem",
+          "exampleRoles": [
+            "Manajer Proyek Teknik",
+            "Inspektur Mutu & Keselamatan",
+            "Arsitek Tata Kelola Perusahaan",
+            "Manajer Produksi"
+          ],
+          "fitRationale": "Menggabungkan metode terstruktur, ketepatan jadwal, dan perbaikan ketidakteraturan operasional maupun teknis.",
+          "thrivingEnvironment": "Standar kualitas dan tenggat yang jelas, dukungan data akurat, serta otoritas untuk memperbaiki hambatan alur kerja.",
+          "drainingEnvironment": "Ketiadaan standar baku dan lingkungan kerja yang mentoleransi keterlambatan berulang tanpa konsekuensi."
+        }
+      ],
+      "recommendations": {
+        "SELF_GROWTH": {
+          "title": "Pelenturan Kepemimpinan & Kesadaran Nilai Pribadi",
+          "actions": [
+            "Praktikkan pelenturan gaya (flexing) untuk menyeimbangkan ketegasan tugas dengan kepekaan mendengarkan kebutuhan individu di tim.",
+            "Luangkan waktu mengenali nilai dan makna pribadi (Fi) di luar sekadar pencapaian target efisiensi eksternal."
+          ]
+        },
+        "COMMUNICATION_RELATIONS": {
+          "title": "Umpan Balik Inklusif & Apresiasi Eksplisit",
+          "actions": [
+            "Awali evaluasi kinerja dengan apresiasi nyata dan poin kesepakatan sebelum mengemukakan kelemahan atau ketidaksesuaian.",
+            "Izinkan ekspresi empati dan pertimbangan manusiawi dalam diskusi agar gaya komunikasi tidak dipersepsikan kaku atau mengintimidasi."
+          ]
+        },
+        "WORK_LEARNING": {
+          "title": "Keseimbangan Persepsi & Kontrol Mutu",
+          "actions": [
+            "Gunakan proses Zig-Zag untuk memastikan tim mengumpulkan fakta dan opsi alternatif yang cukup sebelum menutup keputusan.",
+            "Catat bahwa kecenderungan J tinggi dapat memicu kejenuhan atau dropout (seperti temuan di studi kedokteran pada ESTJ) jika sistem tidak memberi ruang refleksi nilai."
+          ]
+        },
+        "STRESS_RECOVERY": {
+          "title": "Melepas Kontrol Berlebih & Menjadwalkan Pemulihan",
+          "actions": [
+            "Sadari bahwa kecenderungan menunda relaksasi demi menuntaskan daftar tugas justru memperbesar ledakan iritabilitas pada detail kecil.",
+            "Delegasikan kewenangan secara utuh dan tetapkan batas waktu istirahat yang tidak diganggu oleh urusan pekerjaan."
+          ]
+        }
+      },
+      "citations": [
+        "01-gifts-differing.md#L61",
+        "01-gifts-differing.md#L97-L102",
+        "01-gifts-differing.md#L130",
+        "01-gifts-differing.md#L156",
+        "02-mbti-manual-ed3.md#L53",
+        "02-mbti-manual-ed3.md#L105",
+        "02-mbti-manual-ed3.md#L111",
+        "02-mbti-manual-ed3.md#L120",
+        "02-mbti-manual-ed3.md#L152-L154",
+        "06-keirsey-temperaments.md#L93",
+        "06-keirsey-temperaments.md#L117",
+        "06-keirsey-temperaments.md#L187-L189",
+        "07-kroeger-type-talk.md#L89",
+        "07-kroeger-type-talk.md#L116-L120",
+        "07-kroeger-type-talk.md#L198",
+        "07-kroeger-type-talk.md#L201",
+        "07-kroeger-type-talk.md#L210",
+        "07-kroeger-type-talk.md#L213"
+      ]
+    },
+    {
+      "functionCode": "Fi",
+      "functionName": "Introverted Feeling (Fi)",
+      "attitude": "Introverted",
+      "processType": "Judging",
+      "dominantTypes": [
+        "ISFP",
+        "INFP"
+      ],
+      "auxiliaryTypes": [
+        "ESFP",
+        "ENFP"
+      ],
+      "expressionDynamics": "Sebagai fungsi dominan (ISFP, INFP), Fi bekerja mendalam di ruang batin menjaga keutuhan nilai moral dan empati personal, sementara dunia luar lebih sering melihat ketangkasan estetis atau eksplorasi ide kreatif dari fungsi auxiliary-nya (Se atau Ne). Sebagai fungsi auxiliary (ESFP, ENFP), Fi berfungsi sebagai kompas keaslian nilai yang menuntun antusiasme sosial atau kreativitas mereka agar tetap bermakna.",
+      "characteristics": [
+        "Menjaga keharmonisan nilai batiniah secara mendalam, setia pada prinsip moral internal, dan perfeksionis terhadap karya atau tujuan yang diyakini.",
+        "Mengambil keputusan berdasarkan keaslian diri (authenticity), empati tulus, serta dampak terhadap individu secara personal.",
+        "Cenderung memilih gaya konflik akomodatif (Accommodate pada IFP) dan sangat bertahan di peran yang memberi ruang pelayanan serta ketulusan relasi.",
+        "Tercatat memiliki dorongan idealis kuat (seperti temuan INFP memiliki peluang masuk kedokteran 4x lebih tinggi dibanding ESTJ dan dominasi NF pada konseling 76%)."
+      ],
+      "strengths": [
+        "Integritas moral yang kokoh, ketulusan empati, dan kepekaan tinggi dalam memahami keunikan serta luka batin individu.",
+        "Dedikasi luar biasa terhadap karya atau misi yang selaras dengan keyakinan hati nurani.",
+        "Kemampuan menciptakan ruang aman yang tidak menghakimi serta menginspirasi perubahan melalui keteladanan nilai."
+      ],
+      "weaknessesWithMitigation": [
+        {
+          "weakness": "Terlalu subjektif, mudah tersinggung oleh kritik, dan menunda konfrontasi yang diperlukan demi menghindari konflik.",
+          "whyItHappens": "Keterikatan mendalam pada nilai personal (Fi) membuat kritik terhadap hasil kerja mudah terasa sebagai serangan terhadap harga diri pribadi.",
+          "howToOvercome": [
+            "Pisahkan kritik objektif terhadap karya/metode kerja dari penilaian terhadap nilai diri sebagai manusia.",
+            "Latih ketegasan ('bite the bullet') dan sampaikan batasan secara terstruktur serta logis tanpa sikap defensif berkepanjangan."
+          ]
+        },
+        {
+          "weakness": "Rasa terasing, pemikiran hitam-putih, dan risiko kelelahan emosional (burnout) akibat memforsir diri menyenangkan orang lain.",
+          "whyItHappens": "Standar idealis batin yang tinggi sering berbenturan dengan kompromi dunia kerja yang pragmatis (ditambah skor Soundness Index INFP yang lebih rentan di sampel manual).",
+          "howToOvercome": [
+            "Bangun rutinitas evaluasi realistis atas tuntutan peran dan tetapkan batas tegas terhadap keterlibatan emosional yang berlebihan.",
+            "Cari komunitas atau mentor yang sejalan nilai agar tidak memikul pergumulan batin sendirian."
+          ]
+        },
+        {
+          "weakness": "Sulit merumuskan keputusan definitif atau struktur kerja harian dan rentan pada risiko turnover jika nilai kerja bertentangan.",
+          "whyItHappens": "Kombinasi Fi internal dengan preferensi Perceiving menunda penutupan opsi, sementara penekanan Te inferior menimbulkan kesulitan menyusun sistem eksternal.",
+          "howToOvercome": [
+            "Susun kerangka struktur kerja dasar dan kriteria objektif sederhana untuk menuntaskan tugas administratif rutin.",
+            "Bila pekerjaan terasa bertentangan dengan nilai inti, sesuaikan tugas atau temukan ceruk peran yang tetap menjaga otentisitas."
+          ]
+        }
+      ],
+      "suitableCareers": [
+        {
+          "field": "Konseling, Pekerjaan Sosial, & Layanan Pemulihan Manusia",
+          "exampleRoles": [
+            "Konselor Anak/Individu",
+            "Pekerja Sosial",
+            "Praktisi Kesehatan/Kedokteran Berbasis Pelayanan",
+            "Pelayanan Rohani/Pendamping Komunitas"
+          ],
+          "fitRationale": "Memungkinkan penyaluran empati tulus dan komitmen nilai kemanusiaan secara langsung (didukung data 76% NF di konseling, ketahanan tinggi tipe Feeling di peran relasional, dan profil Healer INFP).",
+          "thrivingEnvironment": "Berorientasi pada kemanusiaan, menghargai keaslian dan empati, memberi kedalaman interaksi bermakna, serta minim tekanan agresif.",
+          "drainingEnvironment": "Budaya kerja sinis, sangat kompetitif secara kasar, atau kebijakan yang memaksa perlakuan mekanis terhadap manusia."
+        },
+        {
+          "field": "Seni Rupa, Desain Estetika, Musik, & Penulisan Naratif",
+          "exampleRoles": [
+            "Seniman Rupa/Desainer",
+            "Musisi/Komposer (Composer)",
+            "Penulis Kreatif/Skenario",
+            "Terapis Okupasi/Pendidik Seni"
+          ],
+          "fitRationale": "Memberi kebebasan mengekspresikan kedalaman batin dan kepekaan sensorik maupun imajinatif secara autentik (selaras dengan sampel Seni Rupa, Terapi Okupasi, Pendidikan Seni di Gifts Differing dan peran ISFP/ESFP/INFP).",
+          "thrivingEnvironment": "Otonomi kreatif, penghargaan terhadap kualitas estetika atau kedalaman makna, dan ritme kerja yang menghormati proses kreasi.",
+          "drainingEnvironment": "Produksi massal seragam tanpa ruang sentuhan personal serta kritik kasar yang meremehkan ekspresi nilai."
+        },
+        {
+          "field": "Pendidikan Humaniora, Riset Kualitatif, & Advokasi Budaya",
+          "exampleRoles": [
+            "Pengajar Humaniora/Pendidikan Anak",
+            "Peneliti Perpustakaan/Literatur",
+            "Jurnalis Nilai/Budaya",
+            "Penggerak Inovasi Sosial"
+          ],
+          "fitRationale": "Menghubungkan pencarian identitas, ketertarikan pada kisah manusia, dan pelestarian nilai budaya atau pendidikan yang membebaskan.",
+          "thrivingEnvironment": "Kebebasan eksplorasi intelektual yang humanis, hubungan hangat dengan peserta didik atau komunitas, dan kesesuaian misi institusi.",
+          "drainingEnvironment": "Birokrasi kaku yang hanya menilai capaian dari angka administratif tanpa ruang bagi pengembangan karakter."
+        }
+      ],
+      "recommendations": {
+        "SELF_GROWTH": {
+          "title": "Menguatkan Ketegasan & Struktur Eksekusi",
+          "actions": [
+            "Kembangkan fungsi pengorganisasian objektif (Te) secara bertahap agar nilai luhur yang diyakini dapat diwujudkan menjadi karya nyata yang terukur.",
+            "Latih keberanian menyatakan ketidaksetujuan secara tenang tanpa menunggu konflik membesar."
+          ]
+        },
+        "COMMUNICATION_RELATIONS": {
+          "title": "Komunikasi Terstruktur & Batas Kritik",
+          "actions": [
+            "Saat menyampaikan keberatan kepada rekan bertipe Thinking, susun argumen secara logis dan terstruktur selain menjelaskan dampaknya bagi manusia.",
+            "Ingatkan diri bahwa masukan kritis terhadap prosedur bukanlah penolakan terhadap ketulusan niat Anda."
+          ]
+        },
+        "WORK_LEARNING": {
+          "title": "Keselarasan Nilai & Disiplin Tenggat",
+          "actions": [
+            "Pilih bidang atau ceruk peran yang memberi ruang makna personal, sekaligus bangun jadwal dasar agar fokus kerja tidak tersebar.",
+            "Gunakan sumber daya koping aktif (seperti dicontohkan profil tinggi ENFP pada CRI) untuk mengubah idealisme menjadi rencana tindakan konkret."
+          ]
+        },
+        "STRESS_RECOVERY": {
+          "title": "Merawat Batas Emosional & Pemulihan Batin",
+          "actions": [
+            "Jadwalkan waktu pemulihan diri secara rutin guna mencegah kelelahan emosional akibat terlalu banyak menyerap beban orang lain.",
+            "Saat stres berat memicu kritik diri berlebihan atau kekakuan ekstrem, kembalilah pada aktivitas kreatif atau refleksi nilai yang menenangkan."
+          ]
+        }
+      },
+      "citations": [
+        "01-gifts-differing.md#L64",
+        "01-gifts-differing.md#L100",
+        "01-gifts-differing.md#L118",
+        "01-gifts-differing.md#L125",
+        "01-gifts-differing.md#L129",
+        "01-gifts-differing.md#L156",
+        "02-mbti-manual-ed3.md#L105",
+        "02-mbti-manual-ed3.md#L113",
+        "02-mbti-manual-ed3.md#L120",
+        "02-mbti-manual-ed3.md#L147",
+        "02-mbti-manual-ed3.md#L159",
+        "06-keirsey-temperaments.md#L85",
+        "06-keirsey-temperaments.md#L106",
+        "06-keirsey-temperaments.md#L188",
+        "07-kroeger-type-talk.md#L84",
+        "07-kroeger-type-talk.md#L185",
+        "07-kroeger-type-talk.md#L195-L196",
+        "07-kroeger-type-talk.md#L207-L208"
+      ]
+    },
+    {
+      "functionCode": "Fe",
+      "functionName": "Extraverted Feeling (Fe)",
+      "attitude": "Extraverted",
+      "processType": "Judging",
+      "dominantTypes": [
+        "ESFJ",
+        "ENFJ"
+      ],
+      "auxiliaryTypes": [
+        "ISFJ",
+        "INFJ"
+      ],
+      "expressionDynamics": "Sebagai fungsi dominan (ESFJ, ENFJ), Fe tampil langsung ke dunia luar sebagai kehangatan sosial, kecakapan membangun konsensus, dan perhatian aktif pada kebutuhan orang lain. Sebagai fungsi auxiliary (ISFJ, INFJ), Fe menjembatani ketelitian arsip pengalaman (Si) atau wawasan visi batin (Ni) agar tersampaikan secara diplomatis, suportif, dan selaras dengan keharmonisan kelompok.",
+      "characteristics": [
+        "Mengutamakan keharmonisan sosial, hubungan interpersonal yang hangat, serta kepatutan dalam interaksi kolektif.",
+        "Sangat responsif terhadap kebutuhan orang lain serta peka terhadap pujian maupun kritik (berkorelasi signifikan dengan empati dan tanggung jawab sosial pada EQ-i).",
+        "Cenderung menggunakan pendekatan kolaboratif dalam konflik (Collaborate pada EFJ) dan mencatat tingkat kepuasan serta stabilitas sosial tinggi pada indeks kesejahteraan (Soundness Index tertinggi pada wanita ENFJ/ESFJ dan pria ESFJ).",
+        "Menonjol pada peran pelayanan komunitas, pendidikan, keperawatan, konseling, serta kepemimpinan berbasis motivasi nilai kemanusiaan."
+      ],
+      "strengths": [
+        "Kecakapan membangun hubungan, memediasi ketegangan tim, dan memotivasi orang lain melalui pengakuan serta ketulusan perhatian.",
+        "Kepekaan membaca suasana emosional kelompok sehingga mampu memelihara kohesi dan moral kerja.",
+        "Ketahanan kerja yang tinggi dalam peran pelayanan langsung serta relasi pelanggan jangka panjang."
+      ],
+      "weaknessesWithMitigation": [
+        {
+          "weakness": "Terlalu peka terhadap kritik dan penolakan personal, mudah menyimpan luka, atau bersikap defensif berkepanjangan.",
+          "whyItHappens": "Orientasi Fe yang mendasarkan keputusan pada harmoni dan penerimaan sosial membuat ketidaksetujuan orang lain terasa sebagai penolakan pribadi.",
+          "howToOvercome": [
+            "Latih pemisahan antara evaluasi objektif terhadap ide/kerja dengan penerimaan diri pribadi, dan hindari mengulang pembelaan emosional berkepanjangan ('tanpa terminal facilities').",
+            "Gunakan pendekatan logis yang terstruktur saat menanggapi masukan dari rekan bertipe Thinking."
+          ]
+        },
+        {
+          "weakness": "Kelelahan emosional akibat keterlibatan berlebih (over-involved) dan dorongan menyenangkan semua pihak hingga mengorbankan kebutuhan pribadi.",
+          "whyItHappens": "Tanggung jawab sosial Fe yang tinggi tanpa batas sehat memicu burnout dan menunda konfrontasi atau penolakan yang perlu.",
+          "howToOvercome": [
+            "Jadwalkan waktu pemulihan pribadi secara konsisten dan tetapkan batas sehat terhadap masalah emosional orang lain.",
+            "Latih ketegasan konstruktif untuk menghadapi konflik secara langsung alih-alih menundanya demi keharmonisan semu."
+          ]
+        },
+        {
+          "weakness": "Pengambilan keputusan terburu-buru, inkonsisten, atau munculnya kritik tajam berlebihan saat fungsi auxiliary kurang berkembang atau sedang tertekan.",
+          "whyItHappens": "Jika fungsi persepsi (Si atau Ni) kurang dilatih atau saat berada dalam tekanan berat (erupsi Ti inferior), Fe kehilangan pijakan objektif.",
+          "howToOvercome": [
+            "Pastikan setiap keputusan interpersonal didukung pengecekan fakta konkret (Si/Sensing) dan analisis konsekuensi logis sebelum bertindak.",
+            "Kenali kecenderungan menyalahkan diri atau menjadi hiper-kritis saat lelah sebagai sinyal untuk berhenti sejenak dan mengevaluasi ulang fakta."
+          ]
+        }
+      ],
+      "suitableCareers": [
+        {
+          "field": "Pendidikan, Pengajaran, & Pembinaan Potensi Manusia",
+          "exampleRoles": [
+            "Guru/Pendidik",
+            "Dosen/Fasilitator Pelatihan",
+            "Pembina Kemahasiswaan/Mentor",
+            "Konsultan Pengembangan SDM"
+          ],
+          "fitRationale": "Memanfaatkan kemampuan komunikasi persuasif, empati, dan dorongan memajukan orang lain secara terstruktur (didukung data pendidikan 42% SF / 39% NF serta peran ENFJ Teacher dan ESFJ).",
+          "thrivingEnvironment": "Budaya kolaboratif yang hangat, umpan balik konstruktif, dan peluang menyaksikan langsung perkembangan peserta didik atau tim.",
+          "drainingEnvironment": "Lingkungan terisolasi tanpa kontak manusia atau sistem kerja yang menuntut sikap dingin tanpa pengakuan sosial."
+        },
+        {
+          "field": "Pelayanan Kesehatan, Keperawatan, & Layanan Publik",
+          "exampleRoles": [
+            "Perawat/Praktisi Kesehatan Primer",
+            "Manajer Layanan Pasien/Pelanggan",
+            "Administrator Layanan Sosial",
+            "Koordinator Komunitas"
+          ],
+          "fitRationale": "Menyelaraskan kepedulian tulus pada kesejahteraan orang lain dengan ketelatenan menjaga kebutuhan praktis komunitas (didukung data keperawatan 44% SF dan kesehatan 44% NF / 36% SF).",
+          "thrivingEnvironment": "Tim yang saling mendukung, misi pelayanan sosial yang jelas, dan penghargaan atas kontribusi interpersonal.",
+          "drainingEnvironment": "Konflik antar-rekan yang dibiarkan berlarut-larut, kebijakan tidak manusiawi, atau kritik keras tanpa apresiasi."
+        },
+        {
+          "field": "Konseling, Psikologi, Komunikasi Media, & Pelayanan Rohani",
+          "exampleRoles": [
+            "Konselor/Psikolog Klinis",
+            "Klerus/Pelayan Rohani",
+            "Komunikator Organisasi/Humas",
+            "Spesialis Relasi Pelanggan"
+          ],
+          "fitRationale": "Mengandalkan kehangatan relasional dan kepekaan terhadap nilai kolektif untuk mendampingi individu serta menjembatani komunikasi (selaras dengan data penjualan/customer relations 81% SF dan konseling 76% NF).",
+          "thrivingEnvironment": "Ruang dialog terbuka, keharmonisan nilai bersama, dan kejelasan tujuan untuk membantu orang lain.",
+          "drainingEnvironment": "Lingkungan berorientasi kompetisi dingin semata (seperti sebagian peran akuntansi kaku atau militer birokratis yang disarankan dihindari bagi ENFJ dalam rujukan Keirsey)."
+        }
+      ],
+      "recommendations": {
+        "SELF_GROWTH": {
+          "title": "Menyeimbangkan Empati dengan Objektivitas Internal",
+          "actions": [
+            "Kembangkan fungsi persepsi pendamping (Si atau Ni) agar kehangatan sosial ditopang oleh fakta akurat atau pemahaman pola yang matang.",
+            "Latih kemampuan mengevaluasi situasi secara objektif (Ti) tanpa langsung mengambil tanggung jawab emosional atas setiap masalah kelompok."
+          ]
+        },
+        "COMMUNICATION_RELATIONS": {
+          "title": "Ketegasan Sehat & Pengelolaan Konfrontasi",
+          "actions": [
+            "Beranilah menyampaikan batas atau koreksi secara tegas dan jujur sejak awal agar tidak menumpuk menjadi kekecewaan tersembunyi.",
+            "Saat berdiskusi dengan tipe Thinking, sajikan argumen secara ringkas dan logis serta jangan menafsirkan gaya langsung mereka sebagai ketidaksukaan pribadi."
+          ]
+        },
+        "WORK_LEARNING": {
+          "title": "Struktur Kolaborasi & Fokus Peran",
+          "actions": [
+            "Terapkan aturan 5 langkah resolusi konflik (isu, basis tipe, penyebab, tukar perspektif, kontrak kompromi) saat menangani ketegangan tim.",
+            "Pastikan beban tanggung jawab pelayanan dibagi secara adil agar Anda tidak terjebak mengambil alih tugas semua orang."
+          ]
+        },
+        "STRESS_RECOVERY": {
+          "title": "Renewal Time & Pelepasan Beban Sosial",
+          "actions": [
+            "Jadwalkan waktu pemulihan pribadi secara rutin jauh dari tuntutan melayani atau menjaga perasaan orang lain.",
+            "Saat stres memicu kecenderungan mengkritik tajam secara tidak khas, berhentilah sejenak dan komunikasikan kebutuhan dukungan Anda kepada orang tepercaya."
+          ]
+        }
+      },
+      "citations": [
+        "01-gifts-differing.md#L63",
+        "01-gifts-differing.md#L106",
+        "01-gifts-differing.md#L110",
+        "01-gifts-differing.md#L117-L125",
+        "01-gifts-differing.md#L156",
+        "02-mbti-manual-ed3.md#L105",
+        "02-mbti-manual-ed3.md#L113",
+        "02-mbti-manual-ed3.md#L120",
+        "02-mbti-manual-ed3.md#L147",
+        "02-mbti-manual-ed3.md#L153",
+        "06-keirsey-temperaments.md#L94",
+        "06-keirsey-temperaments.md#L105",
+        "06-keirsey-temperaments.md#L187-L188",
+        "06-keirsey-temperaments.md#L195",
+        "07-kroeger-type-talk.md#L70",
+        "07-kroeger-type-talk.md#L185",
+        "07-kroeger-type-talk.md#L199-L200",
+        "07-kroeger-type-talk.md#L211-L212"
+      ]
+    }
+  ],
+  "nonDeterminismPrinciple": {
+    "title": "Prinsip Non-Determinisme Tipe dalam Pilihan Karier dan Pengembangan Diri",
+    "coreStatement": "Tipe kepribadian dan profil fungsi kognitif menggambarkan preferensi alami dalam mengumpulkan informasi dan mengambil keputusan—bukan batasan kemampuan, kecerdasan, kesehatan mental, ataupun larangan memasuki profesi tertentu. Setiap tipe dapat berhasil di berbagai bidang pekerjaan melalui pengembangan keterampilan, penyesuaian strategi kerja, dan perancangan ceruk peran (niche) yang selaras.",
+    "evidencePoints": [
+      {
+        "principle": "Kejelasan Preferensi Tidak Berarti Keunggulan atau Kompetensi (Clarity Does Not Imply Excellence)",
+        "empiricalBasis": "MBTI Manual Edisi ke-3 menegaskan bahwa MBTI adalah alat pemilah tipe preferensi bawaan yang netral, bukan alat pengukur trait, kompetensi kerja, keterampilan teknis, atau inteligensi; skor kejelasan preferensi (PCI) hanya mengukur konsistensi pilihan, bukan tingkat kecakapan.",
+        "practicalGuidance": "Jangan menyimpulkan suatu tipe lebih unggul atau tidak mampu pada suatu bidang; jadikan profil fungsi sebagai peta gaya belajar dan kebutuhan adaptasi.",
+        "citations": [
+          "02-mbti-manual-ed3.md#L13",
+          "02-mbti-manual-ed3.md#L43",
+          "02-mbti-manual-ed3.md#L133"
+        ]
+      },
+      {
+        "principle": "Self-Selection Ratio (SSR) Bersifat Deskriptif-Probabilistik, Bukan Preskriptif",
+        "empiricalBasis": "Statistik SSR, distribusi kuadran okupasi (Figure 33), dan studi retensi dalam Gifts Differing serta MBTI Manual menunjukkan kecenderungan pemilihan mandiri dan tingkat retensi kelompok dalam sampel historis tertentu—bukan penentu tunggal kompetensi ataupun pembatasan mutlak bagi individu.",
+        "practicalGuidance": "Gunakan data klaster karier untuk memahami lingkungan kerja yang cenderung memberi energi vs menguras energi, bukan sebagai daftar pekerjaan yang wajib atau terlarang.",
+        "citations": [
+          "01-gifts-differing.md#L84",
+          "01-gifts-differing.md#L176",
+          "02-mbti-manual-ed3.md#L157"
+        ]
+      },
+      {
+        "principle": "Tipe Psikologis Tidak Menggantikan Minat, Keterampilan, dan Nilai Kerja (Korelasi RIASEC)",
+        "empiricalBasis": "Dalam MBTI Manual Edisi ke-3, korelasi langsung antara preferensi MBTI dengan skala tema minat umum RIASEC (Strong Interest Inventory) tergolong rendah hingga sedang (0.00–0.48), yang membuktikan tipe kepribadian bukan pengganti instrumen minat, keterampilan, atau nilai karier.",
+        "practicalGuidance": "Padukan pemahaman tipe atau fungsi kognitif dengan minat vokasional, penguasaan keterampilan, dan nilai hidup pribadi saat mengeksplorasi keputusan karier.",
+        "citations": [
+          "02-mbti-manual-ed3.md#L104",
+          "02-mbti-manual-ed3.md#L157",
+          "02-mbti-manual-ed3.md#L177"
+        ]
+      },
+      {
+        "principle": "Pemisahan Preferensi Alami dari Tuntutan Kerja & Risiko Falsifikasi Tipe",
+        "empiricalBasis": "Data verifikasi pelatih (Hammer, N sekitar 1.000) menunjukkan 29% responden memverifikasi tipe berbeda dari kuesioner awal, dengan 32.5% dipicu oleh penguasaan tugas kerja yang tidak cocok dengan preferensi alami dan 22.7% oleh tekanan budaya organisasi; Gifts Differing memperingatkan bahwa pemaksaan preferensi berlawanan secara terus-menerus memicu falsifikasi tipe dan kelelahan akut.",
+        "practicalGuidance": "Bila individu memilih profesi yang menuntut fungsi di luar preferensi utamanya, berikan strategi tiga jalur adaptasi: memodifikasi sebagian tugas, melakukan penyesuaian perilaku secara sadar, atau menciptakan ceruk (niche) yang sesuai di dalam bidang tersebut.",
+        "citations": [
+          "01-gifts-differing.md#L73",
+          "01-gifts-differing.md#L146",
+          "02-mbti-manual-ed3.md#L119",
+          "02-mbti-manual-ed3.md#L158-L159"
+        ]
+      },
+      {
+        "principle": "Larangan Penggunaan untuk Seleksi Kerja atau Penyaringan Rekrutmen",
+        "empiricalBasis": "MBTI Manual menetapkan larangan etis penggunaan hasil tipe untuk seleksi rekrutmen, penempatan paksa, atau keputusan promosi karena rentan terhadap faking dan melanggar hak verifikasi mandiri (best-fit).",
+        "practicalGuidance": "Sajikan seluruh rekomendasi karier sebagai bahan refleksi pengembangan diri sukarela yang memberdayakan pengguna.",
+        "citations": [
+          "02-mbti-manual-ed3.md#L164",
+          "02-mbti-manual-ed3.md#L172"
+        ]
+      }
+    ],
+    "citations": [
+      "01-gifts-differing.md#L73",
+      "01-gifts-differing.md#L84",
+      "01-gifts-differing.md#L146",
+      "01-gifts-differing.md#L176",
+      "02-mbti-manual-ed3.md#L13",
+      "02-mbti-manual-ed3.md#L43",
+      "02-mbti-manual-ed3.md#L104",
+      "02-mbti-manual-ed3.md#L119",
+      "02-mbti-manual-ed3.md#L133",
+      "02-mbti-manual-ed3.md#L157-L159",
+      "02-mbti-manual-ed3.md#L164",
+      "02-mbti-manual-ed3.md#L172",
+      "02-mbti-manual-ed3.md#L177"
+    ]
+  }
+}
